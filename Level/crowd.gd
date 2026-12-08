@@ -27,7 +27,7 @@ func _on_weak_crowd_area_entered(area: Area2D) -> void:
 
 func _on_weak_crowd_area_exited(area: Area2D) -> void:
 	if player != null:
-		player.linear_damp = 0.01
+		player.linear_damp = 0
 		player = null
 	
 

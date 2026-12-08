@@ -49,21 +49,16 @@ animations = [{
 [node name="Player" type="RigidBody2D" unique_id=1091173896 groups=["player"]]
 z_index = 8
 physics_material_override = SubResource("PhysicsMaterial_jfmnn")
-lock_rotation = true
-linear_damp = 0.01
 script = ExtResource("1_rkbax")
-air_density = 0.1
-drag_coefficient = 0.005
-surface_area = 0.1
-stall_angle = 0.5
-stalled_lift = 0.03
-thrust_force = 50.0
+thrust_force = 50000.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=689902809]
+position = Vector2(104, 0)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_g1dw6")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1232718012]
+position = Vector2(96, 0)
 collision_layer = 2
 collision_mask = 2
 
@@ -78,6 +73,7 @@ metadata/_edit_group_ = true
 
 [node name="Guy" type="AnimatedSprite2D" parent="." unique_id=1452018041]
 texture_filter = 1
+position = Vector2(106, -14)
 sprite_frames = SubResource("SpriteFrames_yw30f")
 animation = &"Fly"
 metadata/_edit_group_ = true
