@@ -1,6 +1,5 @@
 extends Node2D
 
-signal crowd_entered
 var crowd_surfing:bool = false
 var crowd_strong:bool = false
 var player: RigidBody2D

@@ -11,17 +11,20 @@ script = ExtResource("1_qvhan")
 [node name="Test Level" parent="." unique_id=101556015 instance=ExtResource("2_eunhr")]
 
 [node name="Player" parent="." unique_id=1091173896 instance=ExtResource("3_k3v36")]
+drag_coefficient = 0.001
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=565306078]
 limit_bottom = 1229
-position_smoothing_speed = 10.0
+limit_smoothed = true
+position_smoothing_enabled = true
+position_smoothing_speed = 30.0
 drag_right_margin = 0.0
 
 [node name="Node2D" type="Node2D" parent="Player/Camera2D" unique_id=467750102]
 
 [node name="Marker2D" type="Marker2D" parent="." unique_id=813949052]
 unique_name_in_owner = true
-position = Vector2(0, 646)
+position = Vector2(0, 895)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=261431632]
 

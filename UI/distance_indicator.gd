@@ -12,4 +12,4 @@ func _process(delta: float) -> void:
 	height = -units_scale * (player.position.y - marker.position.y)
 	%Distance.text = ("Distance: " + str(distance) + "M")
 	%Height.text = ("Height: " + str(height) + "M")
-	%Speed.text = ("Speed: " + str(player.linear_velocity.length() * units_scale))
+	%Speed.text = ("Speed: " + "%0.2f"% (player.linear_velocity.length() * units_scale))
