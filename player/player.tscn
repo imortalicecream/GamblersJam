@@ -8,14 +8,14 @@
 [ext_resource type="Texture2D" uid="uid://d2jhkjxpymcvh" path="res://player/assets/Player_Flight_Idle0003.png" id="5_rgyib"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_jfmnn"]
-absorbent = true
+friction = 0.2
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g1dw6"]
-radius = 33.0
-height = 214.0
+radius = 22.0
+height = 142.0
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_31sbn"]
-radius = 62.649822
+radius = 67.89698
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_31sbn"]
 animations = [{
@@ -55,14 +55,16 @@ animations = [{
 
 [node name="Player" type="RigidBody2D" unique_id=1091173896 groups=["player"]]
 z_index = 8
+mass = 10.0
 physics_material_override = SubResource("PhysicsMaterial_jfmnn")
 center_of_mass_mode = 1
 center_of_mass = Vector2(100, 0)
-inertia = 1.0
+continuous_cd = 2
 linear_damp_mode = 1
 angular_damp_mode = 1
 script = ExtResource("1_rkbax")
 drag_coefficient = 1.0
+thrust_force = 40000.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=689902809]
 position = Vector2(104, 0)
@@ -73,6 +75,7 @@ shape = SubResource("CapsuleShape2D_g1dw6")
 position = Vector2(96, 0)
 collision_layer = 2
 collision_mask = 2
+linear_damp_space_override = 1
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1034908963]
 shape = SubResource("CircleShape2D_31sbn")
@@ -89,7 +92,4 @@ position = Vector2(106, -14)
 sprite_frames = SubResource("SpriteFrames_yw30f")
 animation = &"Fly"
 autoplay = "Fly"
-frame_progress = 0.43374407
-
-[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
-[connection signal="area_exited" from="Area2D" to="." method="_on_area_2d_area_exited"]
+frame_progress = 0.03756615
