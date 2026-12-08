@@ -1,23 +1,34 @@
 
 extends RigidBody2D
 
+const MAX_ROTATION := deg_to_rad(90.0)
+const MIN_ROTATION := deg_to_rad(-90.0)
+
 @export_group("Aerodynamics")
-@export var air_density := 1.0
-@export var surface_area := 1.0
+@export var air_density := 0.2
+@export var surface_area := 0.5
 @export var lift_coefficient := 1.5
-@export var drag_coefficient := 0.3
+@export var drag_coefficient := 0.1
 @export var stall_angle := 25.0
 @export var aero_scale := 0.01
 
 @export_group("Controls")
 @export var thrust_force := 5000.0
-@export var rotation_speed := 5.0
+@export var rotation_speed := 4.0
 @export var rotation_acceleration := 8.0
 
 
-func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
+func _ready() -> void:
+	linear_damp = 0.0
+	linear_damp_mode = RigidBody2D.DAMP_MODE_REPLACE
+	angular_damp = 0.0
+	angular_damp_mode = RigidBody2D.DAMP_MODE_REPLACE
 
-	# ROTATION
+
+func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
+	var current_rotation := state.transform.get_rotation()
+
+	# Rotation
 	var turn := Input.get_axis("left", "right")
 	var target_rotation := turn * rotation_speed
 
@@ -27,12 +38,21 @@ func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 		rotation_acceleration * state.step
 	)
 
-	# FORWARD THRUST
+	# Prevent rotation from crossing the limits.
+	var next_rotation := current_rotation + state.angular_velocity * state.step
+
+	if next_rotation > MAX_ROTATION:
+		state.angular_velocity = (MAX_ROTATION - current_rotation) / state.step
+	elif next_rotation < MIN_ROTATION:
+		state.angular_velocity = (MIN_ROTATION - current_rotation) / state.step
+
+	# Forward thrust
+	var forward := Vector2.RIGHT.rotated(current_rotation)
+
 	if Input.is_action_pressed("forward"):
-		var forward := Vector2.RIGHT.rotated(rotation)
 		state.apply_central_force(forward * thrust_force)
 
-	# AERODYNAMICS
+	# Aerodynamics
 	var velocity := state.linear_velocity
 	var speed := velocity.length()
 
@@ -40,9 +60,6 @@ func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 		return
 
 	var airflow := velocity.normalized()
-	var forward := Vector2.RIGHT.rotated(rotation)
-
-	# Angle of attack
 	var aoa := airflow.angle_to(forward)
 	var stall := deg_to_rad(stall_angle)
 
@@ -52,35 +69,15 @@ func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 	# Lift
 	var cl := clampf(aoa / stall, -1.0, 1.0)
 
-	# Reduce lift after stall
 	if abs(aoa) > stall:
-		var stall_amount := clampf(
-			1.0 - (abs(aoa) - stall) / deg_to_rad(35.0),
-			0.0,
-			1.0
-		)
+		var stall_amount := clampf(1.0 - (abs(aoa) - stall) / deg_to_rad(35.0), 0.0, 1.0)
 		cl *= stall_amount
 
 	var lift_direction := airflow.rotated(signf(aoa) * PI / 2.0)
-
-	var lift_force :Vector2 = (
-		lift_direction
-		* pressure
-		* surface_area
-		* lift_coefficient
-		* abs(cl)
-		* aero_scale
-	)
+	var lift_force :Vector2 = lift_direction * pressure * surface_area * lift_coefficient * abs(cl) * aero_scale
 
 	# Drag
 	var cd := drag_coefficient + 0.08 * cl * cl
-
-	var drag_force := (
-		-airflow
-		* pressure
-		* surface_area
-		* cd
-		* aero_scale
-	)
+	var drag_force := -airflow * pressure * surface_area * cd * aero_scale
 
 	state.apply_central_force(lift_force + drag_force)

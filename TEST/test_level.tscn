@@ -7,6 +7,8 @@ colors = PackedColorArray(0.7529412, 0.79607844, 0.8627451, 1, 0.09411765, 0.078
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_rl7p4"]
 gradient = SubResource("Gradient_jfmnn")
+use_hdr = true
+repeat = 2
 
 [node name="Test Level" type="Node2D" unique_id=101556015]
 
