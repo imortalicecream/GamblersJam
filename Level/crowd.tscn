@@ -1,0 +1,196 @@
+[gd_scene format=3 uid="uid://torfcg3c7iun"]
+
+[ext_resource type="Script" uid="uid://brrxrqkef8c50" path="res://Level/crowd.gd" id="1_2ujgi"]
+[ext_resource type="PackedScene" uid="uid://d33kjw12evm2n" path="res://player/player.tscn" id="2_tdpw7"]
+[ext_resource type="Texture2D" uid="uid://b2jgly2cjym2x" path="res://Assets/Level/Crowd/Crowd_4.png" id="3_nkoin"]
+[ext_resource type="Texture2D" uid="uid://ygh4chhmf3rp" path="res://Assets/Level/Crowd/Crowd_3.png" id="4_o27jl"]
+[ext_resource type="Texture2D" uid="uid://dvjfviu0r7jnl" path="res://Assets/Level/Crowd/Crowd_2.png" id="5_aanv3"]
+[ext_resource type="Texture2D" uid="uid://b7ne6omfx1c3s" path="res://Assets/Level/Crowd/Crowd_1.png" id="6_ydv6n"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_tdpw7"]
+friction = 0.0
+bounce = 0.3
+absorbent = true
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_rclmk"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_31sbn"]
+
+[sub_resource type="Animation" id="Animation_nkoin"]
+resource_name = "Jiggle_Jiggle"
+length = 10.0
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TOP/Layer4:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5),
+"transitions": PackedFloat32Array(2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(75, 30), Vector2(150, -5), Vector2(75, 30), Vector2(0, 0), Vector2(100, 20), Vector2(200, -5), Vector2(115, 20), Vector2(30, 0), Vector2(50, 20), Vector2(70, -5), Vector2(25, 15), Vector2(-20, 0), Vector2(40, 20), Vector2(100, 0), Vector2(75, 25), Vector2(50, 5), Vector2(-25, 20), Vector2(-100, -5), Vector2(-50, 15)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("TOP/Layer3:offset")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5),
+"transitions": PackedFloat32Array(0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2),
+"update": 0,
+"values": [Vector2(-50, 15), Vector2(0, 0), Vector2(75, 20), Vector2(150, -5), Vector2(75, 20), Vector2(0, 0), Vector2(100, 20), Vector2(200, -5), Vector2(115, 20), Vector2(30, 0), Vector2(50, 30), Vector2(70, -5), Vector2(25, 15), Vector2(-20, 0), Vector2(40, 20), Vector2(100, 0), Vector2(75, 25), Vector2(50, 5), Vector2(-25, 20), Vector2(-100, -5)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Bottom/Layer2:offset")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5),
+"transitions": PackedFloat32Array(2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5),
+"update": 0,
+"values": [Vector2(-100, -5), Vector2(-50, 15), Vector2(0, 0), Vector2(75, 20), Vector2(150, -10), Vector2(75, 20), Vector2(0, 0), Vector2(100, 30), Vector2(200, -5), Vector2(115, 20), Vector2(30, 0), Vector2(50, 20), Vector2(70, -15), Vector2(25, 15), Vector2(-20, 0), Vector2(40, 20), Vector2(100, 0), Vector2(75, 25), Vector2(50, 5), Vector2(-25, 20)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Bottom/Layer1:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5, 0.9999999, 1.4999999, 1.9999999, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6, 6.5, 7.0000005, 7.5000005, 8, 8.5, 9, 9.5),
+"transitions": PackedFloat32Array(0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2, 0.5, 2),
+"update": 0,
+"values": [Vector2(-25, 20), Vector2(-100, -5), Vector2(-50, 15), Vector2(0, 0), Vector2(75, 20), Vector2(150, -5), Vector2(75, 20), Vector2(0, 0), Vector2(100, 20), Vector2(200, -5), Vector2(115, 20), Vector2(30, 0), Vector2(50, 20), Vector2(70, -5), Vector2(25, 15), Vector2(-20, 0), Vector2(40, 20), Vector2(100, 0), Vector2(75, 25), Vector2(50, 5)]
+}
+
+[sub_resource type="Animation" id="Animation_o27jl"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TOP/Layer4:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("TOP/Layer3:offset")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Bottom/Layer2:offset")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Bottom/Layer1:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_aanv3"]
+_data = {
+&"Jiggle_Jiggle": SubResource("Animation_nkoin"),
+&"RESET": SubResource("Animation_o27jl")
+}
+
+[node name="Crowd" type="Node2D" unique_id=166623007]
+script = ExtResource("1_2ujgi")
+weak_crowd_up = 20.0
+strong_crowd_up = 40.0
+player_node = ExtResource("2_tdpw7")
+
+[node name="Crowd_Floor" type="StaticBody2D" parent="." unique_id=1435020678]
+physics_material_override = SubResource("PhysicsMaterial_tdpw7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Crowd_Floor" unique_id=1054403248]
+shape = SubResource("WorldBoundaryShape2D_rclmk")
+
+[node name="Weak_crowd" type="Area2D" parent="." unique_id=1461787593]
+position = Vector2(0, -200)
+collision_layer = 2
+collision_mask = 2
+linear_damp = 3.759
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Weak_crowd" unique_id=1298242322]
+shape = SubResource("WorldBoundaryShape2D_31sbn")
+
+[node name="Strong_crowd" type="Area2D" parent="." unique_id=316530696]
+position = Vector2(0, -75)
+collision_layer = 2
+collision_mask = 2
+linear_damp = 3.759
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Strong_crowd" unique_id=132457344]
+shape = SubResource("WorldBoundaryShape2D_31sbn")
+
+[node name="TOP" type="Parallax2D" parent="." unique_id=1307911910]
+scroll_offset = Vector2(0, -389)
+repeat_size = Vector2(3840, 0)
+autoscroll = Vector2(-80, 0)
+repeat_times = 5
+
+[node name="Layer4" type="Sprite2D" parent="TOP" unique_id=1488034746]
+z_index = 6
+texture = ExtResource("3_nkoin")
+
+[node name="Layer3" type="Sprite2D" parent="TOP" unique_id=986722046]
+z_index = 7
+texture = ExtResource("4_o27jl")
+
+[node name="Bottom" type="Parallax2D" parent="." unique_id=977113907]
+z_index = 2
+scroll_offset = Vector2(0, -389)
+repeat_size = Vector2(3840, 0)
+autoscroll = Vector2(-100, 0)
+repeat_times = 5
+
+[node name="Layer2" type="Sprite2D" parent="Bottom" unique_id=1197380514]
+z_index = 9
+texture = ExtResource("5_aanv3")
+
+[node name="Layer1" type="Sprite2D" parent="Bottom" unique_id=578551590]
+z_index = 10
+texture = ExtResource("6_ydv6n")
+
+[node name="Crowd_animator" type="AnimationPlayer" parent="." unique_id=1302717506]
+libraries/ = SubResource("AnimationLibrary_aanv3")
+autoplay = &"Jiggle_Jiggle"
+
+[connection signal="area_entered" from="Weak_crowd" to="." method="_on_weak_crowd_area_entered"]
+[connection signal="area_exited" from="Weak_crowd" to="." method="_on_weak_crowd_area_exited"]
+[connection signal="area_entered" from="Strong_crowd" to="." method="_on_strong_crowd_area_entered"]
+[connection signal="area_exited" from="Strong_crowd" to="." method="_on_strong_crowd_area_exited"]

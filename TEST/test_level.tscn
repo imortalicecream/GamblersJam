@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://btlueey7fvfrf"]
+
+[ext_resource type="Texture2D" uid="uid://dvffl7lg63doh" path="res://TEST/clouds.png" id="1_jfmnn"]
+[ext_resource type="PackedScene" uid="uid://torfcg3c7iun" path="res://Level/crowd.tscn" id="2_rl7p4"]
+
+[node name="Test Level" type="Node2D" unique_id=101556015]
+
+[node name="Crowd" parent="." unique_id=166623007 instance=ExtResource("2_rl7p4")]
+position = Vector2(0, 1080)
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=443769564]
+z_index = -1
+repeat_size = Vector2(1536, 864)
+autoscroll = Vector2(0.5, 0)
+repeat_times = 15
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=581479638]
+position = Vector2(575, 323)
+texture = ExtResource("1_jfmnn")
