@@ -17,7 +17,11 @@ config/icon="res://icon.svg"
 
 [audio]
 
-buses/default_bus_layout="uid://bnbj3d6kdwuwi"
+buses/default_bus_layout=""
+
+[autoload]
+
+Global="*uid://cr5xx4j8rxqwx"
 
 [display]
 

@@ -17,6 +17,7 @@ const MIN_ROTATION := deg_to_rad(-75.0)
 @export var rotation_speed := 2.0
 @export var rotation_acceleration := 4.0
 
+var jetpack_active:bool =false
 
 var hit_ground:bool = false
 var lock_movement:bool = false
@@ -57,10 +58,11 @@ func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 
 	# Forward thrust
 	var forward := Vector2.RIGHT.rotated(current_rotation)
-
-	if Input.is_action_just_pressed("forward") and not lock_movement:
-		state.apply_central_impulse(forward * thrust_force)
-
+	
+	if Input.is_action_pressed("forward") and not lock_movement:
+		state.apply_central_force(forward * thrust_force)
+		jetpack_active = true
+	jetpack_animate()
 	# Aerodynamics
 	var velocity := state.linear_velocity
 	var speed := velocity.length()
@@ -93,7 +95,12 @@ func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 	%Guy.speed_scale = clampf(velocity.length()/500,3,48)
 	%Jetpacks.speed_scale = clampf(velocity.length()/500,3,48)
 
-
+func jetpack_animate():
+	if jetpack_active:
+		%Jetpacks.play("1_Active")
+		jetpack_active = false
+	elif not jetpack_active:
+		%Jetpacks.play("1_Idle")
 
 func _physics_process(delta: float) -> void:
 	if hit_ground and linear_velocity.x <= 5 and not death_emitted:
