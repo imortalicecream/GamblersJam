@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://8n6lwnh0gstr"
-path="res://.godot/imported/Player_Guitar_Play0006.png-8bfe7d90c048a2bb79918f03b78a1b85.ctex"
+uid="uid://d1jjwo5yphup6"
+path="res://.godot/imported/End Day Screen.png-261707940428d3bdea9a84261c7225ec.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Character Guitar Animations-20261209T012140Z-1-001/Character Guitar Animations/Player_Guitar_Play0006.png"
-dest_files=["res://.godot/imported/Player_Guitar_Play0006.png-8bfe7d90c048a2bb79918f03b78a1b85.ctex"]
+source_file="res://Assets/UI_overlays/End Day Screen.png"
+dest_files=["res://.godot/imported/End Day Screen.png-261707940428d3bdea9a84261c7225ec.ctex"]
 
 [params]
 

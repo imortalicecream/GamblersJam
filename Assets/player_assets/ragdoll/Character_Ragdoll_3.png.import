@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d2jhkjxpymcvh"
-path="res://.godot/imported/Player_Flight_Idle0003.png-9aea5a9fbdc29388e9032155f506b013.ctex"
+uid="uid://h0n52oekhjm7"
+path="res://.godot/imported/Character_Ragdoll_3.png-83703d6fca1417d81b04fdbf159a9134.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://player/assets/Player_Flight_Idle0003.png"
-dest_files=["res://.godot/imported/Player_Flight_Idle0003.png-9aea5a9fbdc29388e9032155f506b013.ctex"]
+source_file="res://Assets/player_assets/ragdoll/Character_Ragdoll_3.png"
+dest_files=["res://.godot/imported/Character_Ragdoll_3.png-83703d6fca1417d81b04fdbf159a9134.ctex"]
 
 [params]
 

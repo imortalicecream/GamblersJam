@@ -19,6 +19,9 @@ const MIN_ROTATION := deg_to_rad(-75.0)
 
 
 var hit_ground:bool = false
+var lock_movement:bool = false
+var death_emitted:bool = false
+signal death
 
 func _ready() -> void:
 	linear_damp = 0.0
@@ -29,9 +32,10 @@ func _ready() -> void:
 
 func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 	var current_rotation := state.transform.get_rotation()
-
+	var turn:float
 	# Rotation
-	var turn := Input.get_axis("left", "right")
+	if not lock_movement:
+		turn = Input.get_axis("left", "right")
 	var target_rotation := turn * rotation_speed
 
 	state.angular_velocity = move_toward(
@@ -51,7 +55,7 @@ func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 	# Forward thrust
 	var forward := Vector2.RIGHT.rotated(current_rotation)
 
-	if Input.is_action_just_pressed("forward"):
+	if Input.is_action_just_pressed("forward") and not lock_movement:
 		state.apply_central_impulse(forward * thrust_force)
 
 	# Aerodynamics
@@ -88,9 +92,10 @@ func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 
 
 func _physics_process(delta: float) -> void:
-	if hit_ground and linear_velocity.x <= 0:
+	if hit_ground and linear_velocity.x <= 5 and not death_emitted:
 		print("MAN you deaddddd") 
-		
+		death_emitted = true
+		death.emit()
 
 func _on_area_2d_area_entered(area: Area2D) -> void:
 	if area.is_in_group("ground"):
@@ -101,3 +106,6 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 
 func you_dying():
 	hit_ground = true
+	lock_movement = true
+	%Guy.animation = "Crash"
+	%Guy.frame = randi_range(0,3)

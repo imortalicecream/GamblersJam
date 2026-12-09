@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://4bmeq53vovys"
-path="res://.godot/imported/Side Version First Pass.png-2de7c0ff2d8531e042bc4e206dcc58b9.ctex"
+uid="uid://c0ak6ftdjp5ik"
+path="res://.godot/imported/Character_Ragdoll_1.png-23924a2b9554efd5da78aa48dd1cb21e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://player/assets/Side Version First Pass.png"
-dest_files=["res://.godot/imported/Side Version First Pass.png-2de7c0ff2d8531e042bc4e206dcc58b9.ctex"]
+source_file="res://Assets/player_assets/ragdoll/Character_Ragdoll_1.png"
+dest_files=["res://.godot/imported/Character_Ragdoll_1.png-23924a2b9554efd5da78aa48dd1cb21e.ctex"]
 
 [params]
 

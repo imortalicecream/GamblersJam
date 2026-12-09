@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://djjb6jsybl2pg" path="res://Level/level.tscn" id="2_eunhr"]
 [ext_resource type="PackedScene" uid="uid://d33kjw12evm2n" path="res://player/player.tscn" id="3_k3v36"]
 [ext_resource type="PackedScene" uid="uid://bc8pluspb56sn" path="res://UI/distance_indicator.tscn" id="4_eunhr"]
+[ext_resource type="PackedScene" uid="uid://cscvpxsdm14m5" path="res://UI/end_day_overlay.tscn" id="5_k3v36"]
 
 [node name="Main" type="Node2D" unique_id=70120357]
 script = ExtResource("1_qvhan")
@@ -33,3 +34,16 @@ position = Vector2(0, 895)
 mouse_filter = 1
 player = NodePath("../../Player")
 marker = NodePath("../../Marker2D")
+
+[node name="EndDay_overlay" parent="CanvasLayer" unique_id=40380610 instance=ExtResource("5_k3v36")]
+unique_name_in_owner = true
+visible = false
+
+[node name="Duration_timer" type="Timer" parent="." unique_id=1194407093]
+autostart = true
+
+[connection signal="death" from="Player" to="." method="_on_player_death"]
+[connection signal="death" from="Player" to="CanvasLayer/distance_indicator" method="_on_player_death"]
+[connection signal="Max_values" from="CanvasLayer/distance_indicator" to="CanvasLayer/EndDay_overlay" method="_on_distance_indicator_max_values"]
+[connection signal="screen_clicked" from="CanvasLayer/EndDay_overlay" to="." method="_on_end_day_overlay_screen_clicked"]
+[connection signal="timeout" from="Duration_timer" to="CanvasLayer/EndDay_overlay" method="_on_duration_timer_timeout"]

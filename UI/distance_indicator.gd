@@ -6,6 +6,12 @@ extends Control
 var distance:int
 var height:int
 
+var max_height:int
+var max_distance:int
+var max_velocity:int
+
+
+signal Max_values(max_height,max_distance,max_velocity)
 
 func _process(delta: float) -> void:
 	distance = units_scale * (player.position.x - marker.position.x)
@@ -13,3 +19,13 @@ func _process(delta: float) -> void:
 	%Distance.text = ("Distance: " + str(distance) + "M")
 	%Height.text = ("Height: " + str(height) + "M")
 	%Speed.text = ("Speed: " + "%0.2f"% (player.linear_velocity.length() * units_scale))
+	if max_height < height:
+		max_height = height
+	if max_distance < distance:
+		max_distance = distance
+	if max_velocity < player.linear_velocity.length() * units_scale:
+		max_velocity = player.linear_velocity.length() * units_scale
+
+
+func _on_player_death() -> void:
+	Max_values.emit(max_height,max_distance,max_velocity)

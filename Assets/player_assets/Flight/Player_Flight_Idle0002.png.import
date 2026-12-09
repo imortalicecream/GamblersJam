@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cg6jwesx5rvl1"
-path="res://.godot/imported/Player_Guitar_Play0001.png-6d88b50ba848d5988935ae92a108954f.ctex"
+uid="uid://dhkods6npb7vc"
+path="res://.godot/imported/Player_Flight_Idle0002.png-0c62f50f78300adf741868093e948735.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Character Guitar Animations-20261209T012140Z-1-001/Character Guitar Animations/Player_Guitar_Play0001.png"
-dest_files=["res://.godot/imported/Player_Guitar_Play0001.png-6d88b50ba848d5988935ae92a108954f.ctex"]
+source_file="res://Assets/player_assets/Flight/Player_Flight_Idle0002.png"
+dest_files=["res://.godot/imported/Player_Flight_Idle0002.png-0c62f50f78300adf741868093e948735.ctex"]
 
 [params]
 

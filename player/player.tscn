@@ -1,11 +1,14 @@
 [gd_scene format=3 uid="uid://d33kjw12evm2n"]
 
 [ext_resource type="Script" uid="uid://wbumd8l8vvto" path="res://player/player.gd" id="1_rkbax"]
-[ext_resource type="Texture2D" uid="uid://b5v8xv8ana5cm" path="res://TEST/Speaker First Pass.png" id="3_g1dw6"]
-[ext_resource type="Texture2D" uid="uid://d1qi382rfdb4m" path="res://player/assets/Player_Flight_Idle0001.png" id="3_g6k8r"]
+[ext_resource type="Texture2D" uid="uid://c0ak6ftdjp5ik" path="res://Assets/player_assets/ragdoll/Character_Ragdoll_1.png" id="2_hg6s5"]
+[ext_resource type="Texture2D" uid="uid://ch6aua3f5m0j7" path="res://Assets/player_assets/ragdoll/Character_Ragdoll_2.png" id="3_8t03j"]
+[ext_resource type="Texture2D" uid="uid://d1qi382rfdb4m" path="res://Assets/player_assets/Flight/Player_Flight_Idle0001.png" id="3_g6k8r"]
 [ext_resource type="Texture2D" uid="uid://cpll27flj47n5" path="res://TEST/Guy First Pass.png" id="3_yw30f"]
-[ext_resource type="Texture2D" uid="uid://dhkods6npb7vc" path="res://player/assets/Player_Flight_Idle0002.png" id="4_boad6"]
-[ext_resource type="Texture2D" uid="uid://d2jhkjxpymcvh" path="res://player/assets/Player_Flight_Idle0003.png" id="5_rgyib"]
+[ext_resource type="Texture2D" uid="uid://h0n52oekhjm7" path="res://Assets/player_assets/ragdoll/Character_Ragdoll_3.png" id="4_2ieo8"]
+[ext_resource type="Texture2D" uid="uid://dhkods6npb7vc" path="res://Assets/player_assets/Flight/Player_Flight_Idle0002.png" id="4_boad6"]
+[ext_resource type="Texture2D" uid="uid://dempb124t8wmn" path="res://Assets/player_assets/ragdoll/Character_Ragdoll_4 (1).png" id="5_ebec5"]
+[ext_resource type="Texture2D" uid="uid://d2jhkjxpymcvh" path="res://Assets/player_assets/Flight/Player_Flight_Idle0003.png" id="5_rgyib"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_jfmnn"]
 friction = 0.2
@@ -18,19 +21,25 @@ height = 212.0
 [sub_resource type="CircleShape2D" id="CircleShape2D_31sbn"]
 radius = 67.89698
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_31sbn"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("3_g1dw6")
-}],
-"loop": 1,
-"name": &"default",
-"speed": 5.0
-}]
-
 [sub_resource type="SpriteFrames" id="SpriteFrames_yw30f"]
 animations = [{
+"frames": [{
+"duration": 10.0,
+"texture": ExtResource("2_hg6s5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_8t03j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_2ieo8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ebec5")
+}],
+"loop": 0,
+"name": &"Crash",
+"speed": 1.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": ExtResource("3_g6k8r")
@@ -64,9 +73,9 @@ continuous_cd = 2
 linear_damp_mode = 1
 angular_damp_mode = 1
 script = ExtResource("1_rkbax")
-lift_coefficient = 6.0
-drag_coefficient = 0.2
-stall_angle = 50.0
+lift_coefficient = 5.0
+drag_coefficient = 1.0
+stall_angle = 60.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=689902809]
 position = Vector2(104, 0)
@@ -82,18 +91,12 @@ linear_damp_space_override = 1
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1034908963]
 shape = SubResource("CircleShape2D_31sbn")
 
-[node name="Speaker" type="AnimatedSprite2D" parent="." unique_id=302090800]
-visible = false
-rotation = 1.5707964
-sprite_frames = SubResource("SpriteFrames_31sbn")
-
 [node name="Guy" type="AnimatedSprite2D" parent="." unique_id=1452018041]
 unique_name_in_owner = true
 texture_filter = 1
 position = Vector2(106, -14)
 sprite_frames = SubResource("SpriteFrames_yw30f")
-animation = &"Fly"
+animation = &"Crash"
 autoplay = "Fly"
-frame_progress = 0.03756615
 
 [connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
