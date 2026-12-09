@@ -1,20 +1,22 @@
 [gd_scene format=3 uid="uid://bxcl3t6ne54eq"]
 
 [ext_resource type="Script" uid="uid://du8r2cf1nyhrk" path="res://Main/main.gd" id="1_qvhan"]
-[ext_resource type="PackedScene" uid="uid://btlueey7fvfrf" path="res://TEST/test_level.tscn" id="2_eunhr"]
+[ext_resource type="PackedScene" uid="uid://djjb6jsybl2pg" path="res://Level/level.tscn" id="2_eunhr"]
 [ext_resource type="PackedScene" uid="uid://d33kjw12evm2n" path="res://player/player.tscn" id="3_k3v36"]
 [ext_resource type="PackedScene" uid="uid://bc8pluspb56sn" path="res://UI/distance_indicator.tscn" id="4_eunhr"]
 
 [node name="Main" type="Node2D" unique_id=70120357]
 script = ExtResource("1_qvhan")
 
-[node name="Test Level" parent="." unique_id=101556015 instance=ExtResource("2_eunhr")]
+[node name="Level" parent="." unique_id=1817509654 instance=ExtResource("2_eunhr")]
 
 [node name="Player" parent="." unique_id=1091173896 instance=ExtResource("3_k3v36")]
+position = Vector2(974, -813)
 drag_coefficient = 0.001
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=565306078]
-limit_bottom = 1229
+limit_left = 0
+limit_bottom = 1080
 limit_smoothed = true
 position_smoothing_enabled = true
 position_smoothing_speed = 30.0

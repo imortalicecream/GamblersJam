@@ -5,17 +5,21 @@ var crowd_strong:bool = false
 var player: RigidBody2D
 
 @export var weak_crowd_forward:float
-@export var weak_crowd_up:float = 20.0
+@export var weak_crowd_up:float = 50000.0
 @export var strong_crowd_forward:float
-@export var strong_crowd_up:float = 40.0
+@export var strong_crowd_up:float = 1000000.0
 
 func _physics_process(delta: float) -> void:
 	if player == null:
 		return
+	var linear_x = player.linear_velocity.x
 	if not crowd_strong:
-		player.apply_central_force(Vector2(0,-400)*delta)
+		if player.linear_velocity.x < 0:
+			linear_x = player.linear_velocity.x * -1
+		player.apply_central_force(Vector2(-weak_crowd_forward/linear_x,-weak_crowd_up) * delta)
+		
 	elif crowd_strong:
-		player.apply_central_force(Vector2(0, 100 * strong_crowd_up/ player.linear_velocity.y) * delta)
+		player.apply_central_force(Vector2(0,-strong_crowd_up) * delta)
 
 
 

@@ -49,8 +49,8 @@ func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 	# Forward thrust
 	var forward := Vector2.RIGHT.rotated(current_rotation)
 
-	if Input.is_action_pressed("forward"):
-		state.apply_central_force(forward * thrust_force)
+	if Input.is_action_just_pressed("forward"):
+		state.apply_central_impulse(forward * thrust_force)
 
 	# Aerodynamics
 	var velocity := state.linear_velocity

@@ -63,8 +63,8 @@ continuous_cd = 2
 linear_damp_mode = 1
 angular_damp_mode = 1
 script = ExtResource("1_rkbax")
-drag_coefficient = 1.0
-thrust_force = 40000.0
+drag_coefficient = 2.0
+thrust_force = 10000.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=689902809]
 position = Vector2(104, 0)
