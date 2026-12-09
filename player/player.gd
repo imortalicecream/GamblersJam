@@ -29,6 +29,9 @@ func _ready() -> void:
 	angular_damp = 0.0
 	angular_damp_mode = RigidBody2D.DAMP_MODE_REPLACE
 
+func pause():
+	process_mode = Node.PROCESS_MODE_DISABLED
+
 
 func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 	var current_rotation := state.transform.get_rotation()
@@ -88,6 +91,7 @@ func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 
 	state.apply_central_force(lift_force + drag_force)
 	%Guy.speed_scale = clampf(velocity.length()/500,3,48)
+	%Jetpacks.speed_scale = clampf(velocity.length()/500,3,48)
 
 
 
@@ -105,6 +109,7 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 
 
 func you_dying():
+	%Jetpacks.hide()
 	hit_ground = true
 	lock_movement = true
 	%Guy.animation = "Crash"

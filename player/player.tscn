@@ -9,17 +9,190 @@
 [ext_resource type="Texture2D" uid="uid://dhkods6npb7vc" path="res://Assets/player_assets/Flight/Player_Flight_Idle0002.png" id="4_boad6"]
 [ext_resource type="Texture2D" uid="uid://dempb124t8wmn" path="res://Assets/player_assets/ragdoll/Character_Ragdoll_4 (1).png" id="5_ebec5"]
 [ext_resource type="Texture2D" uid="uid://d2jhkjxpymcvh" path="res://Assets/player_assets/Flight/Player_Flight_Idle0003.png" id="5_rgyib"]
+[ext_resource type="Texture2D" uid="uid://dulner8qsygu8" path="res://Assets/player_assets/Jetpacks/Jetpack_2_Active0001.png" id="8_55jnj"]
+[ext_resource type="Texture2D" uid="uid://dkyxx0axtnceb" path="res://Assets/player_assets/Jetpacks/Jetpack_2_Active0002.png" id="9_dx5ib"]
+[ext_resource type="Texture2D" uid="uid://b2ks8tqjfo5ba" path="res://Assets/player_assets/Jetpacks/Jetpack_2_Active0003.png" id="10_a2xo5"]
+[ext_resource type="Texture2D" uid="uid://dmfeh65lpdvr7" path="res://Assets/player_assets/Jetpacks/Jetpack_1_Active0001.png" id="10_wodsf"]
+[ext_resource type="Texture2D" uid="uid://bfx3wsiiqe6wl" path="res://Assets/player_assets/Jetpacks/Jetpack_1_Active0002.png" id="11_32hag"]
+[ext_resource type="Texture2D" uid="uid://oamlb5mdfw4m" path="res://Assets/player_assets/Jetpacks/Jetpack_2_Idle0001.png" id="11_art4l"]
+[ext_resource type="Texture2D" uid="uid://bsabhfche3yn7" path="res://Assets/player_assets/Jetpacks/Jetpack_2_Idle0002.png" id="12_fjxoa"]
+[ext_resource type="Texture2D" uid="uid://ppocvyei663a" path="res://Assets/player_assets/Jetpacks/Jetpack_1_Active0003.png" id="12_tqiix"]
+[ext_resource type="Texture2D" uid="uid://bgki3ucf3qedt" path="res://Assets/player_assets/Jetpacks/Jetpack_1_Idle0001.png" id="13_e7oew"]
+[ext_resource type="Texture2D" uid="uid://83kx8sa013f0" path="res://Assets/player_assets/Jetpacks/Jetpack_2_Idle0003.png" id="13_gswnw"]
+[ext_resource type="Texture2D" uid="uid://b5f674ig1ar4y" path="res://Assets/player_assets/Jetpacks/Jetpack_1_Idle0002.png" id="14_c35mf"]
+[ext_resource type="Texture2D" uid="uid://15o7yrx6i6nc" path="res://Assets/player_assets/Jetpacks/Jetpack_3_Active0001.png" id="14_xcnuv"]
+[ext_resource type="Texture2D" uid="uid://banfq1ouw8man" path="res://Assets/player_assets/Jetpacks/Jetpack_1_Idle0003.png" id="15_65viv"]
+[ext_resource type="Texture2D" uid="uid://wxv28241ghrs" path="res://Assets/player_assets/Jetpacks/Jetpack_3_Active0002.png" id="15_j55il"]
+[ext_resource type="Texture2D" uid="uid://dcnucilj41pkl" path="res://Assets/player_assets/Jetpacks/Jetpack_3_Active0003.png" id="16_hjies"]
+[ext_resource type="Texture2D" uid="uid://c5a1c6mml4ok7" path="res://Assets/player_assets/Jetpacks/Jetpack_3_Idle0001.png" id="17_mmwog"]
+[ext_resource type="Texture2D" uid="uid://bmr0spsk6vomw" path="res://Assets/player_assets/Jetpacks/Jetpack_3_Idle0002.png" id="18_8pxes"]
+[ext_resource type="Texture2D" uid="uid://bt2wxcdjwyyoe" path="res://Assets/player_assets/Jetpacks/Jetpack_3_Idle0003.png" id="19_fmu53"]
+[ext_resource type="Texture2D" uid="uid://drafpmrujudfr" path="res://Assets/player_assets/Jetpacks/Jetpack_4_Active0001.png" id="20_w7j2h"]
+[ext_resource type="Texture2D" uid="uid://bdc402hgyrpah" path="res://Assets/player_assets/Jetpacks/Jetpack_4_Active0002.png" id="21_n0b8q"]
+[ext_resource type="Texture2D" uid="uid://cuovsi6p16gjb" path="res://Assets/player_assets/Jetpacks/Jetpack_4_Active0003.png" id="22_jfgyi"]
+[ext_resource type="Texture2D" uid="uid://bgphbph41120e" path="res://Assets/player_assets/Jetpacks/Jetpack_4_Idle0001.png" id="23_237xx"]
+[ext_resource type="Texture2D" uid="uid://dtlkq8fxjvd4w" path="res://Assets/player_assets/Jetpacks/Jetpack_4_Idle0002.png" id="24_wpyo2"]
+[ext_resource type="Texture2D" uid="uid://l3d6vlwg5wyx" path="res://Assets/player_assets/Jetpacks/Jetpack_4_Idle0003.png" id="25_7crtr"]
+[ext_resource type="Texture2D" uid="uid://bcfbdktxvn2hx" path="res://Assets/player_assets/Jetpacks/Jetpack_5_Active0001.png" id="26_vgvch"]
+[ext_resource type="Texture2D" uid="uid://86h4te2wx25g" path="res://Assets/player_assets/Jetpacks/Jetpack_5_Active0002.png" id="27_a1u5o"]
+[ext_resource type="Texture2D" uid="uid://clpck7nfvpl1n" path="res://Assets/player_assets/Jetpacks/Jetpack_5_Active0003.png" id="28_3dxkp"]
+[ext_resource type="Texture2D" uid="uid://crheava88svwx" path="res://Assets/player_assets/Jetpacks/Jetpack_5_Idle0001.png" id="29_6wior"]
+[ext_resource type="Texture2D" uid="uid://ckamkig76ufkt" path="res://Assets/player_assets/Jetpacks/Jetpack_5_Idle0002.png" id="30_p5tca"]
+[ext_resource type="Texture2D" uid="uid://c077hwn4coa4b" path="res://Assets/player_assets/Jetpacks/Jetpack_5_Idle0003.png" id="31_jbx34"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_jfmnn"]
 friction = 0.2
 bounce = 0.3
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g1dw6"]
-radius = 22.0
+radius = 41.0
 height = 212.0
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_31sbn"]
 radius = 67.89698
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_31sbn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_wodsf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_32hag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_tqiix")
+}],
+"loop": 1,
+"name": &"1_Active",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_e7oew")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_c35mf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_65viv")
+}],
+"loop": 1,
+"name": &"1_Idle",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_55jnj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_dx5ib")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_a2xo5")
+}],
+"loop": 1,
+"name": &"2_Active",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_art4l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_fjxoa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_gswnw")
+}],
+"loop": 1,
+"name": &"2_Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_xcnuv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_j55il")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_hjies")
+}],
+"loop": 1,
+"name": &"3_Active",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_mmwog")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_8pxes")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_fmu53")
+}],
+"loop": 1,
+"name": &"3_Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20_w7j2h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_n0b8q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_jfgyi")
+}],
+"loop": 1,
+"name": &"4_Active",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("23_237xx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_wpyo2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_7crtr")
+}],
+"loop": 1,
+"name": &"4_Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("26_vgvch")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_a1u5o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_3dxkp")
+}],
+"loop": 1,
+"name": &"5_Active",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("29_6wior")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_p5tca")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_jbx34")
+}],
+"loop": 1,
+"name": &"5_Idle",
+"speed": 5.0
+}]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_yw30f"]
 animations = [{
@@ -73,7 +246,7 @@ continuous_cd = 2
 linear_damp_mode = 1
 angular_damp_mode = 1
 script = ExtResource("1_rkbax")
-lift_coefficient = 5.0
+lift_coefficient = 6.0
 drag_coefficient = 1.0
 stall_angle = 60.0
 
@@ -91,12 +264,19 @@ linear_damp_space_override = 1
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1034908963]
 shape = SubResource("CircleShape2D_31sbn")
 
+[node name="Jetpacks" type="AnimatedSprite2D" parent="." unique_id=1639738985]
+unique_name_in_owner = true
+position = Vector2(85, -40)
+sprite_frames = SubResource("SpriteFrames_31sbn")
+animation = &"1_Active"
+autoplay = "1_Active"
+
 [node name="Guy" type="AnimatedSprite2D" parent="." unique_id=1452018041]
 unique_name_in_owner = true
 texture_filter = 1
 position = Vector2(106, -14)
 sprite_frames = SubResource("SpriteFrames_yw30f")
-animation = &"Crash"
+animation = &"Fly"
 autoplay = "Fly"
 
 [connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
