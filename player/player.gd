@@ -1,22 +1,24 @@
 
 extends RigidBody2D
 
-const MAX_ROTATION := deg_to_rad(45.0)
-const MIN_ROTATION := deg_to_rad(-90.0)
+const MAX_ROTATION := deg_to_rad(75.0)
+const MIN_ROTATION := deg_to_rad(-75.0)
 
 @export_group("Aerodynamics")
 @export var air_density := 0.2
 @export var surface_area := 0.5
 @export var lift_coefficient := 1.5
-@export var drag_coefficient := 0.1
+@export var drag_coefficient :float = 2
 @export var stall_angle := 25.0
 @export var aero_scale := 0.01
 
 @export_group("Controls")
-@export var thrust_force := 5000.0
+@export var thrust_force := 10000.0
 @export var rotation_speed := 2.0
 @export var rotation_acceleration := 4.0
 
+
+var hit_ground:bool = false
 
 func _ready() -> void:
 	linear_damp = 0.0
@@ -82,3 +84,20 @@ func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 
 	state.apply_central_force(lift_force + drag_force)
 	%Guy.speed_scale = clampf(velocity.length()/500,3,48)
+
+
+
+func _physics_process(delta: float) -> void:
+	if hit_ground and linear_velocity.x <= 0:
+		print("MAN you deaddddd") 
+		
+
+func _on_area_2d_area_entered(area: Area2D) -> void:
+	if area.is_in_group("ground"):
+		you_dying()
+		linear_damp = 1
+		constant_force += Vector2(0,-100)
+
+
+func you_dying():
+	hit_ground = true

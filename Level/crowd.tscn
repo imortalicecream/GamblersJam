@@ -7,15 +7,15 @@
 [ext_resource type="Texture2D" uid="uid://4xaalqophvdi" path="res://Assets/Level/final_crowd/Huuuge Crowd_4.png" id="5_aanv3"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_tdpw7"]
+friction = 0.3
 bounce = 0.5
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_rclmk"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qmtf6"]
-size = Vector2(19030, 323)
+size = Vector2(19014, 124)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_uawph"]
-size = Vector2(19101, 85.5)
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_eunhr"]
 
 [sub_resource type="Animation" id="Animation_nkoin"]
 resource_name = "Jiggle_Jiggle"
@@ -130,7 +130,8 @@ _data = {
 
 [node name="Crowd" type="Node2D" unique_id=166623007]
 script = ExtResource("1_2ujgi")
-weak_crowd_forward = 30.0
+weak_crowd_up = 1500.0
+strong_crowd_up = 10000.0
 
 [node name="Crowd_Floor" type="StaticBody2D" parent="." unique_id=1435020678]
 position = Vector2(0, 367)
@@ -139,24 +140,25 @@ physics_material_override = SubResource("PhysicsMaterial_tdpw7")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Crowd_Floor" unique_id=1054403248]
 shape = SubResource("WorldBoundaryShape2D_rclmk")
 
-[node name="Weak_crowd" type="Area2D" parent="." unique_id=1461787593]
+[node name="Weak_crowd" type="Area2D" parent="." unique_id=1461787593 groups=["ground"]]
 position = Vector2(0, 167)
 collision_layer = 2
 collision_mask = 2
 linear_damp = 3.759
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Weak_crowd" unique_id=1298242322]
-position = Vector2(-3847, 0)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Weak_crowd" unique_id=1298242322 groups=["ground"]]
+position = Vector2(0, 62)
 shape = SubResource("RectangleShape2D_qmtf6")
 
-[node name="Strong_crowd" type="Area2D" parent="." unique_id=316530696]
+[node name="Strong_crowd" type="Area2D" parent="." unique_id=316530696 groups=["ground"]]
 position = Vector2(0, 292)
 collision_layer = 2
 collision_mask = 2
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Strong_crowd" unique_id=132457344]
-position = Vector2(-3847, 0)
-shape = SubResource("RectangleShape2D_uawph")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Strong_crowd" unique_id=132457344 groups=["ground"]]
+light_mask = 3
+visibility_layer = 3
+shape = SubResource("WorldBoundaryShape2D_eunhr")
 
 [node name="Crowd_animator" type="AnimationPlayer" parent="." unique_id=1302717506]
 libraries/ = SubResource("AnimationLibrary_aanv3")
@@ -164,23 +166,23 @@ autoplay = &"Jiggle_Jiggle"
 
 [node name="Layer1" type="Sprite2D" parent="." unique_id=578551590]
 z_index = 10
-position = Vector2(-3840, 0)
+position = Vector2(-91, 0)
 texture = ExtResource("2_fd0v6")
 
 [node name="Layer2" type="Sprite2D" parent="." unique_id=1197380514]
 z_index = 9
-position = Vector2(-3840, 0)
+position = Vector2(-91, 0)
 texture = ExtResource("3_nkoin")
 region_rect = Rect2(0, 0, 3840, 1080)
 
 [node name="Layer3" type="Sprite2D" parent="." unique_id=986722046]
 z_index = 7
-position = Vector2(-3902, 0)
+position = Vector2(-153, 0)
 texture = ExtResource("4_o27jl")
 
 [node name="Layer4" type="Sprite2D" parent="." unique_id=1488034746]
 z_index = 6
-position = Vector2(-3840, 0)
+position = Vector2(-91, 0)
 texture = ExtResource("5_aanv3")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1758877621]

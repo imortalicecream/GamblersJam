@@ -12,7 +12,6 @@ script = ExtResource("1_qvhan")
 
 [node name="Player" parent="." unique_id=1091173896 instance=ExtResource("3_k3v36")]
 position = Vector2(974, -813)
-drag_coefficient = 0.001
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=565306078]
 limit_left = 0

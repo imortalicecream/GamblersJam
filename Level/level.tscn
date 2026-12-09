@@ -77,7 +77,7 @@ position = Vector2(954, 583)
 texture = ExtResource("3_52x1o")
 
 [node name="Crowd" parent="." unique_id=166623007 instance=ExtResource("1_o6mkr")]
-position = Vector2(13474, 580)
+position = Vector2(9769, 583)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=761420572]
 position = Vector2(20782, 581)
