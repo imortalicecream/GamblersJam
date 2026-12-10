@@ -1,17 +1,136 @@
 [gd_scene format=3 uid="uid://mumcgn2ywgex"]
 
 [ext_resource type="Script" uid="uid://ci1tb0k5i7tyn" path="res://Minigame/guitar_minigame.gd" id="1_nrkfp"]
-[ext_resource type="Texture2D" uid="uid://c4xac12b3kq1n" path="res://Assets/Minigame/Beeg Sleeve.png" id="2_mne14"]
-[ext_resource type="Texture2D" uid="uid://baehtt1sc0wob" path="res://Assets/Minigame/Beeg Guitar 1.png" id="3_sedfw"]
-[ext_resource type="Texture2D" uid="uid://cqn65t4vpdaga" path="res://Assets/Minigame/Beeg Hand.png" id="4_prrq1"]
+[ext_resource type="Texture2D" uid="uid://gihy65qhndms" path="res://Assets/Minigame/Weird Hand Game Stuff/Beeg_Arm0001.png" id="2_m7i8t"]
+[ext_resource type="Texture2D" uid="uid://b1wj712bas4wf" path="res://Assets/Minigame/Weird Hand Game Stuff/Beeg_Hand0001.png" id="2_nrkfp"]
+[ext_resource type="Texture2D" uid="uid://bevfsfa27kox5" path="res://Assets/Minigame/Weird Hand Game Stuff/Beeg_Hand0002.png" id="3_mne14"]
+[ext_resource type="Texture2D" uid="uid://vg5o2mhdstp2" path="res://Assets/Minigame/Weird Hand Game Stuff/Beeg_Arm0002.png" id="3_qvy3x"]
+[ext_resource type="Texture2D" uid="uid://dbwj2yd68xpjm" path="res://Assets/Minigame/Weird Hand Game Stuff/Beeg_Hand0003.png" id="4_sedfw"]
+[ext_resource type="Texture2D" uid="uid://vi3rv52qp5e0" path="res://Assets/Minigame/Weird Hand Game Stuff/Beeg_Arm0003.png" id="4_sv1cj"]
+[ext_resource type="Texture2D" uid="uid://ciespfrpmtusd" path="res://Assets/Minigame/Weird Hand Game Stuff/Beeg_guitar0001.png" id="5_avxkg"]
 [ext_resource type="PackedScene" uid="uid://ddmtkb6yqt4bm" path="res://Minigame/fret.tscn" id="5_k8dbb"]
+[ext_resource type="Texture2D" uid="uid://daictcda6i57h" path="res://Assets/Minigame/Weird Hand Game Stuff/Beeg_guitar0002.png" id="6_aoc5v"]
+[ext_resource type="Texture2D" uid="uid://cahy3c4s5norn" path="res://Assets/Minigame/Weird Hand Game Stuff/Beeg_guitar0003.png" id="7_g1l63"]
+[ext_resource type="Texture2D" uid="uid://codpwnbd28v06" path="res://Assets/Minigame/Speaker Amps/Speaker_5_El Diablo.png" id="12_qvy3x"]
+[ext_resource type="Texture2D" uid="uid://bj3cxvhq2tvd1" path="res://Assets/Minigame/Speaker Amps/Speaker_1_Sound_Master.png" id="13_4h7st"]
+[ext_resource type="Texture2D" uid="uid://buvce45hvdtww" path="res://Assets/Minigame/Speaker Amps/Speaker_2_Sound_Master_2.png" id="14_ai1wm"]
+[ext_resource type="Texture2D" uid="uid://5sp464hnilco" path="res://Assets/Minigame/Speaker Amps/Speaker_3_Audiotron3000.png" id="15_xg6qb"]
+[ext_resource type="Texture2D" uid="uid://cho4t6n3c2q8x" path="res://Assets/Minigame/Speaker Amps/Speaker_4_Sonic_Boom.png" id="16_scq1l"]
+[ext_resource type="Texture2D" uid="uid://dd7y2p5ksj6qs" path="res://Assets/Minigame/Speaker Amps/Speaker_0_Kaboom_Box.png" id="17_b6os4"]
+[ext_resource type="Texture2D" uid="uid://dyucbalxyh47d" path="res://Assets/Minigame/Speaker Amps/Colours and Numbers - EL DIABLO.png" id="18_b6os4"]
+[ext_resource type="Texture2D" uid="uid://u5lqt3hcgq1k" path="res://Assets/Minigame/Speaker Amps/Colour and Numbers.png" id="18_scq1l"]
+[ext_resource type="Texture2D" uid="uid://cwae8o8f46wtf" path="res://Assets/Minigame/Speaker Amps/Knob - El DIABLO.png" id="19_b6os4"]
+[ext_resource type="Texture2D" uid="uid://bvv1vqhinbyxy" path="res://Assets/Minigame/Speaker Amps/Knob.png" id="20_3lrkt"]
+[ext_resource type="Texture2D" uid="uid://duwbgfqpg0d2a" path="res://Assets/Level/Stage 2.png" id="22_4lewt"]
+[ext_resource type="Script" uid="uid://dlvuwceeyf2aq" path="res://Main/custscene.gd" id="22_busoc"]
+[ext_resource type="Texture2D" uid="uid://dpoos38fcyehg" path="res://Assets/Level/Explosion Longer-20261210T080608Z-1-001/Explosion Longer/Explosion_Longer0001.png" id="23_4lewt"]
+[ext_resource type="Texture2D" uid="uid://de3v6pefsbbj4" path="res://Assets/Level/Explosion Longer-20261210T080608Z-1-001/Explosion Longer/Explosion_Longer0002.png" id="24_xc0h8"]
+[ext_resource type="Texture2D" uid="uid://bgd8ti7i5ptf" path="res://Assets/Level/Explosion Longer-20261210T080608Z-1-001/Explosion Longer/Explosion_Longer0003.png" id="25_2plt1"]
+[ext_resource type="Texture2D" uid="uid://c5dfoooo70bgl" path="res://Assets/Level/Explosion Longer-20261210T080608Z-1-001/Explosion Longer/Explosion_Longer0004.png" id="26_sd812"]
+[ext_resource type="Texture2D" uid="uid://dhy3fltbsikw1" path="res://Assets/Level/Explosion Longer-20261210T080608Z-1-001/Explosion Longer/Explosion_Longer0005.png" id="27_8u1mk"]
+[ext_resource type="Texture2D" uid="uid://djum4yolyjedw" path="res://Assets/Level/Explosion Longer-20261210T080608Z-1-001/Explosion Longer/Explosion_Longer0006.png" id="28_chym7"]
+[ext_resource type="Texture2D" uid="uid://chgdrd65ebyk8" path="res://Assets/Level/Explosion Longer-20261210T080608Z-1-001/Explosion Longer/Explosion_Longer0007.png" id="29_hfhky"]
+[ext_resource type="Texture2D" uid="uid://bi136p5y156hh" path="res://Assets/Level/Explosion Longer-20261210T080608Z-1-001/Explosion Longer/Explosion_Longer0008.png" id="30_oori2"]
+[ext_resource type="Texture2D" uid="uid://bcgc4hy8dhni1" path="res://Assets/Level/Explosion Longer-20261210T080608Z-1-001/Explosion Longer/Explosion_Longer0009.png" id="31_8b58p"]
+[ext_resource type="Texture2D" uid="uid://dnx1k1bkrcc0r" path="res://Assets/Level/Explosion Longer-20261210T080608Z-1-001/Explosion Longer/Explosion_Longer0010.png" id="32_hrdmr"]
+[ext_resource type="Texture2D" uid="uid://6730xwad7ojw" path="res://Assets/Level/Explosion Longer-20261210T080608Z-1-001/Explosion Longer/Explosion_Longer0011.png" id="33_2iq20"]
+[ext_resource type="Texture2D" uid="uid://ciwtch8bem0kc" path="res://Assets/Level/Explosion Longer-20261210T080608Z-1-001/Explosion Longer/Explosion_Longer0012.png" id="34_ge3ed"]
+[ext_resource type="Texture2D" uid="uid://cn4wj0t587bx4" path="res://Assets/Level/Explosion Longer-20261210T080608Z-1-001/Explosion Longer/Explosion_Longer0013.png" id="35_k6piw"]
+[ext_resource type="Texture2D" uid="uid://bxd4hwjln2ea8" path="res://Assets/Level/Explosion Longer-20261210T080608Z-1-001/Explosion Longer/Explosion_Longer0014.png" id="36_roihj"]
+[ext_resource type="Texture2D" uid="uid://ce7uw754mw07a" path="res://Assets/Level/Explosion Longer-20261210T080608Z-1-001/Explosion Longer/Explosion_Longer0015.png" id="37_s2g57"]
+[ext_resource type="Texture2D" uid="uid://c6gp7m61cym15" path="res://Assets/Speaker/Speaker_0_Idle0001.png" id="38_dfnl8"]
+[ext_resource type="Texture2D" uid="uid://23dnt12aevtj" path="res://Assets/Speaker/Speaker_0_Idle0002.png" id="39_yceke"]
+[ext_resource type="Texture2D" uid="uid://46072h6aa0nj" path="res://Assets/Speaker/Speaker_0_Idle0003.png" id="40_mg4jt"]
+[ext_resource type="Texture2D" uid="uid://cxpemsdx332df" path="res://Assets/Speaker/Speaker_1_Idle0001.png" id="41_rnd8i"]
+[ext_resource type="Texture2D" uid="uid://blbuyew28gkqo" path="res://Assets/Speaker/Speaker_1_Idle0002.png" id="42_itb6b"]
+[ext_resource type="Texture2D" uid="uid://2pl5gusvb1nd" path="res://Assets/Speaker/Speaker_1_Idle0003.png" id="43_7ndq6"]
+[ext_resource type="Texture2D" uid="uid://bou476uicdybb" path="res://Assets/Speaker/Speaker_2_Idle0001.png" id="44_writq"]
+[ext_resource type="Texture2D" uid="uid://drug0mic0xpdm" path="res://Assets/Speaker/Speaker_2_Idle0002.png" id="45_22lil"]
+[ext_resource type="Texture2D" uid="uid://bftgwehr7fq6l" path="res://Assets/Speaker/Speaker_2_Idle0003.png" id="46_wnain"]
+[ext_resource type="Texture2D" uid="uid://ypa5wxarnphf" path="res://Assets/Speaker/Speaker_3_Idle0001.png" id="47_njkm3"]
+[ext_resource type="Texture2D" uid="uid://b7fsdj4wvtnfc" path="res://Assets/Speaker/Speaker_3_Idle0002.png" id="48_eo8ct"]
+[ext_resource type="Texture2D" uid="uid://bcw4qq52gsjvj" path="res://Assets/Speaker/Speaker_3_Idle0003.png" id="49_ny84v"]
+[ext_resource type="Texture2D" uid="uid://babko4mh8gu6t" path="res://Assets/Speaker/Speaker_4_Idle0001.png" id="50_6hdvr"]
+[ext_resource type="Texture2D" uid="uid://bltkv37g4pq5r" path="res://Assets/Speaker/Speaker_4_Idle0002.png" id="51_7oxwe"]
+[ext_resource type="Texture2D" uid="uid://ndagdlwoq2mg" path="res://Assets/Speaker/Speaker_4_Idle0003.png" id="52_0d7v2"]
+[ext_resource type="Texture2D" uid="uid://cdnoumg81754k" path="res://Assets/Speaker/Speaker_5_Idle0001.png" id="53_hrsai"]
+[ext_resource type="Texture2D" uid="uid://b8cr03phi7wer" path="res://Assets/Speaker/Speaker_5_Idle0002.png" id="54_16g6o"]
+[ext_resource type="Texture2D" uid="uid://cly8s4vhcwcbd" path="res://Assets/Speaker/Speaker_5_Idle0003.png" id="55_t6cr4"]
+[ext_resource type="Texture2D" uid="uid://cg6jwesx5rvl1" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Play0001.png" id="56_oqkac"]
+[ext_resource type="Texture2D" uid="uid://dyswwdkgjlatb" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Play0002.png" id="57_1biay"]
+[ext_resource type="Texture2D" uid="uid://b4sqxopck1vkb" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Play0003.png" id="58_wsib2"]
+[ext_resource type="Texture2D" uid="uid://33eta4vbna66" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Play0004.png" id="59_8ri7n"]
+[ext_resource type="Texture2D" uid="uid://b6yqf51hu176v" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Play0005.png" id="60_m78ml"]
+[ext_resource type="Texture2D" uid="uid://8n6lwnh0gstr" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Play0006.png" id="61_7vncm"]
+[ext_resource type="Texture2D" uid="uid://1eaa1il2craa" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Play0007.png" id="62_p6gna"]
+[ext_resource type="Texture2D" uid="uid://6iblkohtmrmx" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Roll0001.png" id="63_8epf5"]
+[ext_resource type="Texture2D" uid="uid://c74hhytod0q12" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Roll0002.png" id="64_srmqw"]
+[ext_resource type="Texture2D" uid="uid://b62rnj4nhqma2" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Roll0003.png" id="65_yhass"]
+[ext_resource type="Texture2D" uid="uid://cfopv5exehq1e" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Roll0004.png" id="66_ld7w6"]
+[ext_resource type="Texture2D" uid="uid://ikit5l55rxma" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Roll0005.png" id="67_ktynu"]
+[ext_resource type="Texture2D" uid="uid://btaq8o37bg77t" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Roll0006.png" id="68_7hnsc"]
+[ext_resource type="Texture2D" uid="uid://cnkv8s6jcktu7" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Roll0007.png" id="69_c6u2k"]
+[ext_resource type="Texture2D" uid="uid://cv443gylv7pus" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Roll0008.png" id="70_usriy"]
+[ext_resource type="Texture2D" uid="uid://cgbnd5fc80o8s" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Roll_Idle0001.png" id="71_oqhv8"]
+[ext_resource type="Texture2D" uid="uid://2a3y00y6q6ob" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Roll_Idle0002.png" id="72_i4elc"]
+[ext_resource type="Texture2D" uid="uid://cvn6axqjoaum4" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Roll_Idle0003.png" id="73_puegt"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_k8dbb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_m7i8t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_qvy3x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_sv1cj")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_prrq1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_avxkg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_aoc5v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_g1l63")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_31sbn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_nrkfp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_mne14")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_sedfw")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_31sbn"]
-size = Vector2(41, 187)
+size = Vector2(78, 187)
 
-[sub_resource type="Animation" id="Animation_u8hp2"]
-resource_name = "Decend"
-length = 3.0000000000000004
+[sub_resource type="Animation" id="Animation_nrkfp"]
+resource_name = "Finale"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -19,10 +138,10 @@ tracks/0/path = NodePath("Arm:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 3),
-"transitions": PackedFloat32Array(1, 1),
+"times": PackedFloat32Array(1),
+"transitions": PackedFloat32Array(-2),
 "update": 0,
-"values": [Vector2(-358.5, -83), Vector2(891, -83)]
+"values": [Vector2(861, -83)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -31,10 +150,10 @@ tracks/1/path = NodePath("Hand:position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 3),
-"transitions": PackedFloat32Array(1, 1),
+"times": PackedFloat32Array(1),
+"transitions": PackedFloat32Array(-2),
 "update": 0,
-"values": [Vector2(-492.5, 0), Vector2(825.5, 0)]
+"values": [Vector2(823, 0)]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
@@ -43,14 +162,64 @@ tracks/2/path = NodePath("Arm:rotation")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(0, 3),
+"times": PackedFloat32Array(1),
+"transitions": PackedFloat32Array(-2),
+"update": 0,
+"values": [-0.42586035]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Hand:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(1),
+"transitions": PackedFloat32Array(-2),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_u8hp2"]
+resource_name = "Left_to_right"
+length = 2.0
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Arm:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-254.5, -83), Vector2(842, -100)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Hand:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-388.5, 0), Vector2(781, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Arm:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1.9999999),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [0.0, -0.32607472]
 }
-
-[sub_resource type="Animation" id="Animation_6ukln"]
-resource_name = "Left_to_Right"
 
 [sub_resource type="Animation" id="Animation_2etfx"]
 length = 0.001
@@ -90,87 +259,1211 @@ tracks/2/keys = {
 "update": 0,
 "values": [0.0]
 }
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Hand:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Arm:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Guitar:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Hand:modulate")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Hand:visible")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Guitar:visible")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Arm:visible")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Amp:visible")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Amp:modulate")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Control:visible")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Control:modulate")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_4lewt"]
+resource_name = "hide_ui"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Arm:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(2, 2),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Guitar:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(2, 2),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Hand:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(2, 2),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Hand:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(2, 2),
+"update": 1,
+"values": [true, false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Guitar:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(2, 2),
+"update": 1,
+"values": [true, false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Arm:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(2, 2),
+"update": 1,
+"values": [true, false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Amp:visible")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(2, 2),
+"update": 1,
+"values": [true, false]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Amp:modulate")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(2, 2),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Control:visible")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Control:modulate")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_ro3w8"]
 _data = {
-&"Decend": SubResource("Animation_u8hp2"),
-&"Left_to_Right": SubResource("Animation_6ukln"),
-&"RESET": SubResource("Animation_2etfx")
+&"Finale": SubResource("Animation_nrkfp"),
+&"Left_to_right": SubResource("Animation_u8hp2"),
+&"RESET": SubResource("Animation_2etfx"),
+&"hide_ui": SubResource("Animation_4lewt")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mne14"]
+size = Vector2(20, 176)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qhxmq"]
+size = Vector2(20, 176)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sv1cj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_4h7st")
+}],
+"loop": 1,
+"name": &"Speaker_1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_ai1wm")
+}],
+"loop": 1,
+"name": &"Speaker_2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_xg6qb")
+}],
+"loop": 1,
+"name": &"Speaker_3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_scq1l")
+}],
+"loop": 1,
+"name": &"Speaker_4",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_qvy3x")
+}],
+"loop": 1,
+"name": &"Speaker_5",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_b6os4")
+}],
+"loop": 1,
+"name": &"speaker_0",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qhxmq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_b6os4")
+}],
+"loop": 1,
+"name": &"El_Diablo",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_scq1l")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ej5aj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("19_b6os4")
+}],
+"loop": 1,
+"name": &"El_Diablo",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20_3lrkt")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="Animation" id="Animation_2plt1"]
+resource_name = "1"
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Amp_backs/Background/Nob:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.90000004),
+"transitions": PackedFloat32Array(-2, -2, -2, -2, -2, -2, -2, -2, -2, -2),
+"update": 0,
+"values": [-0.4712389, -0.57072264, -0.43982297, -0.5061455, -0.43982297, -0.54105204, -0.36128315, -0.5550147, -0.3944444, -0.53232545]
+}
+
+[sub_resource type="Animation" id="Animation_sd812"]
+resource_name = "2"
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Amp_backs/Background/Nob:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.90000004),
+"transitions": PackedFloat32Array(-2, -2, -2, -2, -2, -2, -2, -2, -2, -2),
+"update": 0,
+"values": [-0.0418879, 0.12391838, -0.20943952, 0.10821041362364824, -0.10995574, 0.09424778, -0.20071286, 0.040142573, -0.28797933, 0.10297442]
+}
+
+[sub_resource type="Animation" id="Animation_8u1mk"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Amp_backs/Background/Nob:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.57072264]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_chym7"]
+_data = {
+&"1": SubResource("Animation_2plt1"),
+&"2": SubResource("Animation_sd812"),
+&"RESET": SubResource("Animation_8u1mk")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4lewt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("23_4lewt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_xc0h8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_2plt1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_sd812")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_8u1mk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_chym7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_hfhky")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_oori2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_8b58p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_hrdmr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_2iq20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_ge3ed")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_k6piw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_roihj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_s2g57")
+}],
+"loop": 0,
+"name": &"Explode",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xc0h8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("38_dfnl8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_yceke")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_mg4jt")
+}],
+"loop": 1,
+"name": &"LVL_0",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("41_rnd8i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_itb6b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_7ndq6")
+}],
+"loop": 1,
+"name": &"LVL_1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("44_writq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_22lil")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_wnain")
+}],
+"loop": 1,
+"name": &"LVL_2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("47_njkm3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_eo8ct")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_ny84v")
+}],
+"loop": 1,
+"name": &"LVL_3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("50_6hdvr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_7oxwe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_0d7v2")
+}],
+"loop": 1,
+"name": &"LVL_4",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("53_hrsai")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_16g6o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_t6cr4")
+}],
+"loop": 1,
+"name": &"LVL_5",
+"speed": 6.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2plt1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("56_oqkac")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_1biay")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_wsib2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_8ri7n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_m78ml")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_7vncm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_p6gna")
+}],
+"loop": 1,
+"name": &"Play",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("63_8epf5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_srmqw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_yhass")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_ld7w6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_ktynu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_7hnsc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_c6u2k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_usriy")
+}],
+"loop": 0,
+"name": &"Roll",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("71_oqhv8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_i4elc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_puegt")
+}],
+"loop": 1,
+"name": &"Roll_Idle",
+"speed": 6.0
+}]
+
+[sub_resource type="Animation" id="Animation_xc0h8"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("%Custscene/../Amp/Amp_backs/Background:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"speaker_0"]
+}
+
+[sub_resource type="Animation" id="Animation_p0yui"]
+resource_name = "Speaker_0"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Speaker:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"LVL_0"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Player_guitar:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-56, 55)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("%Custscene/../Amp/Amp_backs/Background:animation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"speaker_0"]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("%Custscene/../Amp/Amp_backs/Background/Nob:animation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("%Custscene/../Amp/Amp_backs/Background/colours_and_numbers:animation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+
+[sub_resource type="Animation" id="Animation_ui22w"]
+resource_name = "Speaker_1"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("%Speaker:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"LVL_1"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("%Player_guitar:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-42, 18)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("%Custscene/../Amp/Amp_backs/Background:animation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"Speaker_1"]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("%Custscene/../Amp/Amp_backs/Background/Nob:animation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("%Custscene/../Amp/Amp_backs/Background/colours_and_numbers:animation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+
+[sub_resource type="Animation" id="Animation_n8fxw"]
+resource_name = "Speaker_2"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Speaker:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"LVL_2"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Player_guitar:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-37, -9)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("%Custscene/../Amp/Amp_backs/Background:animation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"Speaker_2"]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("%Custscene/../Amp/Amp_backs/Background/Nob:animation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("%Custscene/../Amp/Amp_backs/Background/colours_and_numbers:animation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+
+[sub_resource type="Animation" id="Animation_8xxw2"]
+resource_name = "Speaker_3"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Speaker:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"LVL_3"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Player_guitar:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-37, -57)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("%Custscene/../Amp/Amp_backs/Background:animation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"Speaker_3"]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("%Custscene/../Amp/Amp_backs/Background/Nob:animation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("%Custscene/../Amp/Amp_backs/Background/colours_and_numbers:animation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+
+[sub_resource type="Animation" id="Animation_cbv8q"]
+resource_name = "Speaker_4"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Speaker:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"LVL_4"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Player_guitar:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-58.94, -112.645)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("%Custscene/../Amp/Amp_backs/Background:animation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"Speaker_4"]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("%Custscene/../Amp/Amp_backs/Background/Nob:animation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("%Custscene/../Amp/Amp_backs/Background/colours_and_numbers:animation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+
+[sub_resource type="Animation" id="Animation_434wr"]
+resource_name = "Speaker_5"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Speaker:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"LVL_5"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Player_guitar:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-58.94, -261)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("%Custscene/../Amp/Amp_backs/Background:animation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"Speaker_5"]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("%Custscene/../Amp/Amp_backs/Background/Nob:animation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"El_Diablo"]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("%Custscene/../Amp/Amp_backs/Background/colours_and_numbers:animation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"El_Diablo"]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_sd812"]
+_data = {
+&"RESET": SubResource("Animation_xc0h8"),
+&"Speaker_0": SubResource("Animation_p0yui"),
+&"Speaker_1": SubResource("Animation_ui22w"),
+&"Speaker_2": SubResource("Animation_n8fxw"),
+&"Speaker_3": SubResource("Animation_8xxw2"),
+&"Speaker_4": SubResource("Animation_cbv8q"),
+&"Speaker_5": SubResource("Animation_434wr")
 }
 
 [node name="Guitar_minigame" type="Node2D" unique_id=1254722868]
 position = Vector2(1206, 296)
 script = ExtResource("1_nrkfp")
+red_Hex = Color(0.63529414, 0.14901961, 0.2, 1)
+Grey_hex = Color(0.7529412, 0.79607844, 0.8627451, 1)
+Dark_Hex = Color(0.09411765, 0.078431375, 0.14509805, 1)
 
-[node name="Arm" type="Sprite2D" parent="." unique_id=191834815]
+[node name="Arm" type="AnimatedSprite2D" parent="." unique_id=230250872]
 position = Vector2(-232.5, -83)
-texture = ExtResource("2_mne14")
+sprite_frames = SubResource("SpriteFrames_k8dbb")
+autoplay = "default"
+frame_progress = 0.89946324
 
-[node name="Guitar" type="Sprite2D" parent="." unique_id=976637152]
-texture = ExtResource("3_sedfw")
-
-[node name="Hand" type="Sprite2D" parent="." unique_id=714669617]
-modulate = Color(1, 1, 1, 0.78431374)
-position = Vector2(-366.5, 0)
-texture = ExtResource("4_prrq1")
-
-[node name="Hand_area" type="Area2D" parent="Hand" unique_id=889871735]
-position = Vector2(-69.5, 0)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Hand/Hand_area" unique_id=290079042]
-position = Vector2(2.5, -44.5)
-shape = SubResource("RectangleShape2D_31sbn")
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=345329274]
-libraries/ = SubResource("AnimationLibrary_ro3w8")
+[node name="Guitar" type="AnimatedSprite2D" parent="." unique_id=1935116212]
+sprite_frames = SubResource("SpriteFrames_prrq1")
+autoplay = "default"
+frame_progress = 0.06326027
 
 [node name="Control" type="Control" parent="." unique_id=1214732125]
 layout_mode = 3
-anchors_preset = 0
-offset_left = -438.0
-offset_top = -110.0
-offset_right = 710.0
-offset_bottom = 40.0
-
-[node name="HBoxContainer" type="HBoxContainer" parent="Control" unique_id=221669238]
-layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Fret" parent="Control/HBoxContainer" unique_id=1215739517 instance=ExtResource("5_k8dbb")]
+[node name="Fret_container" type="HBoxContainer" parent="Control" unique_id=221669238]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -435.0
+offset_top = -119.0
+offset_right = 655.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Fret" parent="Control/Fret_container" unique_id=1215739517 instance=ExtResource("5_k8dbb")]
+unique_name_in_owner = true
 layout_mode = 2
 
-[node name="Fret2" parent="Control/HBoxContainer" unique_id=1594583655 instance=ExtResource("5_k8dbb")]
+[node name="Fret2" parent="Control/Fret_container" unique_id=1594583655 instance=ExtResource("5_k8dbb")]
 layout_mode = 2
 
-[node name="Fret3" parent="Control/HBoxContainer" unique_id=1862139709 instance=ExtResource("5_k8dbb")]
+[node name="Fret3" parent="Control/Fret_container" unique_id=1862139709 instance=ExtResource("5_k8dbb")]
 layout_mode = 2
 
-[node name="Fret4" parent="Control/HBoxContainer" unique_id=165180625 instance=ExtResource("5_k8dbb")]
+[node name="Fret4" parent="Control/Fret_container" unique_id=165180625 instance=ExtResource("5_k8dbb")]
 layout_mode = 2
 
-[node name="Fret5" parent="Control/HBoxContainer" unique_id=1621193572 instance=ExtResource("5_k8dbb")]
+[node name="Fret5" parent="Control/Fret_container" unique_id=1621193572 instance=ExtResource("5_k8dbb")]
 layout_mode = 2
 
-[node name="Fret6" parent="Control/HBoxContainer" unique_id=482153359 instance=ExtResource("5_k8dbb")]
+[node name="Fret6" parent="Control/Fret_container" unique_id=482153359 instance=ExtResource("5_k8dbb")]
 layout_mode = 2
 
-[node name="Fret7" parent="Control/HBoxContainer" unique_id=1890272594 instance=ExtResource("5_k8dbb")]
+[node name="Fret7" parent="Control/Fret_container" unique_id=1890272594 instance=ExtResource("5_k8dbb")]
 layout_mode = 2
 
-[node name="Fret8" parent="Control/HBoxContainer" unique_id=553067811 instance=ExtResource("5_k8dbb")]
+[node name="Fret8" parent="Control/Fret_container" unique_id=553067811 instance=ExtResource("5_k8dbb")]
 layout_mode = 2
 
-[node name="Fret9" parent="Control/HBoxContainer" unique_id=961235451 instance=ExtResource("5_k8dbb")]
+[node name="Fret9" parent="Control/Fret_container" unique_id=961235451 instance=ExtResource("5_k8dbb")]
 layout_mode = 2
 
-[node name="Fret10" parent="Control/HBoxContainer" unique_id=1823493321 instance=ExtResource("5_k8dbb")]
+[node name="Fret10" parent="Control/Fret_container" unique_id=1823493321 instance=ExtResource("5_k8dbb")]
 layout_mode = 2
 
-[node name="Fret11" parent="Control/HBoxContainer" unique_id=397989873 instance=ExtResource("5_k8dbb")]
+[node name="Fret11" parent="Control/Fret_container" unique_id=397989873 instance=ExtResource("5_k8dbb")]
 layout_mode = 2
+
+[node name="Hand" type="AnimatedSprite2D" parent="." unique_id=683780277]
+position = Vector2(-366.5, 0)
+sprite_frames = SubResource("SpriteFrames_31sbn")
+autoplay = "default"
+frame_progress = 0.3331069
+
+[node name="Hand_area" type="Area2D" parent="Hand" unique_id=889871735 groups=["Fret"]]
+position = Vector2(-69.5, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hand/Hand_area" unique_id=290079042]
+position = Vector2(-0.06677246, -44.5)
+shape = SubResource("RectangleShape2D_31sbn")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=345329274]
+unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_ro3w8")
+autoplay = &"Left_to_right"
+playback_default_blend_time = 1.0
+
+[node name="Rebound" type="Area2D" parent="." unique_id=1224255249 groups=["Rebound"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Rebound" unique_id=824438162]
+position = Vector2(705, -45)
+shape = SubResource("RectangleShape2D_mne14")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Rebound" unique_id=1533659619]
+position = Vector2(-491, -55)
+shape = SubResource("RectangleShape2D_qhxmq")
+
+[node name="Amp" type="Control" parent="." unique_id=1437088341]
+z_index = 10
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Amp_backs" type="TextureRect" parent="Amp" unique_id=961720681]
+custom_minimum_size = Vector2(642, 544)
+layout_mode = 0
+anchor_left = -2.225
+anchor_top = 5.275
+anchor_right = 13.825
+anchor_bottom = 18.875
+pivot_offset = Vector2(642, 544)
+metadata/_edit_use_anchors_ = true
+
+[node name="Background" type="AnimatedSprite2D" parent="Amp/Amp_backs" unique_id=388693042]
+position = Vector2(321, 272)
+sprite_frames = SubResource("SpriteFrames_sv1cj")
+animation = &"speaker_0"
+
+[node name="colours_and_numbers" type="AnimatedSprite2D" parent="Amp/Amp_backs/Background" unique_id=638775615]
+sprite_frames = SubResource("SpriteFrames_qhxmq")
+animation = &"El_Diablo"
+
+[node name="Nob" type="AnimatedSprite2D" parent="Amp/Amp_backs/Background" unique_id=1761043289]
+position = Vector2(-18, 121)
+rotation = -0.57072264
+sprite_frames = SubResource("SpriteFrames_ej5aj")
+animation = &"El_Diablo"
+offset = Vector2(-55, 0)
+
+[node name="Amp_anims" type="AnimationPlayer" parent="Amp" unique_id=1574554318]
+libraries/ = SubResource("AnimationLibrary_chym7")
+autoplay = &"1"
+
+[node name="Stage" type="Sprite2D" parent="." unique_id=809412184]
+position = Vector2(-246, 244)
+texture = ExtResource("22_4lewt")
+
+[node name="Custscene" type="Node2D" parent="." unique_id=1559078096]
+unique_name_in_owner = true
+position = Vector2(-988, 247)
+script = ExtResource("22_busoc")
+
+[node name="Explosion" type="AnimatedSprite2D" parent="Custscene" unique_id=1236935010]
+unique_name_in_owner = true
+visible = false
+z_index = 10
+position = Vector2(223, 0)
+sprite_frames = SubResource("SpriteFrames_4lewt")
+animation = &"Explode"
+
+[node name="Speaker" type="AnimatedSprite2D" parent="Custscene" unique_id=87498526]
+unique_name_in_owner = true
+position = Vector2(-32, 0)
+sprite_frames = SubResource("SpriteFrames_xc0h8")
+animation = &"LVL_5"
+
+[node name="Player_guitar" type="AnimatedSprite2D" parent="Custscene" unique_id=238562010]
+unique_name_in_owner = true
+position = Vector2(-58.94, -261)
+sprite_frames = SubResource("SpriteFrames_2plt1")
+animation = &"Play"
+autoplay = "Play"
+
+[node name="Preset" type="AnimationPlayer" parent="Custscene" unique_id=684857083]
+libraries/ = SubResource("AnimationLibrary_sd812")
+autoplay = &"Speaker_0"
 
 [connection signal="area_entered" from="Hand/Hand_area" to="." method="_on_hand_area_area_entered"]
+[connection signal="area_exited" from="Hand/Hand_area" to="." method="_on_hand_area_area_exited"]
+[connection signal="area_entered" from="Rebound" to="." method="_on_rebound_area_entered"]
+[connection signal="animation_finished" from="Custscene/Player_guitar" to="Custscene" method="_on_player_guitar_animation_finished"]
