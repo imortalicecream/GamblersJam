@@ -1,11 +1,13 @@
 [gd_scene format=4 uid="uid://djjb6jsybl2pg"]
 
-[ext_resource type="Texture2D" uid="uid://n3ssdurigcdm" path="res://TEST/Mountains But tall yo.png" id="1_52x1o"]
+[ext_resource type="Texture2D" uid="uid://c6abhvc1ljs5g" path="res://Assets/Level/Mountains But white yo.png" id="1_22cqp"]
 [ext_resource type="PackedScene" uid="uid://torfcg3c7iun" path="res://Level/crowd.tscn" id="1_o6mkr"]
 [ext_resource type="Texture2D" uid="uid://yii53g72e6ae" path="res://Assets/Level/Field Paralax Test 2.png" id="2_52x1o"]
 [ext_resource type="Texture2D" uid="uid://duwbgfqpg0d2a" path="res://Assets/Level/Stage 2.png" id="3_52x1o"]
 [ext_resource type="Texture2D" uid="uid://h5vv04lkaf2m" path="res://Assets/Level/Audience to Parking Lot.png" id="5_iincs"]
 [ext_resource type="Texture2D" uid="uid://bq8s7433yucye" path="res://Assets/Level/Parking Lot 1.png" id="6_nk1il"]
+[ext_resource type="Texture2D" uid="uid://cmbrye2l4ncgm" path="res://Assets/Level/Transition Backwards Lamposts.png" id="7_22cqp"]
+[ext_resource type="Texture2D" uid="uid://528gc46578mj" path="res://Assets/Level/Infinite Paralax.png" id="8_wqlfs"]
 
 [sub_resource type="Gradient" id="Gradient_jfmnn"]
 colors = PackedColorArray(0.7529412, 0.79607844, 0.8627451, 1, 0.09411765, 0.078431375, 0.14509805, 1)
@@ -20,9 +22,27 @@ texture = ExtResource("6_nk1il")
 texture_region_size = Vector2i(3840, 1080)
 0:0/0 = 0
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_py82k"]
+texture = ExtResource("5_iincs")
+texture_region_size = Vector2i(3840, 1080)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1teg4"]
+texture = ExtResource("7_22cqp")
+texture_region_size = Vector2i(3840, 1080)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_i5g78"]
+texture = ExtResource("8_wqlfs")
+texture_region_size = Vector2i(3840, 1080)
+0:0/0 = 0
+
 [sub_resource type="TileSet" id="TileSet_31sbn"]
 tile_size = Vector2i(3840, 1080)
 sources/0 = SubResource("TileSetAtlasSource_nk1il")
+sources/1 = SubResource("TileSetAtlasSource_py82k")
+sources/2 = SubResource("TileSetAtlasSource_1teg4")
+sources/3 = SubResource("TileSetAtlasSource_i5g78")
 
 [node name="Level" type="Node2D" unique_id=1817509654]
 
@@ -34,7 +54,7 @@ repeat_times = 5
 
 [node name="Sprite2D" type="Sprite2D" parent="Mountain" unique_id=1226438869]
 position = Vector2(0, 385)
-texture = ExtResource("1_52x1o")
+texture = ExtResource("1_22cqp")
 
 [node name="Hills" type="Parallax2D" parent="." unique_id=324896510]
 scroll_scale = Vector2(0.6, 0.6)
@@ -44,6 +64,14 @@ repeat_times = 5
 
 [node name="Sprite2D" type="Sprite2D" parent="Hills" unique_id=1281248183]
 texture = ExtResource("2_52x1o")
+
+[node name="Grey" type="Parallax2D" parent="." unique_id=618179679]
+scroll_offset = Vector2(0, 625)
+repeat_size = Vector2(3840, 0)
+repeat_times = 4
+
+[node name="Infinite_grey" type="Sprite2D" parent="Grey" unique_id=1948700625]
+texture = ExtResource("8_wqlfs")
 
 [node name="ColorRect2" type="ColorRect" parent="." unique_id=382071989]
 offset_left = 278.0
@@ -94,5 +122,5 @@ texture = ExtResource("6_nk1il")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=836053420]
 position = Vector2(22702, 1121)
-tile_map_data = PackedByteArray("AAAAAP//AAAAAAAAAAABAP//AAAAAAAAAAACAP//AAAAAAAAAAADAP//AAAAAAAAAAAEAP//AAAAAAAAAAAFAP//AAAAAAAAAAAGAP//AAAAAAAAAAAHAP//AAAAAAAAAAAIAP//AAAAAAAAAAAJAP//AAAAAAAAAAAKAP//AAAAAAAAAAALAP//AAAAAAAAAAAMAP//AAAAAAAAAAANAP//AAAAAAAAAAAOAP//AAAAAAAAAAAPAP//AAAAAAAAAAAQAP//AAAAAAAAAAARAP//AAAAAAAAAAASAP//AAAAAAAAAAATAP//AAAAAAAAAAAUAP//AAAAAAAAAAAVAP//AAAAAAAAAAAWAP//AAAAAAAAAAAXAP//AAAAAAAAAAAYAP//AAAAAAAAAAAZAP//AAAAAAAAAAAaAP//AAAAAAAAAAAbAP//AAAAAAAAAAAcAP//AAAAAAAAAAAdAP//AAAAAAAAAAAeAP//AAAAAAAAAAAfAP//AAAAAAAAAAAgAP//AAAAAAAAAAAhAP//AAAAAAAAAAAiAP//AAAAAAAAAAAjAP//AAAAAAAAAAAkAP//AAAAAAAAAAAlAP//AAAAAAAAAAAmAP//AAAAAAAAAAAnAP//AAAAAAAAAAAoAP//AAAAAAAAAAApAP//AAAAAAAAAAAqAP//AAAAAAAAAAArAP//AAAAAAAAAAAsAP//AAAAAAAAAAAtAP//AAAAAAAAAAAuAP//AAAAAAAAAAAvAP//AAAAAAAAAAAwAP//AAAAAAAAAAA=")
+tile_map_data = PackedByteArray("AAAAAP//AAAAAAAAAAABAP//AAAAAAAAAAACAP//AAAAAAAAAAADAP//AAAAAAAAAAAEAP//AAAAAAAAAAAFAP//AAAAAAAAAAAGAP//AAAAAAAAAAAHAP//AAAAAAAAAAAIAP//AAAAAAAAAAAJAP//AAAAAAAAAAAKAP//AAAAAAAAAAALAP//AAAAAAAAAAAMAP//AAAAAAAAAAANAP//AAAAAAAAAAAOAP//AAAAAAAAAAAPAP//AAAAAAAAAAAQAP//AAAAAAAAAAARAP//AAAAAAAAAAASAP//AAAAAAAAAAATAP//AAAAAAAAAAAUAP//AAAAAAAAAAAVAP//AAAAAAAAAAAWAP//AAAAAAAAAAAXAP//AAAAAAAAAAAYAP//AAAAAAAAAAAZAP//AAAAAAAAAAAaAP//AAAAAAAAAAAbAP//AAAAAAAAAAAcAP//AAAAAAAAAAAdAP//AAAAAAAAAAAeAP//AAAAAAAAAAAfAP//AAAAAAAAAAAgAP//AAAAAAAAAAAhAP//AAAAAAAAAAAiAP//AAAAAAAAAAAjAP//AAAAAAAAAAAkAP//AAAAAAAAAAAlAP//AAAAAAAAAAAmAP//AAAAAAAAAAAnAP//AAAAAAAAAAAoAP//AAAAAAAAAAApAP//AAAAAAAAAAAqAP//AAAAAAAAAAArAP//AAAAAAAAAAAsAP//AAAAAAAAAAAtAP//AAAAAAAAAAAuAP//AAAAAAAAAAAvAP//AAAAAAAAAAAwAP//AAAAAAAAAAAxAP//AAAAAAAAAAAyAP//AAAAAAAAAAAzAP//AAAAAAAAAAA0AP//AAAAAAAAAAA1AP//AAAAAAAAAAA2AP//AAAAAAAAAAA3AP//AAAAAAAAAAA4AP//AAAAAAAAAAA5AP//AAAAAAAAAAA6AP//AAAAAAAAAAA7AP//AAAAAAAAAAA8AP//AAAAAAAAAAA9AP//AAAAAAAAAAA+AP//AAAAAAAAAAA/AP//AAAAAAAAAABAAP//AAAAAAAAAABBAP//AAAAAAAAAABCAP//AAAAAAAAAABDAP//AAAAAAAAAABEAP//AAAAAAAAAABFAP//AAAAAAAAAABGAP//AAAAAAAAAABHAP//AgAAAAAAABBIAP//AwAAAAAAAAA=")
 tile_set = SubResource("TileSet_31sbn")

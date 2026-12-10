@@ -50,11 +50,11 @@ func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 
 	# Prevent rotation from crossing the limits.
 	var next_rotation := current_rotation + state.angular_velocity * state.step
-
-	if next_rotation > MAX_ROTATION:
-		state.angular_velocity = (MAX_ROTATION - current_rotation) / state.step
-	elif next_rotation < MIN_ROTATION:
-		state.angular_velocity = (MIN_ROTATION - current_rotation) / state.step
+	if not lock_movement:
+		if next_rotation > MAX_ROTATION:
+			state.angular_velocity = (MAX_ROTATION - current_rotation) / state.step
+		elif next_rotation < MIN_ROTATION:
+			state.angular_velocity = (MIN_ROTATION - current_rotation) / state.step
 
 	# Forward thrust
 	var forward := Vector2.RIGHT.rotated(current_rotation)
@@ -103,15 +103,18 @@ func jetpack_animate():
 		%Jetpacks.play("1_Idle")
 
 func _physics_process(delta: float) -> void:
-	if hit_ground and linear_velocity.x <= 5 and not death_emitted:
+	if hit_ground and linear_velocity.x <= 100 and not death_emitted:
 		print("MAN you deaddddd") 
 		death_emitted = true
+		
 		death.emit()
 
 func _on_area_2d_area_entered(area: Area2D) -> void:
 	if area.is_in_group("ground"):
 		you_dying()
-		linear_damp = 1
+		drag_coefficient = 10
+		linear_damp = 0.3
+		angular_damp = 2
 		constant_force += Vector2(0,-100)
 
 

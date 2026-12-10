@@ -1,0 +1,176 @@
+[gd_scene format=3 uid="uid://mumcgn2ywgex"]
+
+[ext_resource type="Script" uid="uid://ci1tb0k5i7tyn" path="res://Minigame/guitar_minigame.gd" id="1_nrkfp"]
+[ext_resource type="Texture2D" uid="uid://c4xac12b3kq1n" path="res://Assets/Minigame/Beeg Sleeve.png" id="2_mne14"]
+[ext_resource type="Texture2D" uid="uid://baehtt1sc0wob" path="res://Assets/Minigame/Beeg Guitar 1.png" id="3_sedfw"]
+[ext_resource type="Texture2D" uid="uid://cqn65t4vpdaga" path="res://Assets/Minigame/Beeg Hand.png" id="4_prrq1"]
+[ext_resource type="PackedScene" uid="uid://ddmtkb6yqt4bm" path="res://Minigame/fret.tscn" id="5_k8dbb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_31sbn"]
+size = Vector2(41, 187)
+
+[sub_resource type="Animation" id="Animation_u8hp2"]
+resource_name = "Decend"
+length = 3.0000000000000004
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Arm:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-358.5, -83), Vector2(891, -83)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Hand:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-492.5, 0), Vector2(825.5, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Arm:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, -0.32607472]
+}
+
+[sub_resource type="Animation" id="Animation_6ukln"]
+resource_name = "Left_to_Right"
+
+[sub_resource type="Animation" id="Animation_2etfx"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Arm:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-232.5, -83)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Hand:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-366.5, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Arm:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ro3w8"]
+_data = {
+&"Decend": SubResource("Animation_u8hp2"),
+&"Left_to_Right": SubResource("Animation_6ukln"),
+&"RESET": SubResource("Animation_2etfx")
+}
+
+[node name="Guitar_minigame" type="Node2D" unique_id=1254722868]
+position = Vector2(1206, 296)
+script = ExtResource("1_nrkfp")
+
+[node name="Arm" type="Sprite2D" parent="." unique_id=191834815]
+position = Vector2(-232.5, -83)
+texture = ExtResource("2_mne14")
+
+[node name="Guitar" type="Sprite2D" parent="." unique_id=976637152]
+texture = ExtResource("3_sedfw")
+
+[node name="Hand" type="Sprite2D" parent="." unique_id=714669617]
+modulate = Color(1, 1, 1, 0.78431374)
+position = Vector2(-366.5, 0)
+texture = ExtResource("4_prrq1")
+
+[node name="Hand_area" type="Area2D" parent="Hand" unique_id=889871735]
+position = Vector2(-69.5, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hand/Hand_area" unique_id=290079042]
+position = Vector2(2.5, -44.5)
+shape = SubResource("RectangleShape2D_31sbn")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=345329274]
+libraries/ = SubResource("AnimationLibrary_ro3w8")
+
+[node name="Control" type="Control" parent="." unique_id=1214732125]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -438.0
+offset_top = -110.0
+offset_right = 710.0
+offset_bottom = 40.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control" unique_id=221669238]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Fret" parent="Control/HBoxContainer" unique_id=1215739517 instance=ExtResource("5_k8dbb")]
+layout_mode = 2
+
+[node name="Fret2" parent="Control/HBoxContainer" unique_id=1594583655 instance=ExtResource("5_k8dbb")]
+layout_mode = 2
+
+[node name="Fret3" parent="Control/HBoxContainer" unique_id=1862139709 instance=ExtResource("5_k8dbb")]
+layout_mode = 2
+
+[node name="Fret4" parent="Control/HBoxContainer" unique_id=165180625 instance=ExtResource("5_k8dbb")]
+layout_mode = 2
+
+[node name="Fret5" parent="Control/HBoxContainer" unique_id=1621193572 instance=ExtResource("5_k8dbb")]
+layout_mode = 2
+
+[node name="Fret6" parent="Control/HBoxContainer" unique_id=482153359 instance=ExtResource("5_k8dbb")]
+layout_mode = 2
+
+[node name="Fret7" parent="Control/HBoxContainer" unique_id=1890272594 instance=ExtResource("5_k8dbb")]
+layout_mode = 2
+
+[node name="Fret8" parent="Control/HBoxContainer" unique_id=553067811 instance=ExtResource("5_k8dbb")]
+layout_mode = 2
+
+[node name="Fret9" parent="Control/HBoxContainer" unique_id=961235451 instance=ExtResource("5_k8dbb")]
+layout_mode = 2
+
+[node name="Fret10" parent="Control/HBoxContainer" unique_id=1823493321 instance=ExtResource("5_k8dbb")]
+layout_mode = 2
+
+[node name="Fret11" parent="Control/HBoxContainer" unique_id=397989873 instance=ExtResource("5_k8dbb")]
+layout_mode = 2
+
+[connection signal="area_entered" from="Hand/Hand_area" to="." method="_on_hand_area_area_entered"]

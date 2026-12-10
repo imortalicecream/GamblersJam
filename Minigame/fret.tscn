@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://ddmtkb6yqt4bm"]
+
+[ext_resource type="Texture2D" uid="uid://cxtnob1esnfhu" path="res://Assets/Minigame/Silver Rectangle.png" id="1_kwqj2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6ukln"]
+size = Vector2(17, 159)
+
+[node name="Fret" type="Control" unique_id=1215739517]
+layout_mode = 3
+anchors_preset = 0
+size_flags_horizontal = 3
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=386808541]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_kwqj2")
+
+[node name="Area2D" type="Area2D" parent="TextureRect" unique_id=1146677188 groups=["Fret"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TextureRect/Area2D" unique_id=206199007]
+position = Vector2(8, 80)
+shape = SubResource("RectangleShape2D_6ukln")

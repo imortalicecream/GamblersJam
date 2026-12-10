@@ -12,7 +12,7 @@ signal screen_clicked
 func Active():
 	if not values_updated:
 		return
-
+	%AnimationPlayer.play("slide_up")
 	#actuall Values
 	%Distance.text = str(Distance)
 	%Altitude.text = str(Altitude)
@@ -20,12 +20,15 @@ func Active():
 	%Max_Speed.text = str(Max_speed)
 	
 	#Cash money values
+	var multiplyer = float("%.2f"%(1 + 0.05* Duration/2))
+	print(multiplyer)
+	var total_money:int = ((Distance/2 + Altitude/2 + Max_speed*1.5) * multiplyer)
 	%money_Distance.text = str(Distance/2)
 	%money_Altitude.text = str(Altitude/2)
-	%money_Duration.text = str(Duration/2)
-	%money_Max_Speed.text = str(Max_speed/2)
-	
-	%Total_Earned.text = str(Distance/2 + Altitude/2 + Duration/2 + Max_speed/2)
+	%money_Duration.text = str(multiplyer, "X")
+	%money_Max_Speed.text = str(int(Max_speed*1.5))
+
+	%Total_Earned.text = str(total_money)
 	self.visible = true
 	on_screen = true
 
@@ -35,7 +38,8 @@ func _input(event: InputEvent) -> void:
 		screen_clicked.emit()
 
 
-
+#mk1 cost 200 thrust 10000.0
+#Mk2 cost     thrust 20000.0
 
 
 

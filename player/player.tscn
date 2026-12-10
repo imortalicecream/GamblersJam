@@ -240,15 +240,14 @@ animations = [{
 z_index = 8
 mass = 10.0
 physics_material_override = SubResource("PhysicsMaterial_jfmnn")
-center_of_mass_mode = 1
-center_of_mass = Vector2(100, 0)
 continuous_cd = 2
 linear_damp_mode = 1
 angular_damp_mode = 1
 script = ExtResource("1_rkbax")
-lift_coefficient = 6.0
+lift_coefficient = 8.0
 drag_coefficient = 1.0
 stall_angle = 60.0
+thrust_force = 200000.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=689902809]
 position = Vector2(104, 0)
