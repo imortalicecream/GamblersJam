@@ -1893,7 +1893,7 @@ position = Vector2(-427, 430)
 sprite_frames = SubResource("SpriteFrames_udgmk")
 animation = &"Crank_it"
 autoplay = "Ready"
-frame_progress = 0.93504643
+frame_progress = 0.64067763
 
 [node name="countdown" type="AnimatedSprite2D" parent="." unique_id=591850701]
 z_index = 10
@@ -1901,7 +1901,7 @@ position = Vector2(-427, 449)
 sprite_frames = SubResource("SpriteFrames_862ts")
 animation = &"2"
 autoplay = "Ready"
-frame_progress = 0.93504643
+frame_progress = 0.64067763
 
 [connection signal="area_entered" from="Hand/Hand_area" to="." method="_on_hand_area_area_entered"]
 [connection signal="area_exited" from="Hand/Hand_area" to="." method="_on_hand_area_area_exited"]

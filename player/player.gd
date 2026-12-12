@@ -7,7 +7,7 @@ const MIN_ROTATION := deg_to_rad(-75.0)
 @export_group("Aerodynamics")
 @export var air_density := 0.2
 @export var surface_area := 0.5
-@export var lift_coefficient := 1.5
+@export var lift_coefficient := 5
 @export var drag_coefficient :float = 2
 @export var stall_angle := 25.0
 @export var aero_scale := 0.01
@@ -22,7 +22,13 @@ var jetpack_active:bool =false
 var hit_ground:bool = false
 var lock_movement:bool = false
 var death_emitted:bool = false
+
+
+var first_ground_xposition: int = 0
+var extreme_drag:bool
+
 signal death
+signal bounce_cord
 
 func _ready() -> void:
 	linear_damp = 0.0
@@ -106,21 +112,39 @@ func _physics_process(delta: float) -> void:
 	if hit_ground and linear_velocity.x <= 100 and not death_emitted:
 		print("MAN you deaddddd") 
 		death_emitted = true
-		
+		drag_coefficient = 10
+		linear_damp = 2
 		death.emit()
+		var bounce_distance:int = (position.x - first_ground_xposition) * aero_scale
+		print("bounce ditance is ", bounce_distance)
+		bounce_cord.emit(bounce_distance)
 
 func _on_area_2d_area_entered(area: Area2D) -> void:
 	if area.is_in_group("ground"):
 		you_dying()
-		drag_coefficient = 10
-		linear_damp = 0.3
+		
 		angular_damp = 2
-		constant_force += Vector2(0,-100)
+		if first_ground_xposition == 0:
+			first_ground_xposition = position.x
+			print("hit ground at x cord of: ",first_ground_xposition)
 
 
 func you_dying():
+	
 	%Jetpacks.hide()
 	hit_ground = true
 	lock_movement = true
 	%Guy.animation = "Crash"
 	%Guy.frame = randi_range(0,3)
+
+
+func _on_drag_timer_timeout() -> void:
+	print("drag timer active")
+	if position.y >= -5000:
+		print("position is less than y -5000. position y is :",position.y)
+		return
+	if not extreme_drag:
+		drag_coefficient += 0.6
+	elif extreme_drag:
+		drag_coefficient += 1.5
+	print(drag_coefficient)

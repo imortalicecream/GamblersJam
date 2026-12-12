@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://bxcl3t6ne54eq"]
+
+[ext_resource type="Script" uid="uid://du8r2cf1nyhrk" path="res://Main/main.gd" id="1_qvhan"]
+[ext_resource type="PackedScene" uid="uid://djjb6jsybl2pg" path="res://Level/level.tscn" id="2_eunhr"]
+[ext_resource type="PackedScene" uid="uid://d33kjw12evm2n" path="res://player/player.tscn" id="3_k3v36"]
+[ext_resource type="PackedScene" uid="uid://bc8pluspb56sn" path="res://UI/distance_indicator.tscn" id="4_eunhr"]
+[ext_resource type="PackedScene" uid="uid://cscvpxsdm14m5" path="res://UI/end_day_overlay.tscn" id="5_k3v36"]
+[ext_resource type="PackedScene" uid="uid://mumcgn2ywgex" path="res://Minigame/guitar_minigame.tscn" id="7_ib3t1"]
+[ext_resource type="Script" uid="uid://xwxop2gq1che" path="res://TEST/debug_cam.gd" id="54_ui22w"]
+
+[node name="Main" type="Node2D" unique_id=70120357]
+script = ExtResource("1_qvhan")
+
+[node name="Level" parent="." unique_id=1817509654 instance=ExtResource("2_eunhr")]
+
+[node name="Player" parent="." unique_id=1091173896 instance=ExtResource("3_k3v36")]
+unique_name_in_owner = true
+process_mode = 4
+visible = false
+position = Vector2(140.00002, 630)
+rotation = -0.7077043
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=565306078]
+limit_left = 0
+limit_bottom = 1080
+limit_smoothed = true
+position_smoothing_enabled = true
+position_smoothing_speed = 30.0
+drag_right_margin = 0.0
+
+[node name="Node2D" type="Node2D" parent="Player/Camera2D" unique_id=467750102]
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=813949052]
+unique_name_in_owner = true
+position = Vector2(0, 895)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=261431632]
+
+[node name="distance_indicator" parent="CanvasLayer" unique_id=102854277 node_paths=PackedStringArray("player", "marker") instance=ExtResource("4_eunhr")]
+unique_name_in_owner = true
+mouse_filter = 1
+player = NodePath("../../Player")
+marker = NodePath("../../Marker2D")
+
+[node name="EndDay_overlay" parent="CanvasLayer" unique_id=40380610 instance=ExtResource("5_k3v36")]
+unique_name_in_owner = true
+visible = false
+
+[node name="Drag_timer" type="Timer" parent="." unique_id=1194407093]
+unique_name_in_owner = true
+wait_time = 6.0
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=70219825]
+position = Vector2(291420, 539)
+enabled = false
+script = ExtResource("54_ui22w")
+
+[node name="Guitar_minigame" parent="." unique_id=1254722868 instance=ExtResource("7_ib3t1")]
+
+[node name="Start_drag" type="Timer" parent="." unique_id=1795809232]
+unique_name_in_owner = true
+wait_time = 30.0
+autostart = true
+
+[connection signal="death" from="Player" to="." method="_on_player_death"]
+[connection signal="death" from="Player" to="CanvasLayer/distance_indicator" method="_on_player_death"]
+[connection signal="Max_values" from="CanvasLayer/distance_indicator" to="CanvasLayer/EndDay_overlay" method="_on_distance_indicator_max_values"]
+[connection signal="screen_clicked" from="CanvasLayer/EndDay_overlay" to="." method="_on_end_day_overlay_screen_clicked"]
+[connection signal="timeout" from="Drag_timer" to="Player" method="_on_drag_timer_timeout"]
+[connection signal="start" from="Guitar_minigame" to="." method="_on_guitar_minigame_start"]
+[connection signal="timeout" from="Start_drag" to="." method="_on_start_drag_timeout"]

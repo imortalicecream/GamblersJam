@@ -22,9 +22,9 @@ func Active():
 	#Cash money values
 	var multiplyer = float("%.2f"%(1 + 0.05* Duration/2))
 	print(multiplyer)
-	var total_money:int = ((Distance/2 + Altitude/2 + Max_speed*1.5) * multiplyer)
-	%money_Distance.text = str(Distance/2)
-	%money_Altitude.text = str(Altitude/2)
+	var total_money:int = ((Distance/3 + Altitude + Max_speed*1.5) * multiplyer)
+	%money_Distance.text = str(Distance/3)
+	%money_Altitude.text = str(Altitude)
 	%money_Duration.text = str(multiplyer, "X")
 	%money_Max_Speed.text = str(int(Max_speed*1.5))
 
@@ -49,8 +49,3 @@ func _on_distance_indicator_max_values(max_height: Variant, max_distance: Varian
 	Altitude = max_height
 	Max_speed = max_velocity
 	Active()
-
-
-func _on_duration_timer_timeout() -> void:
-	if not on_screen:
-		Duration += 1

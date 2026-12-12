@@ -88,7 +88,7 @@ func game_won():
 	%AnimationPlayer.queue("hide_ui")
 	await get_tree().create_timer(3).timeout
 	%Custscene.start()
-	start.emit()
+	start.emit(sucessfull_hits)
 	
 
 
