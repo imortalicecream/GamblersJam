@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://1ufgo5x35yxm"
-path="res://.godot/imported/Flavour_Text_Bouncy_Suit.png-2be70ffed38d36fe77631258001eed56.ctex"
+uid="uid://dd4pfwgw35w7j"
+path="res://.godot/imported/Flavour_Text_Bouncy_Suit_New.png-dc87068b6bc93ea2abd26f2f9872ccee.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Shop UI/Flavour Text/Flavour_Text_Bouncy_Suit.png"
-dest_files=["res://.godot/imported/Flavour_Text_Bouncy_Suit.png-2be70ffed38d36fe77631258001eed56.ctex"]
+source_file="res://Assets/Shop UI/Flavour Text/Flavour_Text_Bouncy_Suit_New.png"
+dest_files=["res://.godot/imported/Flavour_Text_Bouncy_Suit_New.png-dc87068b6bc93ea2abd26f2f9872ccee.ctex"]
 
 [params]
 

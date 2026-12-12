@@ -26,9 +26,117 @@
 [ext_resource type="Texture2D" uid="uid://dmdr1h1l8sybk" path="res://Assets/Shop UI/TopText_Personal_Capabilities.png" id="12_djkau"]
 [ext_resource type="Texture2D" uid="uid://w2w3nguyd8s6" path="res://Assets/Shop UI/Side Menu/Shop_Menu_Speaker_Upgrades_0002.png" id="13_8m0mu"]
 [ext_resource type="Texture2D" uid="uid://ldlvwjgo43mk" path="res://Assets/Shop UI/Side Menu/Shop_Menu_Ready_Button_0000.png" id="14_3xqa6"]
-[ext_resource type="Texture2D" uid="uid://1ufgo5x35yxm" path="res://Assets/Shop UI/Flavour Text/Flavour_Text_Bouncy_Suit.png" id="14_8pupv"]
 [ext_resource type="Texture2D" uid="uid://dckdg4fr43lf3" path="res://Assets/Shop UI/Side Menu/Shop_Menu_Ready_Button_0001.png" id="15_b0l52"]
 [ext_resource type="Texture2D" uid="uid://c7xteh7ikqqex" path="res://Assets/Shop UI/Side Menu/Shop_Menu_Ready_Button_0002.png" id="16_m1dyl"]
+[ext_resource type="Script" uid="uid://cf0pylgcif2ur" path="res://Menu/scripts/speakers_box.gd" id="18_noouf"]
+[ext_resource type="Texture2D" uid="uid://c40ck5to6gwts" path="res://Assets/Shop UI/Speaker Sales/SoundMaster_ForSale_Idle.png" id="25_b0l52"]
+[ext_resource type="Texture2D" uid="uid://dbeus62i4atk1" path="res://Assets/Shop UI/Speaker Sales/SoundMaster2_ForSale_Selected.png" id="26_l7pnl"]
+[ext_resource type="Texture2D" uid="uid://bid0sqw2ee4fl" path="res://Assets/Shop UI/Speaker Sales/SoundMaster_ForSale_Selected.png" id="26_vkpwq"]
+[ext_resource type="Texture2D" uid="uid://c4fq3tepf26pb" path="res://Assets/Shop UI/Speaker Sales/SoundMaster_Sold_Selected.png" id="27_v156t"]
+[ext_resource type="Texture2D" uid="uid://dd4pfwgw35w7j" path="res://Assets/Shop UI/Flavour Text/Flavour_Text_Bouncy_Suit_New.png" id="28_3xqa6"]
+[ext_resource type="Texture2D" uid="uid://cbdt47pyx7su7" path="res://Assets/Shop UI/Speaker Sales/SoundMaster2_Sold_Selected.png" id="29_rhboq"]
+[ext_resource type="Texture2D" uid="uid://b7mlyphovefs2" path="res://Assets/Shop UI/Speaker Sales/AudioTron3000_ForSale_Idle.png" id="30_4hlke"]
+[ext_resource type="Texture2D" uid="uid://3oyinm7uy37l" path="res://Assets/Shop UI/Speaker Sales/AudioTron3000_ForSale_Selected.png" id="31_2d4ec"]
+[ext_resource type="Texture2D" uid="uid://guft668dsrem" path="res://Assets/Shop UI/Speaker Sales/AudioTron3000_Sold_Selected.png" id="32_vxhl6"]
+[ext_resource type="Texture2D" uid="uid://bl8isdexjjh6j" path="res://Assets/Shop UI/Speaker Sales/SonicBoom_ForSale_Idle.png" id="33_4hlke"]
+[ext_resource type="Texture2D" uid="uid://cumoc7rsekw1v" path="res://Assets/Shop UI/Speaker Sales/SonicBoom_ForSale_Active.png" id="34_noouf"]
+[ext_resource type="Texture2D" uid="uid://csdjh37fb2xy7" path="res://Assets/Shop UI/Speaker Sales/SonicBoom_Sold_Selected.png" id="35_0ftj0"]
+[ext_resource type="Texture2D" uid="uid://b1n8tyk5ns4wq" path="res://Assets/Shop UI/Speaker Sales/EL_DIABLO_ForSale_Idle.png" id="36_xd88d"]
+[ext_resource type="Texture2D" uid="uid://ddokaai2n6yma" path="res://Assets/Shop UI/Speaker Sales/EL_DIABLO_ForSale_Selected.png" id="37_noouf"]
+[ext_resource type="Texture2D" uid="uid://bs7r24l5lv3ml" path="res://Assets/Shop UI/Speaker Sales/EL_DIABLO_Sold_Selected.png" id="38_0ftj0"]
+[ext_resource type="Texture2D" uid="uid://cghxvdug6cddi" path="res://Assets/Shop UI/Flavour Text/Flavour_Text_Speaker_AudioTron3000.png" id="43_opjei"]
+[ext_resource type="Texture2D" uid="uid://dg825eruciome" path="res://Assets/Shop UI/Flavour Text/Flavour_Text_Speaker_SoundMaster2.png" id="44_45xrx"]
+[ext_resource type="Texture2D" uid="uid://djemy53nc05nb" path="res://Assets/Shop UI/Flavour Text/Flavour_Text_Speaker_ElDiablo.png" id="45_71b8t"]
+[ext_resource type="Texture2D" uid="uid://cbsd3vq5motq8" path="res://Assets/Shop UI/Flavour Text/Flavour_Text_Speaker_SonicBoom.png" id="45_ldyjh"]
+[ext_resource type="Texture2D" uid="uid://xqu5bk3vdpo6" path="res://Assets/Shop UI/Flavour Text/Flavour_Text_Speaker_SoundMaster.png" id="46_opjei"]
+
+[sub_resource type="Animation" id="Animation_xd88d"]
+resource_name = "Speakers"
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Control/Speakers_box:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Control/progress_bars:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Control/Person_cap_buttons:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("side_tabs/Personal:disabled")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("side_tabs/Jetpack:disabled")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("side_tabs/Speakers:disabled")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("side_tabs/Ready:disabled")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
 
 [sub_resource type="Animation" id="Animation_7u5m0"]
 resource_name = "personal_capabilities"
@@ -93,9 +201,46 @@ tracks/4/keys = {
 "update": 1,
 "values": [false]
 }
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Control/Speakers_box:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0.001),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Control/progress_bars:visible")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0.001),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Control/Person_cap_buttons:visible")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0.001),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_mgrbs"]
 _data = {
+&"Speakers": SubResource("Animation_xd88d"),
 &"personal_capabilities": SubResource("Animation_7u5m0")
 }
 
@@ -200,6 +345,57 @@ region_rect = Rect2(0, 0, 1631, 126)
 texture = ExtResource("10_o42vk")
 region_rect = Rect2(0, 0, 1631, 126)
 
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3xqa6"]
+texture = ExtResource("25_b0l52")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_b0l52"]
+texture = ExtResource("26_vkpwq")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_m1dyl"]
+texture = ExtResource("27_v156t")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_4hlke"]
+load_path = "res://.godot/imported/SoundMaster2_ForSale_Idle.png-43b148cd70e92408acba9c5b12a83de1.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_v156t"]
+texture = SubResource("CompressedTexture2D_4hlke")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xd88d"]
+texture = ExtResource("26_l7pnl")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hae33"]
+texture = ExtResource("29_rhboq")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4hlke"]
+texture = ExtResource("30_4hlke")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2d4ec"]
+texture = ExtResource("31_2d4ec")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vxhl6"]
+texture = ExtResource("32_vxhl6")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_i3e7i"]
+texture = ExtResource("33_4hlke")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3s478"]
+texture = ExtResource("34_noouf")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_t3mok"]
+texture = ExtResource("35_0ftj0")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_noouf"]
+texture = ExtResource("36_xd88d")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0ftj0"]
+texture = ExtResource("37_noouf")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_45xrx"]
+texture = ExtResource("38_0ftj0")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_b0l52"]
+load_path = "res://.godot/imported/Flavour_Text_Bouncy_Suit.png-2be70ffed38d36fe77631258001eed56.ctex"
+
 [sub_resource type="Animation" id="Animation_djkau"]
 resource_name = "Aero_hair"
 tracks/0/type = "value"
@@ -215,6 +411,22 @@ tracks/0/keys = {
 "values": [ExtResource("11_o42vk")]
 }
 
+[sub_resource type="Animation" id="Animation_71b8t"]
+resource_name = "Audiotron3000"
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Descriptor_text:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("43_opjei")]
+}
+
 [sub_resource type="Animation" id="Animation_c3007"]
 resource_name = "Bouncy_suit"
 tracks/0/type = "value"
@@ -227,7 +439,70 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [ExtResource("14_8pupv")]
+"values": [ExtResource("28_3xqa6")]
+}
+
+[sub_resource type="Animation" id="Animation_2iu73"]
+resource_name = "El_Diablo"
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Descriptor_text:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("45_71b8t")]
+}
+
+[sub_resource type="Animation" id="Animation_m1dyl"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Descriptor_text:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [SubResource("CompressedTexture2D_b0l52")]
+}
+
+[sub_resource type="Animation" id="Animation_m3pqh"]
+resource_name = "Sonic_Boom"
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Descriptor_text:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("45_ldyjh")]
+}
+
+[sub_resource type="Animation" id="Animation_ldyjh"]
+resource_name = "Sound_master_2"
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Descriptor_text:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("44_45xrx")]
 }
 
 [sub_resource type="Animation" id="Animation_vhvf0"]
@@ -245,11 +520,33 @@ tracks/0/keys = {
 "values": [ExtResource("11_vhvf0")]
 }
 
+[sub_resource type="Animation" id="Animation_noouf"]
+resource_name = "sound_master"
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Descriptor_text:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("46_opjei")]
+}
+
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_8pupv"]
 _data = {
 &"Aero_hair": SubResource("Animation_djkau"),
+&"Audiotron3000": SubResource("Animation_71b8t"),
 &"Bouncy_suit": SubResource("Animation_c3007"),
-&"guitar_solo": SubResource("Animation_vhvf0")
+&"El_Diablo": SubResource("Animation_2iu73"),
+&"RESET": SubResource("Animation_m1dyl"),
+&"Sonic_Boom": SubResource("Animation_m3pqh"),
+&"Sound_master_2": SubResource("Animation_ldyjh"),
+&"guitar_solo": SubResource("Animation_vhvf0"),
+&"sound_master": SubResource("Animation_noouf")
 }
 
 [node name="Shop" type="Control" unique_id=2106537795]
@@ -296,13 +593,12 @@ theme_override_styles/normal = SubResource("StyleBoxTexture_1l33g")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_31sbn")
 theme_override_styles/hover = SubResource("StyleBoxTexture_1l33g")
 theme_override_styles/disabled = SubResource("StyleBoxTexture_31sbn")
-disabled = true
 
 [node name="personal_sprite" type="AnimatedSprite2D" parent="side_tabs/Personal" unique_id=1311561124]
 unique_name_in_owner = true
 position = Vector2(96, 60)
 sprite_frames = SubResource("SpriteFrames_31sbn")
-frame_progress = 0.61690927
+frame_progress = 0.81882215
 
 [node name="Jetpack" type="Button" parent="side_tabs" unique_id=1882629238]
 custom_minimum_size = Vector2(191, 120)
@@ -324,6 +620,7 @@ theme_override_styles/normal = SubResource("StyleBoxTexture_1l33g")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_31sbn")
 theme_override_styles/hover = SubResource("StyleBoxTexture_1l33g")
 theme_override_styles/disabled = SubResource("StyleBoxTexture_31sbn")
+disabled = true
 
 [node name="Speaker_sprite" type="AnimatedSprite2D" parent="side_tabs/Speakers" unique_id=422269006]
 unique_name_in_owner = true
@@ -362,6 +659,7 @@ offset_bottom = 246.0
 size_flags_horizontal = 3
 
 [node name="Cash" type="Label" parent="Cash_and_cost" unique_id=112598074]
+unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.09411765, 0.078431375, 0.14509805, 1)
 theme_override_font_sizes/font_size = 70
@@ -369,10 +667,11 @@ text = "1000000"
 vertical_alignment = 1
 
 [node name="Cost" type="Label" parent="Cash_and_cost" unique_id=1019082608]
+unique_name_in_owner = true
 layout_mode = 2
-theme_override_colors/font_color = Color(0.09411765, 0.078431375, 0.14509805, 1)
+theme_override_colors/font_color = Color(0.63529414, 0.14901961, 0.2, 1)
 theme_override_font_sizes/font_size = 70
-text = "10000"
+text = "-100"
 vertical_alignment = 1
 
 [node name="Control" type="Control" parent="." unique_id=1762410795]
@@ -381,8 +680,10 @@ offset_left = 72.0
 offset_top = 342.5
 offset_right = 1666.0
 offset_bottom = 753.0
+script = ExtResource("18_noouf")
 
 [node name="progress_bars" type="HBoxContainer" parent="Control" unique_id=777356891]
+visible = false
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.231
@@ -400,6 +701,7 @@ layout_mode = 2
 size_flags_horizontal = 3
 
 [node name="Aero_upgrade" type="TextureProgressBar" parent="Control/progress_bars/VBoxContainer" unique_id=1277681012]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(1195, 0)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -410,6 +712,7 @@ texture_under = ExtResource("4_nmh0k")
 texture_progress = ExtResource("5_v3hps")
 
 [node name="Bouncy_upgrade" type="TextureProgressBar" parent="Control/progress_bars/VBoxContainer" unique_id=857708104]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(1195, 0)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -420,6 +723,7 @@ texture_under = ExtResource("4_nmh0k")
 texture_progress = ExtResource("5_v3hps")
 
 [node name="Guitar_upgrade" type="TextureProgressBar" parent="Control/progress_bars/VBoxContainer" unique_id=1026001470]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(1195, 0)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -430,6 +734,7 @@ texture_under = ExtResource("4_nmh0k")
 texture_progress = ExtResource("5_v3hps")
 
 [node name="Person_cap_buttons" type="VBoxContainer" parent="Control" unique_id=105157566]
+visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -438,25 +743,81 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="Aerodynamic_hair" type="Button" parent="Control/Person_cap_buttons" unique_id=1958725962]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/normal = SubResource("StyleBoxTexture_rej3n")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_rej3n")
 theme_override_styles/hover = SubResource("StyleBoxTexture_ej5aj")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ej5aj")
 
 [node name="Bouncy_Suit" type="Button" parent="Control/Person_cap_buttons" unique_id=735871332]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/normal = SubResource("StyleBoxTexture_0dvuu")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_0dvuu")
 theme_override_styles/hover = SubResource("StyleBoxTexture_o42vk")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_o42vk")
 
 [node name="Cooler_Guitar_Solo" type="Button" parent="Control/Person_cap_buttons" unique_id=1870827239]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/normal = SubResource("StyleBoxTexture_djkau")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_djkau")
 theme_override_styles/hover = SubResource("StyleBoxTexture_8pupv")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_8pupv")
+
+[node name="Speakers_box" type="HBoxContainer" parent="Control" unique_id=1245550912]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 52
+metadata/_edit_use_anchors_ = true
+
+[node name="Speaker_1" type="Button" parent="Control/Speakers_box" unique_id=1621887334]
+custom_minimum_size = Vector2(277, 382)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_3xqa6")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_b0l52")
+theme_override_styles/hover = SubResource("StyleBoxTexture_b0l52")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_m1dyl")
+
+[node name="Speaker_2" type="Button" parent="Control/Speakers_box" unique_id=1427905933]
+custom_minimum_size = Vector2(277, 382)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_v156t")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_xd88d")
+theme_override_styles/hover = SubResource("StyleBoxTexture_xd88d")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_hae33")
+
+[node name="Speaker_3" type="Button" parent="Control/Speakers_box" unique_id=699817813]
+custom_minimum_size = Vector2(277, 382)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_4hlke")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_2d4ec")
+theme_override_styles/hover = SubResource("StyleBoxTexture_2d4ec")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_vxhl6")
+
+[node name="Speaker_4" type="Button" parent="Control/Speakers_box" unique_id=1138168452]
+custom_minimum_size = Vector2(277, 382)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_i3e7i")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_3s478")
+theme_override_styles/hover = SubResource("StyleBoxTexture_3s478")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_t3mok")
+
+[node name="Speaker_5" type="Button" parent="Control/Speakers_box" unique_id=1790965416]
+custom_minimum_size = Vector2(277, 382)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_noouf")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_0ftj0")
+theme_override_styles/hover = SubResource("StyleBoxTexture_0ftj0")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_45xrx")
 
 [node name="reference" type="TextureRect" parent="." unique_id=899186595]
 visible = false
@@ -477,7 +838,7 @@ anchor_bottom = 1.0
 offset_top = -229.0
 grow_horizontal = 2
 grow_vertical = 0
-texture = ExtResource("11_vhvf0")
+texture = SubResource("CompressedTexture2D_b0l52")
 
 [node name="Section_header" type="TextureRect" parent="." unique_id=1955306600]
 layout_mode = 1
@@ -508,3 +869,8 @@ libraries/ = SubResource("AnimationLibrary_8pupv")
 [connection signal="pressed" from="Control/Person_cap_buttons/Bouncy_Suit" to="." method="_on_bouncy_suit_pressed"]
 [connection signal="mouse_entered" from="Control/Person_cap_buttons/Cooler_Guitar_Solo" to="." method="_on_cooler_guitar_solo_mouse_entered"]
 [connection signal="pressed" from="Control/Person_cap_buttons/Cooler_Guitar_Solo" to="." method="_on_cooler_guitar_solo_pressed"]
+[connection signal="mouse_entered" from="Control/Speakers_box/Speaker_1" to="Control" method="_on_speaker_1_mouse_entered"]
+[connection signal="mouse_entered" from="Control/Speakers_box/Speaker_2" to="Control" method="_on_speaker_2_mouse_entered"]
+[connection signal="mouse_entered" from="Control/Speakers_box/Speaker_3" to="Control" method="_on_speaker_3_mouse_entered"]
+[connection signal="mouse_entered" from="Control/Speakers_box/Speaker_4" to="Control" method="_on_speaker_4_mouse_entered"]
+[connection signal="mouse_entered" from="Control/Speakers_box/Speaker_5" to="Control" method="_on_speaker_5_mouse_entered"]
