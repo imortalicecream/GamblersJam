@@ -8,6 +8,11 @@
 [ext_resource type="Texture2D" uid="uid://bq8s7433yucye" path="res://Assets/Level/Parking Lot 1.png" id="6_nk1il"]
 [ext_resource type="Texture2D" uid="uid://cmbrye2l4ncgm" path="res://Assets/Level/Transition Backwards Lamposts.png" id="7_22cqp"]
 [ext_resource type="Texture2D" uid="uid://528gc46578mj" path="res://Assets/Level/Infinite Paralax.png" id="8_wqlfs"]
+[ext_resource type="Texture2D" uid="uid://d3f3s6760xckv" path="res://Assets/Level/Clouds/Cloud0001.png" id="9_wqlfs"]
+[ext_resource type="Texture2D" uid="uid://b21s3568lyw5o" path="res://Assets/Level/Clouds/Cloud0002.png" id="10_1teg4"]
+[ext_resource type="Texture2D" uid="uid://gpkot47aqj8m" path="res://Assets/Level/Clouds/Cloud0003.png" id="11_i5g78"]
+[ext_resource type="Texture2D" uid="uid://ds6t1th6q0ej5" path="res://Assets/Level/Clouds/Cloud0004.png" id="12_q47le"]
+[ext_resource type="Texture2D" uid="uid://blwywvfum02xj" path="res://Assets/Level/Clouds/Cloud0005.png" id="13_dx36h"]
 
 [sub_resource type="Gradient" id="Gradient_jfmnn"]
 colors = PackedColorArray(0.7529412, 0.79607844, 0.8627451, 1, 0.09411765, 0.078431375, 0.14509805, 1)
@@ -55,6 +60,68 @@ repeat_times = 5
 [node name="Sprite2D" type="Sprite2D" parent="Mountain" unique_id=1226438869]
 position = Vector2(0, 385)
 texture = ExtResource("1_22cqp")
+
+[node name="Cloud" type="Parallax2D" parent="." unique_id=181743696]
+scroll_scale = Vector2(0.3, 0.3)
+scroll_offset = Vector2(0, 89528)
+repeat_size = Vector2(2880, 1080)
+autoscroll = Vector2(200, 0)
+repeat_times = 5
+screen_offset = Vector2(0, -50000)
+
+[node name="Sprite2D" type="Sprite2D" parent="Cloud" unique_id=964701418]
+texture = ExtResource("9_wqlfs")
+
+[node name="Cloud2" type="Parallax2D" parent="." unique_id=232511184]
+scroll_scale = Vector2(0.2, 0.2)
+scroll_offset = Vector2(-2045, -15205)
+repeat_size = Vector2(2880, 0)
+autoscroll = Vector2(100, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Cloud2" unique_id=484617495]
+texture = ExtResource("10_1teg4")
+
+[node name="Cloud3" type="Parallax2D" parent="." unique_id=400762427]
+scroll_scale = Vector2(0.25, 0.25)
+scroll_offset = Vector2(-125, -10927)
+repeat_size = Vector2(1920, 0)
+autoscroll = Vector2(150, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Cloud3" unique_id=825403302]
+texture = ExtResource("11_i5g78")
+
+[node name="Cloud4" type="Parallax2D" parent="." unique_id=1703438398]
+scroll_scale = Vector2(0.35, 0.35)
+scroll_offset = Vector2(-125, -7306)
+repeat_size = Vector2(1920, 0)
+autoscroll = Vector2(225, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Cloud4" unique_id=293567089]
+texture = ExtResource("12_q47le")
+
+[node name="cloud5" type="Parallax2D" parent="." unique_id=1288985742]
+scroll_scale = Vector2(0.7, 0.7)
+scroll_offset = Vector2(1769, 0)
+repeat_size = Vector2(2880, 0)
+autoscroll = Vector2(100, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="cloud5" unique_id=266145195]
+position = Vector2(-1037, -4469)
+texture = ExtResource("13_dx36h")
+
+[node name="cloud6" type="Parallax2D" parent="." unique_id=2008248878]
+scroll_scale = Vector2(0.4, 0.4)
+scroll_offset = Vector2(-1600, -2158)
+repeat_size = Vector2(2880, 0)
+autoscroll = Vector2(100, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="cloud6" unique_id=1853436754]
+texture = ExtResource("13_dx36h")
 
 [node name="Hills" type="Parallax2D" parent="." unique_id=324896510]
 scroll_scale = Vector2(0.6, 0.6)

@@ -74,6 +74,28 @@
 [ext_resource type="Texture2D" uid="uid://cgbnd5fc80o8s" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Roll_Idle0001.png" id="71_oqhv8"]
 [ext_resource type="Texture2D" uid="uid://2a3y00y6q6ob" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Roll_Idle0002.png" id="72_i4elc"]
 [ext_resource type="Texture2D" uid="uid://cvn6axqjoaum4" path="res://Assets/player_assets/Character Guitar Animations/Player_Guitar_Roll_Idle0003.png" id="73_puegt"]
+[ext_resource type="Texture2D" uid="uid://b8afo64mutun3" path="res://Assets/Minigame/New Stuff/Countdown_Crank_It0001.png" id="75_22lil"]
+[ext_resource type="Texture2D" uid="uid://caedlby7t8d1q" path="res://Assets/Minigame/Countdown/Countdown_One_0001.png" id="75_dfnl8"]
+[ext_resource type="Texture2D" uid="uid://bs41ehcsj1rjn" path="res://Assets/Minigame/New Stuff/Countdown_Numbers0001.png" id="76_itb6b"]
+[ext_resource type="Texture2D" uid="uid://ci6s7k64oyrbm" path="res://Assets/Minigame/New Stuff/Countdown_Crank_It0002.png" id="76_wnain"]
+[ext_resource type="Texture2D" uid="uid://y1mhu5y7emka" path="res://Assets/Minigame/Countdown/Countdown_One_0002.png" id="76_yceke"]
+[ext_resource type="Texture2D" uid="uid://bsnugfw8ujq1c" path="res://Assets/Minigame/New Stuff/Countdown_Numbers0002.png" id="77_7ndq6"]
+[ext_resource type="Texture2D" uid="uid://bel4g03oh75ns" path="res://Assets/Minigame/Countdown/Countdown_One_0003.png" id="77_mg4jt"]
+[ext_resource type="Texture2D" uid="uid://1hocl2s8l0k8" path="res://Assets/Minigame/New Stuff/Countdown_Crank_It0003.png" id="77_njkm3"]
+[ext_resource type="Texture2D" uid="uid://c7hxy11fw1bg2" path="res://Assets/Minigame/Countdown/Countdown_Two_0001.png" id="78_rnd8i"]
+[ext_resource type="Texture2D" uid="uid://cxcpvkrub8tt6" path="res://Assets/Minigame/New Stuff/Countdown_Numbers0003.png" id="78_writq"]
+[ext_resource type="Texture2D" uid="uid://bkmc7oa0umdv5" path="res://Assets/Minigame/Countdown/Countdown_Two_0002.png" id="79_itb6b"]
+[ext_resource type="Texture2D" uid="uid://dykcj60ha7mai" path="res://Assets/Minigame/Countdown/Countdown_Two_0003.png" id="80_7ndq6"]
+[ext_resource type="Texture2D" uid="uid://cpijdms2rpgu6" path="res://Assets/Minigame/Countdown/Countdown_Three_0001.png" id="81_writq"]
+[ext_resource type="Texture2D" uid="uid://doyagexp7c665" path="res://Assets/Minigame/Countdown/Countdown_Three_0002.png" id="82_22lil"]
+[ext_resource type="Texture2D" uid="uid://s2la310b4h5t" path="res://Assets/Minigame/Countdown/Countdown_Three_0003.png" id="83_wnain"]
+[ext_resource type="Texture2D" uid="uid://ccga1nhatnii5" path="res://Assets/Minigame/Countdown/Countdown_CrankIT_0001.png" id="84_njkm3"]
+[ext_resource type="Texture2D" uid="uid://dopt2rr3xnnts" path="res://Assets/Minigame/Countdown/Countdown_CrankIT_0002.png" id="85_eo8ct"]
+[ext_resource type="Texture2D" uid="uid://bysjyo83je8y4" path="res://Assets/Minigame/Countdown/Countdown_CrankIT_0003.png" id="86_ny84v"]
+[ext_resource type="Texture2D" uid="uid://c311b74b116pf" path="res://Assets/Minigame/Countdown/Countdown_Ready_0001.png" id="87_6hdvr"]
+[ext_resource type="Texture2D" uid="uid://jifpa0jnoau5" path="res://Assets/Minigame/Countdown/Countdown_Ready_0002.png" id="88_7oxwe"]
+[ext_resource type="Texture2D" uid="uid://dv15xg1mtw4qp" path="res://Assets/Minigame/Countdown/Countdown_Ready_0003.png" id="89_0d7v2"]
+[ext_resource type="Texture2D" uid="uid://3xghx70ekkvk" path="res://Assets/Minigame/New Stuff/Ready Box.png" id="90_yceke"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_k8dbb"]
 animations = [{
@@ -127,7 +149,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_31sbn"]
-size = Vector2(78, 187)
+size = Vector2(82.873535, 187)
 
 [sub_resource type="Animation" id="Animation_nrkfp"]
 resource_name = "Finale"
@@ -182,7 +204,7 @@ tracks/3/keys = {
 
 [sub_resource type="Animation" id="Animation_u8hp2"]
 resource_name = "Left_to_right"
-length = 2.0
+length = 3.0000000000000004
 loop_mode = 2
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -191,7 +213,7 @@ tracks/0/path = NodePath("Arm:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 2),
+"times": PackedFloat32Array(0, 3),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [Vector2(-254.5, -83), Vector2(842, -100)]
@@ -203,7 +225,7 @@ tracks/1/path = NodePath("Hand:position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 2),
+"times": PackedFloat32Array(0, 3),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [Vector2(-388.5, 0), Vector2(781, 0)]
@@ -215,7 +237,7 @@ tracks/2/path = NodePath("Arm:rotation")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(0, 1.9999999),
+"times": PackedFloat32Array(0, 3),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [0.0, -0.32607472]
@@ -223,6 +245,7 @@ tracks/2/keys = {
 
 [sub_resource type="Animation" id="Animation_2etfx"]
 length = 0.001
+loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -233,7 +256,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(-232.5, -83)]
+"values": [Vector2(-340.085, -77.37)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -245,7 +268,7 @@ tracks/1/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(-366.5, 0)]
+"values": [Vector2(-475.87, -7.415)]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
@@ -391,6 +414,94 @@ tracks/13/keys = {
 "update": 0,
 "values": [Color(1, 1, 1, 1)]
 }
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("countdown:modulate")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("ColorRect:color")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 0.7058824)]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("countdown:animation")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"2"]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("Countdown_background:animation")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"Crank_it"]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("Countdown_background:modulate")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_22lil"]
+resource_name = "count_down"
+length = 3.0000000000000004
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("countdown:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1, 2, 3),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [&"3", &"2", &"1", &"CrankIt"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Countdown_background:animation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [&"numbers", &"Crank_it"]
+}
 
 [sub_resource type="Animation" id="Animation_4lewt"]
 resource_name = "hide_ui"
@@ -514,12 +625,49 @@ tracks/9/keys = {
 "update": 0,
 "values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("ColorRect:color")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0.7058824), Color(0, 0, 0, 0)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("countdown:modulate")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Countdown_background:modulate")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_ro3w8"]
 _data = {
 &"Finale": SubResource("Animation_nrkfp"),
 &"Left_to_right": SubResource("Animation_u8hp2"),
 &"RESET": SubResource("Animation_2etfx"),
+&"count_down": SubResource("Animation_22lil"),
 &"hide_ui": SubResource("Animation_4lewt")
 }
 
@@ -635,6 +783,23 @@ tracks/0/keys = {
 "values": [-0.4712389, -0.57072264, -0.43982297, -0.5061455, -0.43982297, -0.54105204, -0.36128315, -0.5550147, -0.3944444, -0.53232545]
 }
 
+[sub_resource type="Animation" id="Animation_chym7"]
+resource_name = "10"
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Amp_backs/Background/Nob:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.90000004),
+"transitions": PackedFloat32Array(-2, -2, -2, -2, -2, -2, -2, -2, -2, -2),
+"update": 0,
+"values": [3.1991885, 3.0333822, 3.3545228223331023, 2.9338984, 3.200934, 3.0682888, 3.3353243, 3.0351276, 3.296927, 3.1311207]
+}
+
 [sub_resource type="Animation" id="Animation_sd812"]
 resource_name = "2"
 loop_mode = 1
@@ -649,7 +814,126 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.90000004),
 "transitions": PackedFloat32Array(-2, -2, -2, -2, -2, -2, -2, -2, -2, -2),
 "update": 0,
-"values": [-0.0418879, 0.12391838, -0.20943952, 0.10821041362364824, -0.10995574, 0.09424778, -0.20071286, 0.040142573, -0.28797933, 0.10297442]
+"values": [-0.0418879, -0.13439035, -0.034906585, -0.1675516, 0.033161256, -0.24260077, 0.02443461, -0.108210415, -0.0418879, -0.20769419]
+}
+
+[sub_resource type="Animation" id="Animation_hfhky"]
+resource_name = "3"
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Amp_backs/Background/Nob:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.90000004),
+"transitions": PackedFloat32Array(-2, -2, -2, -2, -2, -2, -2, -2, -2, -2),
+"update": 0,
+"values": [0.29670596, 0.16406095, 0.3647738, 0.23212878, 0.39793506, 0.1972222, 0.37175512, 0.17104226, 0.37175512, 0.23911011]
+}
+
+[sub_resource type="Animation" id="Animation_oori2"]
+resource_name = "4"
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Amp_backs/Background/Nob:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.90000004),
+"transitions": PackedFloat32Array(-2, -2, -2, -2, -2, -2, -2, -2, -2, -2),
+"update": 0,
+"values": [0.6963864, 0.5969026, 0.79761547, 0.5637413, 0.7644542, 0.6318092, 0.79761547, 0.6318092, 0.7644542, 0.5637413]
+}
+
+[sub_resource type="Animation" id="Animation_8b58p"]
+resource_name = "5"
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Amp_backs/Background/Nob:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.90000004),
+"transitions": PackedFloat32Array(-2, -2, -2, -2, -2, -2, -2, -2, -2, -2),
+"update": 0,
+"values": [1.0960667, 0.9616764, 1.2287118, 1.0279989, 1.2287118, 0.9616764, 1.2287118, 0.9948377, 1.2304571, 0.9302605]
+}
+
+[sub_resource type="Animation" id="Animation_hrdmr"]
+resource_name = "6"
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Amp_backs/Background/Nob:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.90000004),
+"transitions": PackedFloat32Array(-2, -2, -2, -2, -2, -2, -2, -2, -2, -2),
+"update": 0,
+"values": [1.5707964, 1.4486232791552935, 1.7278759594743862, 1.3962634015954636, 1.7715092, 1.4049901, 1.6580627893946132, 1.4311699866353502, 1.6929693744344996, 1.4067354]
+}
+
+[sub_resource type="Animation" id="Animation_2iq20"]
+resource_name = "7"
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Amp_backs/Background/Nob:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.90000004),
+"transitions": PackedFloat32Array(-2, -2, -2, -2, -2, -2, -2, -2, -2, -2),
+"update": 0,
+"values": [2.0315633, 1.9530234, 2.1537364, 1.9198622, 2.1868975, 1.9198622, 2.220059, 1.8535397, 2.120575, 1.8867009]
+}
+
+[sub_resource type="Animation" id="Animation_ge3ed"]
+resource_name = "8"
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Amp_backs/Background/Nob:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.90000004),
+"transitions": PackedFloat32Array(-2, -2, -2, -2, -2, -2, -2, -2, -2, -2),
+"update": 0,
+"values": [2.4312437, 2.2654374, 2.5987952, 2.364921, 2.5987952, 2.2985985, 2.6651177, 2.2985985, 2.5324728, 2.2985985]
+}
+
+[sub_resource type="Animation" id="Animation_k6piw"]
+resource_name = "9"
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Amp_backs/Background/Nob:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.90000004),
+"transitions": PackedFloat32Array(-2, -2, -2, -2, -2, -2, -2, -2, -2, -2),
+"update": 0,
+"values": [2.8605947, 2.7279496, 2.994985, 2.661627, 3.0455995, 2.6267204, 2.9600785, 2.693043, 3.0264008, 2.6267204]
 }
 
 [sub_resource type="Animation" id="Animation_8u1mk"]
@@ -670,7 +954,15 @@ tracks/0/keys = {
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_chym7"]
 _data = {
 &"1": SubResource("Animation_2plt1"),
+&"10": SubResource("Animation_chym7"),
 &"2": SubResource("Animation_sd812"),
+&"3": SubResource("Animation_hfhky"),
+&"4": SubResource("Animation_oori2"),
+&"5": SubResource("Animation_8b58p"),
+&"6": SubResource("Animation_hrdmr"),
+&"7": SubResource("Animation_2iq20"),
+&"8": SubResource("Animation_ge3ed"),
+&"9": SubResource("Animation_k6piw"),
 &"RESET": SubResource("Animation_8u1mk")
 }
 
@@ -1290,6 +1582,118 @@ _data = {
 &"Speaker_5": SubResource("Animation_434wr")
 }
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_udgmk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("75_22lil")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_wnain")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_njkm3")
+}],
+"loop": 1,
+"name": &"Crank_it",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("90_yceke")
+}],
+"loop": 1,
+"name": &"Ready",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("76_itb6b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_7ndq6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_writq")
+}],
+"loop": 1,
+"name": &"numbers",
+"speed": 6.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_862ts"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("75_dfnl8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_yceke")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_mg4jt")
+}],
+"loop": 1,
+"name": &"1",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("78_rnd8i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_itb6b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_7ndq6")
+}],
+"loop": 1,
+"name": &"2",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("81_writq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_22lil")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_wnain")
+}],
+"loop": 1,
+"name": &"3",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("84_njkm3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85_eo8ct")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86_ny84v")
+}],
+"loop": 1,
+"name": &"CrankIt",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("87_6hdvr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88_7oxwe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89_0d7v2")
+}],
+"loop": 1,
+"name": &"Ready",
+"speed": 6.0
+}]
+
 [node name="Guitar_minigame" type="Node2D" unique_id=1254722868]
 position = Vector2(1206, 296)
 script = ExtResource("1_nrkfp")
@@ -1297,18 +1701,34 @@ red_Hex = Color(0.63529414, 0.14901961, 0.2, 1)
 Grey_hex = Color(0.7529412, 0.79607844, 0.8627451, 1)
 Dark_Hex = Color(0.09411765, 0.078431375, 0.14509805, 1)
 
+[node name="ColorRect" type="ColorRect" parent="." unique_id=662559501]
+z_index = 10
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1206.0
+offset_top = -296.0
+offset_right = 714.0
+offset_bottom = 784.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.7058824)
+
 [node name="Arm" type="AnimatedSprite2D" parent="." unique_id=230250872]
-position = Vector2(-232.5, -83)
+z_index = 11
+position = Vector2(-340.085, -77.37)
 sprite_frames = SubResource("SpriteFrames_k8dbb")
 autoplay = "default"
 frame_progress = 0.89946324
 
 [node name="Guitar" type="AnimatedSprite2D" parent="." unique_id=1935116212]
+z_index = 12
 sprite_frames = SubResource("SpriteFrames_prrq1")
 autoplay = "default"
 frame_progress = 0.06326027
 
 [node name="Control" type="Control" parent="." unique_id=1214732125]
+z_index = 12
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -1324,7 +1744,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = -435.0
 offset_top = -119.0
-offset_right = 655.0
+offset_right = 679.0
 offset_bottom = 15.0
 grow_horizontal = 2
 grow_vertical = 2
@@ -1364,7 +1784,8 @@ layout_mode = 2
 layout_mode = 2
 
 [node name="Hand" type="AnimatedSprite2D" parent="." unique_id=683780277]
-position = Vector2(-366.5, 0)
+z_index = 13
+position = Vector2(-475.87, -7.415)
 sprite_frames = SubResource("SpriteFrames_31sbn")
 autoplay = "default"
 frame_progress = 0.3331069
@@ -1379,7 +1800,6 @@ shape = SubResource("RectangleShape2D_31sbn")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=345329274]
 unique_name_in_owner = true
 libraries/ = SubResource("AnimationLibrary_ro3w8")
-autoplay = &"Left_to_right"
 playback_default_blend_time = 1.0
 
 [node name="Rebound" type="Area2D" parent="." unique_id=1224255249 groups=["Rebound"]]
@@ -1396,7 +1816,8 @@ shape = SubResource("RectangleShape2D_qhxmq")
 z_index = 10
 layout_mode = 3
 anchors_preset = 0
-offset_right = 40.0
+offset_left = 79.0
+offset_right = 119.0
 offset_bottom = 40.0
 
 [node name="Amp_backs" type="TextureRect" parent="Amp" unique_id=961720681]
@@ -1426,8 +1847,9 @@ animation = &"El_Diablo"
 offset = Vector2(-55, 0)
 
 [node name="Amp_anims" type="AnimationPlayer" parent="Amp" unique_id=1574554318]
+unique_name_in_owner = true
 libraries/ = SubResource("AnimationLibrary_chym7")
-autoplay = &"1"
+playback_default_blend_time = 0.1
 
 [node name="Stage" type="Sprite2D" parent="." unique_id=809412184]
 position = Vector2(-246, 244)
@@ -1441,19 +1863,21 @@ script = ExtResource("22_busoc")
 [node name="Explosion" type="AnimatedSprite2D" parent="Custscene" unique_id=1236935010]
 unique_name_in_owner = true
 visible = false
-z_index = 10
+z_index = 13
 position = Vector2(223, 0)
 sprite_frames = SubResource("SpriteFrames_4lewt")
 animation = &"Explode"
 
 [node name="Speaker" type="AnimatedSprite2D" parent="Custscene" unique_id=87498526]
 unique_name_in_owner = true
+z_index = 11
 position = Vector2(-32, 0)
 sprite_frames = SubResource("SpriteFrames_xc0h8")
 animation = &"LVL_5"
 
 [node name="Player_guitar" type="AnimatedSprite2D" parent="Custscene" unique_id=238562010]
 unique_name_in_owner = true
+z_index = 11
 position = Vector2(-58.94, -261)
 sprite_frames = SubResource("SpriteFrames_2plt1")
 animation = &"Play"
@@ -1461,7 +1885,23 @@ autoplay = "Play"
 
 [node name="Preset" type="AnimationPlayer" parent="Custscene" unique_id=684857083]
 libraries/ = SubResource("AnimationLibrary_sd812")
-autoplay = &"Speaker_0"
+autoplay = &"Speaker_5"
+
+[node name="Countdown_background" type="AnimatedSprite2D" parent="." unique_id=1380482723]
+z_index = 10
+position = Vector2(-427, 430)
+sprite_frames = SubResource("SpriteFrames_udgmk")
+animation = &"Crank_it"
+autoplay = "Ready"
+frame_progress = 0.93504643
+
+[node name="countdown" type="AnimatedSprite2D" parent="." unique_id=591850701]
+z_index = 10
+position = Vector2(-427, 449)
+sprite_frames = SubResource("SpriteFrames_862ts")
+animation = &"2"
+autoplay = "Ready"
+frame_progress = 0.93504643
 
 [connection signal="area_entered" from="Hand/Hand_area" to="." method="_on_hand_area_area_entered"]
 [connection signal="area_exited" from="Hand/Hand_area" to="." method="_on_hand_area_area_exited"]

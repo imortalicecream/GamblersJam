@@ -37,6 +37,7 @@ position = Vector2(0, 895)
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=261431632]
 
 [node name="distance_indicator" parent="CanvasLayer" unique_id=102854277 node_paths=PackedStringArray("player", "marker") instance=ExtResource("4_eunhr")]
+unique_name_in_owner = true
 mouse_filter = 1
 player = NodePath("../../Player")
 marker = NodePath("../../Marker2D")
@@ -46,7 +47,7 @@ unique_name_in_owner = true
 visible = false
 
 [node name="Duration_timer" type="Timer" parent="." unique_id=1194407093]
-autostart = true
+unique_name_in_owner = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=70219825]
 position = Vector2(291420, 539)

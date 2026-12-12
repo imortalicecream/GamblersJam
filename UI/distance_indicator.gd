@@ -10,10 +10,13 @@ var max_height:int
 var max_distance:int
 var max_velocity:int
 
+var started:bool = false
 
 signal Max_values(max_height,max_distance,max_velocity)
 
 func _process(delta: float) -> void:
+	if not started:
+		return
 	distance = units_scale * (player.position.x - marker.position.x)
 	height = -units_scale * (player.position.y - marker.position.y)
 	%Distance.text = ("Distance: " + str(distance) + "M")
