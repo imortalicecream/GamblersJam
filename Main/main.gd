@@ -4,14 +4,17 @@ var extreme_drag:bool = false
 
 
 #cutscene handling stuff goes here :)
-
+func _ready() -> void:
+	Global.update_speaker_power()
+	print(Global.boom_force)
 
 func _on_player_death() -> void:
 	%EndDay_overlay.Active()
 
 
 func _on_end_day_overlay_screen_clicked() -> void:
-	get_tree().reload_current_scene()
+	Global.current_day += 1
+	get_tree().change_scene_to_file("res://Menu/Scenes/shop.tscn")
 
 
 func _on_guitar_minigame_start(no_correct) -> void: # when minigame ends
@@ -23,6 +26,7 @@ func _on_guitar_minigame_start(no_correct) -> void: # when minigame ends
 	%Start_drag.start()
 	await get_tree().create_timer(1.5).timeout
 	%distance_indicator.started = true
+	%distance_indicator.show()
 
 
 func _on_start_drag_timeout() -> void:

@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://cscvpxsdm14m5"]
 
 [ext_resource type="Script" uid="uid://dcoir2lt68jsl" path="res://UI/end_day_overlay.gd" id="1_2bdcx"]
-[ext_resource type="Texture2D" uid="uid://bcvtmi2ejfj68" path="res://Assets/UI_overlays/End Day Screen Newer.png" id="2_2bdcx"]
+[ext_resource type="Texture2D" uid="uid://cg06266hpudce" path="res://Assets/UI_overlays/End Day Screen Newer 2.png" id="2_2bdcx"]
+[ext_resource type="FontFile" uid="uid://dxeac8eatw5mm" path="res://font/liberation_sans/LiberationSans-Bold.ttf" id="3_l8ooi"]
 
 [sub_resource type="Animation" id="Animation_2bdcx"]
 length = 0.001
@@ -93,6 +94,7 @@ grow_horizontal = 2
 grow_vertical = 2
 offset_transform_enabled = true
 texture = ExtResource("2_2bdcx")
+stretch_mode = 3
 
 [node name="values" type="VBoxContainer" parent="." unique_id=128918600]
 layout_mode = 1
@@ -102,17 +104,18 @@ anchor_top = 0.23600002
 anchor_right = 0.64000005
 anchor_bottom = 0.70600003
 offset_left = 0.4399414
-offset_top = 0.11997986
+offset_top = 18.11998
 offset_right = -0.8000488
 offset_bottom = -0.4800415
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/separation = 20
+theme_override_constants/separation = 37
 
 [node name="Distance" type="Label" parent="values" unique_id=1060275621]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.09411765, 0.078431375, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_l8ooi")
 theme_override_font_sizes/font_size = 80
 text = "100000"
 
@@ -120,6 +123,7 @@ text = "100000"
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.09411765, 0.078431375, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_l8ooi")
 theme_override_font_sizes/font_size = 80
 text = "100000"
 
@@ -127,28 +131,31 @@ text = "100000"
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.09411765, 0.078431375, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_l8ooi")
 theme_override_font_sizes/font_size = 80
 text = "100000"
 
-[node name="Duration" type="Label" parent="values" unique_id=1993408602]
+[node name="bounce_distance" type="Label" parent="values" unique_id=1993408602]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.09411765, 0.078431375, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_l8ooi")
 theme_override_font_sizes/font_size = 80
 text = "100000"
 
 [node name="Money" type="VBoxContainer" parent="." unique_id=2046324166]
 layout_mode = 0
 offset_left = 1332.0
-offset_top = 255.0
-offset_right = 1613.0
+offset_top = 273.0
+offset_right = 1572.0
 offset_bottom = 755.0
-theme_override_constants/separation = 20
+theme_override_constants/separation = 37
 
 [node name="money_Distance" type="Label" parent="Money" unique_id=32911213]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.09411765, 0.078431375, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_l8ooi")
 theme_override_font_sizes/font_size = 80
 text = "1000"
 
@@ -156,6 +163,7 @@ text = "1000"
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.09411765, 0.078431375, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_l8ooi")
 theme_override_font_sizes/font_size = 80
 text = "1000"
 
@@ -163,13 +171,15 @@ text = "1000"
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.09411765, 0.078431375, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_l8ooi")
 theme_override_font_sizes/font_size = 80
 text = "1000"
 
-[node name="money_Duration" type="Label" parent="Money" unique_id=1717850541]
+[node name="money_bounce_distance" type="Label" parent="Money" unique_id=1717850541]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.09411765, 0.078431375, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_l8ooi")
 theme_override_font_sizes/font_size = 80
 text = "1000"
 
@@ -177,10 +187,11 @@ text = "1000"
 unique_name_in_owner = true
 layout_mode = 0
 offset_left = 1078.0
-offset_top = 786.0
+offset_top = 793.0
 offset_right = 1517.0
 offset_bottom = 896.0
 theme_override_colors/font_color = Color(0.09411765, 0.078431375, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_l8ooi")
 theme_override_font_sizes/font_size = 80
 text = "4000"
 horizontal_alignment = 1
@@ -188,3 +199,15 @@ horizontal_alignment = 1
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=908762753]
 unique_name_in_owner = true
 libraries/ = SubResource("AnimationLibrary_5dvf4")
+
+[node name="Day_label" type="Label" parent="." unique_id=1489069196]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 1011.0
+offset_top = 109.0
+offset_right = 1200.0
+offset_bottom = 273.0
+theme_override_colors/font_color = Color(0.09411765, 0.078431375, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_l8ooi")
+theme_override_font_sizes/font_size = 136
+text = "1"

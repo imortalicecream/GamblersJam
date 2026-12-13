@@ -16,6 +16,13 @@ const MIN_ROTATION := deg_to_rad(-75.0)
 @export var thrust_force := 10000.0
 @export var rotation_speed := 2.0
 @export var rotation_acceleration := 4.0
+@export var jetpack_fuel:int = 1
+
+
+var lift_coefficient_array:Array = [5,5.5,6,6.4,6.8,7.0,7.2,7.4,7.6,7.8,8.0]
+var drag_coefficient_array:Array = [2,1.5,1.3,1.1,0.9,0.8,0.6,0.5,0.4,0.3,0.2]
+var bounce_array:Array = [0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.9,1.1,1.3,1.5]
+var jetpack_level_array:Array = [25000,50000,125000,250000,500000]
 
 var jetpack_active:bool =false
 
@@ -28,19 +35,37 @@ var first_ground_xposition: int = 0
 var extreme_drag:bool
 
 signal death
-signal bounce_cord
+signal bounce_cord(bounce_distance)
 
 func _ready() -> void:
 	linear_damp = 0.0
 	linear_damp_mode = RigidBody2D.DAMP_MODE_REPLACE
 	angular_damp = 0.0
 	angular_damp_mode = RigidBody2D.DAMP_MODE_REPLACE
+	set_from_global()
+	
+
+
+func set_from_global():
+	#air resistance
+	lift_coefficient = lift_coefficient_array[Global.air_resist_level -1]
+	drag_coefficient = drag_coefficient_array[Global.air_resist_level -1]
+	#bouncy 
+	physics_material_override.bounce = bounce_array[Global.bouncy_level - 1]
+	#jetpack stuff
+	thrust_force = jetpack_level_array[Global.jetpack_level - 1]
+	jetpack_fuel = Global.jetpack_fuel_level
+	
+	
+	
 
 func pause():
 	process_mode = Node.PROCESS_MODE_DISABLED
 
 
 func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
+	if lock_movement:
+		return
 	var current_rotation := state.transform.get_rotation()
 	var turn:float
 	# Rotation
@@ -122,7 +147,8 @@ func _physics_process(delta: float) -> void:
 func _on_area_2d_area_entered(area: Area2D) -> void:
 	if area.is_in_group("ground"):
 		you_dying()
-		
+		gravity_scale = 4
+		linear_damp = 0.2
 		angular_damp = 2
 		if first_ground_xposition == 0:
 			first_ground_xposition = position.x

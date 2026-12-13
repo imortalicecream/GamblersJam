@@ -19,9 +19,6 @@ func _physics_process(delta: float) -> void:
 		return
 	if crowd_weak:
 		player.linear_velocity.y -= weak_crowd_up * delta
-		
-	#elif crowd_strong:
-		#player.apply_central_impulse(Vector2(0,strong_crowd_up/player.linear_velocity.y) * delta)
 
 
 
