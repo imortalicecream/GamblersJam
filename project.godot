@@ -11,17 +11,21 @@ config_version=5
 [application]
 
 config/name="Big Dirty stinking Bass"
-run/main_scene="uid://bxcl3t6ne54eq"
+run/main_scene="uid://ckkh6vjs71r1q"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
 [audio]
 
-buses/default_bus_layout=""
+buses/default_bus_layout="uid://dfxtyngnfkdee"
 
 [autoload]
 
 Global="*uid://cr5xx4j8rxqwx"
+
+[compression]
+
+formats/main_scene="uid://bxcl3t6ne54eq"
 
 [display]
 

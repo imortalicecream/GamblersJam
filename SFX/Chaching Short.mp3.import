@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ds08yws5hjl6e"
+path="res://.godot/imported/Chaching Short.mp3-0af0038ed5d1029c0e5d9747920f3ecf.mp3str"
+
+[deps]
+
+source_file="res://SFX/Chaching Short.mp3"
+dest_files=["res://.godot/imported/Chaching Short.mp3-0af0038ed5d1029c0e5d9747920f3ecf.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

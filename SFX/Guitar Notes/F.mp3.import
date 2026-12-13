@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dp1w6a8vp7av3"
+path="res://.godot/imported/F.mp3-c4bab14888468a8a7f114dc7477567e8.mp3str"
+
+[deps]
+
+source_file="res://SFX/Guitar Notes/F.mp3"
+dest_files=["res://.godot/imported/F.mp3-c4bab14888468a8a7f114dc7477567e8.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

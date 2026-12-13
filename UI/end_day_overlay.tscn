@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dcoir2lt68jsl" path="res://UI/end_day_overlay.gd" id="1_2bdcx"]
 [ext_resource type="Texture2D" uid="uid://cg06266hpudce" path="res://Assets/UI_overlays/End Day Screen Newer 2.png" id="2_2bdcx"]
 [ext_resource type="FontFile" uid="uid://dxeac8eatw5mm" path="res://font/liberation_sans/LiberationSans-Bold.ttf" id="3_l8ooi"]
+[ext_resource type="AudioStream" uid="uid://ds08yws5hjl6e" path="res://SFX/Chaching Short.mp3" id="4_5dvf4"]
 
 [sub_resource type="Animation" id="Animation_2bdcx"]
 length = 0.001
@@ -211,3 +212,7 @@ theme_override_colors/font_color = Color(0.09411765, 0.078431375, 0.14509805, 1)
 theme_override_fonts/font = ExtResource("3_l8ooi")
 theme_override_font_sizes/font_size = 136
 text = "1"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=608056876]
+unique_name_in_owner = true
+stream = ExtResource("4_5dvf4")

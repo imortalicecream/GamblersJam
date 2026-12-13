@@ -24,14 +24,17 @@ func Active():
 	%Max_Speed.text = str(Max_speed)
 	
 	#Cash money values
-	total_money = (Distance/3 + Altitude + Max_speed*1.5 + (bounce * bounce_mult[Global.bouncy_level -1]))
-	%money_Distance.text = str(Distance/3)
+	total_money = (Distance/2 + Altitude + Max_speed*1.5 + (bounce * bounce_mult[Global.bouncy_level -1]))
+	%money_Distance.text = str(Distance/2)
 	%money_Altitude.text = str(Altitude)
 	%money_bounce_distance.text = str(bounce * bounce_mult[Global.bouncy_level -1])
 	%money_Max_Speed.text = str(int(Max_speed*1.5))
 
 	%Total_Earned.text = str(total_money)
 	self.visible = true
+	
+	%AudioStreamPlayer.play()
+	await get_tree().create_timer(1).timeout
 	on_screen = true
 
 

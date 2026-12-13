@@ -23,6 +23,20 @@ func _ready() -> void:
 	for i in fret_array.size():
 		print(fret_array.size())
 		fret_array[i].make_visible()
+		
+	if Global.speaker_level <= 0:
+		%Preset.play("Speaker_0")
+	elif Global.speaker_level <= 1:
+		%Preset.play("Speaker_1")
+	elif Global.speaker_level <= 2:
+		%Preset.play("Speaker_2")
+	elif Global.speaker_level <= 3:
+		%Preset.play("Speaker_3")
+	elif Global.speaker_level <= 4:
+		%Preset.play("Speaker_4")
+	elif Global.speaker_level <= 5:
+		%Preset.play("Speaker_5")
+
 
 func countdown():
 	%AnimationPlayer.play("count_down")
@@ -65,6 +79,7 @@ func fret_hit():
 	can_interact = false
 	fret_array.remove_at(current_target)
 	sucessfull_hits += 1
+	%Strum.play()
 	if %Amp_anims.has_animation(str(sucessfull_hits)):
 		%Amp_anims.play(str(sucessfull_hits))
 	if fret_array.size() <= 0:
@@ -82,13 +97,18 @@ func new_target():
 
 
 func game_won():
-	%AnimationPlayer.play("Finale")
+	%AnimationPlayer.play("Finale") 
 	%Player_guitar.play("Roll")
 	print(sucessfull_hits)
 	%AnimationPlayer.queue("hide_ui")
 	await get_tree().create_timer(3).timeout
 	%Custscene.start()
 	start.emit(sucessfull_hits)
+	await get_tree().create_timer(0.5).timeout
+	%Speaker.hide()
+	%Player_guitar.hide()
+	await %Explosion.animation_finished
+	%Explosion.hide()
 	
 
 

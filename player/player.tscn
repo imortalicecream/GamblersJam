@@ -39,6 +39,16 @@
 [ext_resource type="Texture2D" uid="uid://crheava88svwx" path="res://Assets/player_assets/Jetpacks/Jetpack_5_Idle0001.png" id="29_6wior"]
 [ext_resource type="Texture2D" uid="uid://ckamkig76ufkt" path="res://Assets/player_assets/Jetpacks/Jetpack_5_Idle0002.png" id="30_p5tca"]
 [ext_resource type="Texture2D" uid="uid://c077hwn4coa4b" path="res://Assets/player_assets/Jetpacks/Jetpack_5_Idle0003.png" id="31_jbx34"]
+[ext_resource type="AudioStream" uid="uid://gigmfv7iqocr" path="res://SFX/GroundCollide_1.mp3" id="40_hjies"]
+[ext_resource type="AudioStream" uid="uid://bx32j7r6nnh1v" path="res://SFX/GroundCollide_2.mp3" id="41_mmwog"]
+[ext_resource type="AudioStream" uid="uid://nl5vkjivow75" path="res://SFX/GroundCollide_3.mp3" id="42_8pxes"]
+[ext_resource type="AudioStream" uid="uid://dxhgq87lxvc1o" path="res://SFX/Hurt_1.mp3" id="43_fmu53"]
+[ext_resource type="AudioStream" uid="uid://bvgxhgfo1onke" path="res://SFX/Hurt_2.mp3" id="44_w7j2h"]
+[ext_resource type="AudioStream" uid="uid://bk4o7gwral7bj" path="res://SFX/Hurt_3.mp3" id="45_n0b8q"]
+[ext_resource type="AudioStream" uid="uid://bpr8okouw2sus" path="res://SFX/Hurt_4.mp3" id="46_jfgyi"]
+[ext_resource type="AudioStream" uid="uid://5jer1rc7h0ws" path="res://SFX/Hurt_5.mp3" id="47_237xx"]
+[ext_resource type="AudioStream" uid="uid://bywtgyumx10c6" path="res://SFX/Wind Howling Loop.mp3" id="48_mmwog"]
+[ext_resource type="AudioStream" uid="uid://d10s002c33sn" path="res://SFX/Jetpack Flames.mp3" id="49_8pxes"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_jfmnn"]
 friction = 0.5
@@ -236,6 +246,22 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_qhxmq"]
+random_pitch = 1.0594631
+random_volume_offset_db = 1.02
+streams_count = 3
+stream_0/stream = ExtResource("40_hjies")
+stream_1/stream = ExtResource("41_mmwog")
+stream_2/stream = ExtResource("42_8pxes")
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_31sbn"]
+streams_count = 5
+stream_0/stream = ExtResource("43_fmu53")
+stream_1/stream = ExtResource("44_w7j2h")
+stream_2/stream = ExtResource("45_n0b8q")
+stream_3/stream = ExtResource("46_jfgyi")
+stream_4/stream = ExtResource("47_237xx")
+
 [node name="Player" type="RigidBody2D" unique_id=1091173896 groups=["player"]]
 z_index = 8
 mass = 10.0
@@ -276,5 +302,26 @@ position = Vector2(106, -14)
 sprite_frames = SubResource("SpriteFrames_yw30f")
 animation = &"Fly"
 autoplay = "Fly"
+
+[node name="ground_collide_AUDIO" type="AudioStreamPlayer" parent="." unique_id=804762344]
+unique_name_in_owner = true
+stream = SubResource("AudioStreamRandomizer_qhxmq")
+volume_db = -5.0
+
+[node name="Hurt_AUDIO" type="AudioStreamPlayer" parent="." unique_id=671226850]
+unique_name_in_owner = true
+stream = SubResource("AudioStreamRandomizer_31sbn")
+
+[node name="wind_sfx" type="AudioStreamPlayer" parent="." unique_id=502074885]
+unique_name_in_owner = true
+stream = ExtResource("48_mmwog")
+volume_db = -80.0
+autoplay = true
+parameters/looping = true
+
+[node name="jetpack_sfx" type="AudioStreamPlayer" parent="." unique_id=1099948874]
+unique_name_in_owner = true
+stream = ExtResource("49_8pxes")
+volume_db = -10.0
 
 [connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

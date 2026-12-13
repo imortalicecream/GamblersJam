@@ -1,14 +1,19 @@
 [gd_scene format=3 uid="uid://mumcgn2ywgex"]
 
 [ext_resource type="Script" uid="uid://ci1tb0k5i7tyn" path="res://Minigame/guitar_minigame.gd" id="1_nrkfp"]
+[ext_resource type="AudioStream" uid="uid://bf2ksgm2mgeo0" path="res://SFX/Guitar Notes/A#.mp3" id="2_6hdvr"]
 [ext_resource type="Texture2D" uid="uid://gihy65qhndms" path="res://Assets/Minigame/Weird Hand Game Stuff/Beeg_Arm0001.png" id="2_m7i8t"]
 [ext_resource type="Texture2D" uid="uid://b1wj712bas4wf" path="res://Assets/Minigame/Weird Hand Game Stuff/Beeg_Hand0001.png" id="2_nrkfp"]
+[ext_resource type="AudioStream" uid="uid://bpk7tris66pvd" path="res://SFX/Guitar Notes/C#.mp3" id="3_7oxwe"]
 [ext_resource type="Texture2D" uid="uid://bevfsfa27kox5" path="res://Assets/Minigame/Weird Hand Game Stuff/Beeg_Hand0002.png" id="3_mne14"]
 [ext_resource type="Texture2D" uid="uid://vg5o2mhdstp2" path="res://Assets/Minigame/Weird Hand Game Stuff/Beeg_Arm0002.png" id="3_qvy3x"]
+[ext_resource type="AudioStream" uid="uid://7d0by84prcuy" path="res://SFX/Guitar Notes/C.mp3" id="4_0d7v2"]
 [ext_resource type="Texture2D" uid="uid://dbwj2yd68xpjm" path="res://Assets/Minigame/Weird Hand Game Stuff/Beeg_Hand0003.png" id="4_sedfw"]
 [ext_resource type="Texture2D" uid="uid://vi3rv52qp5e0" path="res://Assets/Minigame/Weird Hand Game Stuff/Beeg_Arm0003.png" id="4_sv1cj"]
 [ext_resource type="Texture2D" uid="uid://ciespfrpmtusd" path="res://Assets/Minigame/Weird Hand Game Stuff/Beeg_guitar0001.png" id="5_avxkg"]
+[ext_resource type="AudioStream" uid="uid://dp1w6a8vp7av3" path="res://SFX/Guitar Notes/F.mp3" id="5_hrsai"]
 [ext_resource type="PackedScene" uid="uid://ddmtkb6yqt4bm" path="res://Minigame/fret.tscn" id="5_k8dbb"]
+[ext_resource type="AudioStream" uid="uid://4r7llqn7d4fl" path="res://SFX/Guitar Notes/G#.mp3" id="6_16g6o"]
 [ext_resource type="Texture2D" uid="uid://daictcda6i57h" path="res://Assets/Minigame/Weird Hand Game Stuff/Beeg_guitar0002.png" id="6_aoc5v"]
 [ext_resource type="Texture2D" uid="uid://cahy3c4s5norn" path="res://Assets/Minigame/Weird Hand Game Stuff/Beeg_guitar0003.png" id="7_g1l63"]
 [ext_resource type="Texture2D" uid="uid://codpwnbd28v06" path="res://Assets/Minigame/Speaker Amps/Speaker_5_El Diablo.png" id="12_qvy3x"]
@@ -96,6 +101,18 @@
 [ext_resource type="Texture2D" uid="uid://jifpa0jnoau5" path="res://Assets/Minigame/Countdown/Countdown_Ready_0002.png" id="88_7oxwe"]
 [ext_resource type="Texture2D" uid="uid://dv15xg1mtw4qp" path="res://Assets/Minigame/Countdown/Countdown_Ready_0003.png" id="89_0d7v2"]
 [ext_resource type="Texture2D" uid="uid://3xghx70ekkvk" path="res://Assets/Minigame/New Stuff/Ready Box.png" id="90_yceke"]
+[ext_resource type="AudioStream" uid="uid://bbh7hm4x40apa" path="res://SFX/Speaker Explosion.mp3" id="102_7oxwe"]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_31sbn"]
+streams_count = 5
+stream_0/stream = ExtResource("2_6hdvr")
+stream_0/weight = 5.0
+stream_1/stream = ExtResource("3_7oxwe")
+stream_2/stream = ExtResource("4_0d7v2")
+stream_2/weight = 0.5
+stream_3/stream = ExtResource("5_hrsai")
+stream_3/weight = 5.0
+stream_4/stream = ExtResource("6_16g6o")
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_k8dbb"]
 animations = [{
@@ -1701,6 +1718,14 @@ red_Hex = Color(0.63529414, 0.14901961, 0.2, 1)
 Grey_hex = Color(0.7529412, 0.79607844, 0.8627451, 1)
 Dark_Hex = Color(0.09411765, 0.078431375, 0.14509805, 1)
 
+[node name="Strum" type="AudioStreamPlayer" parent="." unique_id=175461401]
+unique_name_in_owner = true
+stream = SubResource("AudioStreamRandomizer_31sbn")
+volume_db = -15.0
+pitch_scale = 1.5
+max_polyphony = 5
+bus = &"guitar"
+
 [node name="ColorRect" type="ColorRect" parent="." unique_id=662559501]
 z_index = 10
 custom_minimum_size = Vector2(3840, 2160)
@@ -1838,13 +1863,11 @@ animation = &"speaker_0"
 
 [node name="colours_and_numbers" type="AnimatedSprite2D" parent="Amp/Amp_backs/Background" unique_id=638775615]
 sprite_frames = SubResource("SpriteFrames_qhxmq")
-animation = &"El_Diablo"
 
 [node name="Nob" type="AnimatedSprite2D" parent="Amp/Amp_backs/Background" unique_id=1761043289]
 position = Vector2(-18, 121)
 rotation = -0.57072264
 sprite_frames = SubResource("SpriteFrames_ej5aj")
-animation = &"El_Diablo"
 offset = Vector2(-55, 0)
 
 [node name="Amp_anims" type="AnimationPlayer" parent="Amp" unique_id=1574554318]
@@ -1874,19 +1897,24 @@ unique_name_in_owner = true
 z_index = 11
 position = Vector2(-32, 0)
 sprite_frames = SubResource("SpriteFrames_xc0h8")
-animation = &"LVL_5"
+animation = &"LVL_0"
 
 [node name="Player_guitar" type="AnimatedSprite2D" parent="Custscene" unique_id=238562010]
 unique_name_in_owner = true
 z_index = 11
-position = Vector2(-58.94, -261)
+position = Vector2(-56, 55)
 sprite_frames = SubResource("SpriteFrames_2plt1")
 animation = &"Play"
 autoplay = "Play"
 
 [node name="Preset" type="AnimationPlayer" parent="Custscene" unique_id=684857083]
+unique_name_in_owner = true
 libraries/ = SubResource("AnimationLibrary_sd812")
-autoplay = &"Speaker_5"
+
+[node name="explosion_sfx" type="AudioStreamPlayer" parent="Custscene" unique_id=1539866059]
+unique_name_in_owner = true
+stream = ExtResource("102_7oxwe")
+volume_db = -10.0
 
 [node name="Countdown_background" type="AnimatedSprite2D" parent="." unique_id=1380482723]
 z_index = 10

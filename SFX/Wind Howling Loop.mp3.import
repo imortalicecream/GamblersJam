@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bywtgyumx10c6"
+path="res://.godot/imported/Wind Howling Loop.mp3-e4fa9b0d6fc0b3f6bd11d97c353c5128.mp3str"
+
+[deps]
+
+source_file="res://SFX/Wind Howling Loop.mp3"
+dest_files=["res://.godot/imported/Wind Howling Loop.mp3-e4fa9b0d6fc0b3f6bd11d97c353c5128.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

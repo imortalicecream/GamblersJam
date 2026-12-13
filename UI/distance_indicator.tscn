@@ -2,8 +2,12 @@
 
 [ext_resource type="Script" uid="uid://c3cdhfym0npct" path="res://UI/distance_indicator.gd" id="1_kthoj"]
 [ext_resource type="Texture2D" uid="uid://ctestdbycgr3c" path="res://Assets/UI_overlays/With Fuel Versions/Jetpack_Icon_MK1.png" id="2_3p4xu"]
+[ext_resource type="Texture2D" uid="uid://d3rkph7rfxvcu" path="res://Assets/UI_overlays/With Fuel Versions/Jetpack_Icon_MK5.png" id="2_t81m0"]
 [ext_resource type="FontFile" uid="uid://dxeac8eatw5mm" path="res://font/liberation_sans/LiberationSans-Bold.ttf" id="3_bfwgg"]
 [ext_resource type="Texture2D" uid="uid://bwy1wc61o0ka0" path="res://Assets/UI_overlays/With Fuel Versions/Needle.png" id="4_ou6ko"]
+[ext_resource type="Texture2D" uid="uid://bcm5xwffqjouj" path="res://Assets/UI_overlays/With Fuel Versions/Jetpack_Icon_MK2.png" id="5_bbuix"]
+[ext_resource type="Texture2D" uid="uid://wi57qy2d1kgp" path="res://Assets/UI_overlays/With Fuel Versions/Jetpack_Icon_MK3.png" id="6_we1uq"]
+[ext_resource type="Texture2D" uid="uid://uruwy1j8ojie" path="res://Assets/UI_overlays/With Fuel Versions/Jetpack_Icon_MK4.png" id="7_eap6m"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_31sbn"]
 bg_color = Color(0.7529412, 0.79607844, 0.8627451, 1)
@@ -11,76 +15,88 @@ bg_color = Color(0.7529412, 0.79607844, 0.8627451, 1)
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qhxmq"]
 bg_color = Color(0.63529414, 0.14901961, 0.2, 1)
 
-[sub_resource type="Animation" id="Animation_t81m0"]
-resource_name = "0"
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("Needle:rotation")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [-2.30558]
-}
-
-[sub_resource type="Animation" id="Animation_bbuix"]
-resource_name = "25"
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("Needle:rotation")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [-1.7680185]
-}
-
-[sub_resource type="Animation" id="Animation_we1uq"]
-resource_name = "50"
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("Needle:rotation")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [-1.2636184]
-}
-
 [sub_resource type="Animation" id="Animation_bfwgg"]
 resource_name = "MK1"
 length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureRect:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2_3p4xu")]
+}
 
 [sub_resource type="Animation" id="Animation_ou6ko"]
 resource_name = "MK2"
 length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureRect:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("5_bbuix")]
+}
 
 [sub_resource type="Animation" id="Animation_inyej"]
 resource_name = "MK3"
 length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureRect:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("6_we1uq")]
+}
 
 [sub_resource type="Animation" id="Animation_bffgd"]
 resource_name = "MK4"
 length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureRect:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("7_eap6m")]
+}
 
 [sub_resource type="Animation" id="Animation_dfwn4"]
 resource_name = "MK5"
 length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureRect:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2_t81m0")]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_t81m0"]
 _data = {
-&"0": SubResource("Animation_t81m0"),
-&"25": SubResource("Animation_bbuix"),
-&"50": SubResource("Animation_we1uq"),
 &"MK1": SubResource("Animation_bfwgg"),
 &"MK2": SubResource("Animation_ou6ko"),
 &"MK3": SubResource("Animation_inyej"),
@@ -98,36 +114,35 @@ grow_vertical = 2
 script = ExtResource("1_kthoj")
 units_scale = 0.01
 
-[node name="ProgressBar" type="ProgressBar" parent="." unique_id=566385576]
+[node name="fuel_bar" type="ProgressBar" parent="." unique_id=566385576]
+unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -475.0
+offset_left = -1909.0
 offset_top = -302.0
-offset_right = -12.0
+offset_right = -1446.0
 offset_bottom = -251.0
 grow_horizontal = 0
 grow_vertical = 0
 theme_override_styles/background = SubResource("StyleBoxFlat_31sbn")
 theme_override_styles/fill = SubResource("StyleBoxFlat_qhxmq")
+value = 100.0
 show_percentage = false
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1817583082]
 layout_mode = 1
-anchors_preset = 3
-anchor_left = 1.0
+anchors_preset = 2
 anchor_top = 1.0
-anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -486.0
-offset_top = -268.0
-grow_horizontal = 0
+offset_top = -341.0
+offset_right = 486.0
 grow_vertical = 0
 mouse_filter = 2
-texture = ExtResource("2_3p4xu")
+texture = ExtResource("2_t81m0")
 stretch_mode = 4
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=799045382]
@@ -137,11 +152,10 @@ anchor_left = 0.878
 anchor_top = 0.78900003
 anchor_right = 0.99300003
 anchor_bottom = 0.98800004
-offset_left = 14.23999
+offset_left = -1419.76
 offset_top = 20.879944
-offset_right = -3.5600586
+offset_right = -1437.56
 offset_bottom = 8.959961
-grow_horizontal = 0
 grow_vertical = 0
 theme_override_constants/separation = 40
 
@@ -175,11 +189,12 @@ theme_override_font_sizes/font_size = 30
 text = "0"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=387348724]
+unique_name_in_owner = true
 libraries/ = SubResource("AnimationLibrary_t81m0")
 
 [node name="Needle" type="Sprite2D" parent="." unique_id=1427033470]
 unique_name_in_owner = true
-position = Vector2(1553, 962)
-rotation = -2.30558
+position = Vector2(119.00012, 962.00006)
+rotation = -1.2636184
 texture = ExtResource("4_ou6ko")
 offset = Vector2(0, -35)

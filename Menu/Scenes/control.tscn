@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://c5oew2g0hp41g"]
+
+[ext_resource type="Script" uid="uid://dklco7ig00sj7" path="res://Menu/scripts/emergency_exit.gd" id="1_a25oh"]
+[ext_resource type="Texture2D" uid="uid://ccnh38bo14xuk" path="res://Assets/UI_overlays/Main Menu Button_Idle.png" id="2_qegt0"]
+[ext_resource type="Texture2D" uid="uid://cad7lyhxsccd3" path="res://Assets/UI_overlays/Main Menu Button_Selected.png" id="3_kwb71"]
+[ext_resource type="Texture2D" uid="uid://bcgcnoryhumcv" path="res://Assets/UI_overlays/Quit to Main Menu.png" id="4_pd4g1"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_31sbn"]
+texture = ExtResource("2_qegt0")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qhxmq"]
+texture = ExtResource("3_kwb71")
+
+[node name="Exit_popup" type="Control" unique_id=1891366488]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_a25oh")
+
+[node name="Exit" type="Button" parent="." unique_id=2038050247]
+custom_minimum_size = Vector2(69, 70)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -8.0
+offset_bottom = 8.0
+grow_horizontal = 0
+theme_override_styles/normal = SubResource("StyleBoxTexture_31sbn")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_qhxmq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_31sbn")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1821194293]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.42745098)
+
+[node name="Exit_popup" type="TextureRect" parent="." unique_id=872232914]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_pd4g1")
+stretch_mode = 3
+
+[node name="Yes" type="Button" parent="Exit_popup" unique_id=176394091]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -273.0
+offset_top = 26.0
+offset_right = -42.0
+offset_bottom = 147.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="No" type="Button" parent="Exit_popup" unique_id=2135045836]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 43.0
+offset_top = 26.0
+offset_right = 274.0
+offset_bottom = 147.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[connection signal="pressed" from="Exit" to="." method="_on_exit_pressed"]
+[connection signal="pressed" from="Exit_popup/Yes" to="." method="_on_yes_pressed"]
+[connection signal="pressed" from="Exit_popup/No" to="." method="_on_no_pressed"]

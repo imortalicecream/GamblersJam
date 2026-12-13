@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://d33kjw12evm2n" path="res://player/player.tscn" id="3_k3v36"]
 [ext_resource type="PackedScene" uid="uid://bc8pluspb56sn" path="res://UI/distance_indicator.tscn" id="4_eunhr"]
 [ext_resource type="PackedScene" uid="uid://cscvpxsdm14m5" path="res://UI/end_day_overlay.tscn" id="5_k3v36"]
+[ext_resource type="PackedScene" uid="uid://c5oew2g0hp41g" path="res://Menu/Scenes/control.tscn" id="6_f6fdm"]
 [ext_resource type="PackedScene" uid="uid://mumcgn2ywgex" path="res://Minigame/guitar_minigame.tscn" id="7_ib3t1"]
 [ext_resource type="Script" uid="uid://xwxop2gq1che" path="res://TEST/debug_cam.gd" id="54_ui22w"]
 
@@ -39,6 +40,7 @@ position = Vector2(0, 972)
 
 [node name="distance_indicator" parent="CanvasLayer" unique_id=102854277 node_paths=PackedStringArray("player", "marker") instance=ExtResource("4_eunhr")]
 unique_name_in_owner = true
+visible = false
 mouse_filter = 1
 player = NodePath("../../Player")
 marker = NodePath("../../Marker2D")
@@ -47,12 +49,14 @@ marker = NodePath("../../Marker2D")
 unique_name_in_owner = true
 visible = false
 
+[node name="Control" parent="CanvasLayer" unique_id=1891366488 instance=ExtResource("6_f6fdm")]
+
 [node name="Drag_timer" type="Timer" parent="." unique_id=1194407093]
 unique_name_in_owner = true
 wait_time = 6.0
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=70219825]
-position = Vector2(291420, 539)
+position = Vector2(522, 539)
 enabled = false
 script = ExtResource("54_ui22w")
 
@@ -66,7 +70,9 @@ autostart = true
 [connection signal="bounce_cord" from="Player" to="CanvasLayer/EndDay_overlay" method="_on_player_bounce_cord"]
 [connection signal="death" from="Player" to="." method="_on_player_death"]
 [connection signal="death" from="Player" to="CanvasLayer/distance_indicator" method="_on_player_death"]
+[connection signal="start_ground_bounce" from="Player" to="CanvasLayer/distance_indicator" method="_on_player_start_ground_bounce"]
 [connection signal="Max_values" from="CanvasLayer/distance_indicator" to="CanvasLayer/EndDay_overlay" method="_on_distance_indicator_max_values"]
+[connection signal="out_of_fuel" from="CanvasLayer/distance_indicator" to="Player" method="_on_distance_indicator_out_of_fuel"]
 [connection signal="screen_clicked" from="CanvasLayer/EndDay_overlay" to="." method="_on_end_day_overlay_screen_clicked"]
 [connection signal="timeout" from="Drag_timer" to="Player" method="_on_drag_timer_timeout"]
 [connection signal="start" from="Guitar_minigame" to="." method="_on_guitar_minigame_start"]

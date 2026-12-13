@@ -1,0 +1,385 @@
+[gd_scene format=3 uid="uid://ckkh6vjs71r1q"]
+
+[ext_resource type="Texture2D" uid="uid://b448i6eghoqh4" path="res://Assets/main_menu/Main Menu Background.png" id="1_5swhj"]
+[ext_resource type="Script" uid="uid://duwudhf4skmyu" path="res://Menu/scripts/main_menu.gd" id="1_lf5lq"]
+[ext_resource type="PackedScene" uid="uid://torfcg3c7iun" path="res://Level/crowd.tscn" id="2_2snn4"]
+[ext_resource type="Texture2D" uid="uid://dysqegmtyjtqv" path="res://Assets/main_menu/Main Menu Credits.png" id="2_4wlka"]
+[ext_resource type="Texture2D" uid="uid://bm6uwixt0qxmw" path="res://Assets/main_menu/Main Menu Sidebar.png" id="2_6qqox"]
+[ext_resource type="Texture2D" uid="uid://lmrcbevn4x4u" path="res://Assets/main_menu/Start_Idle.png" id="3_6qqox"]
+[ext_resource type="Texture2D" uid="uid://bffp02rdysf2y" path="res://Assets/main_menu/Start_Selected.png" id="4_ef0ii"]
+[ext_resource type="Texture2D" uid="uid://bwl3bbvr2jckp" path="res://Assets/main_menu/Credits_Idle.png" id="4_ld1yy"]
+[ext_resource type="Texture2D" uid="uid://chq16yv6ov2jo" path="res://Assets/main_menu/Credits_Selected.png" id="5_ef0ii"]
+[ext_resource type="Texture2D" uid="uid://crct8aa3kq04m" path="res://Assets/main_menu/Music_Idle.png" id="8_706j3"]
+[ext_resource type="Texture2D" uid="uid://cnc5cmlocqjqo" path="res://Assets/main_menu/SFX_Idle.png" id="9_706j3"]
+[ext_resource type="Texture2D" uid="uid://cl4d3hxltsxpl" path="res://Assets/tutorial/Tutorial_Jetpacks_New.png" id="12_5irco"]
+[ext_resource type="Texture2D" uid="uid://blxdh64lnpkio" path="res://Assets/tutorial/Tutorial_Flight_New.png" id="12_uq1xs"]
+[ext_resource type="Texture2D" uid="uid://cbdxaflkc5d8l" path="res://Assets/tutorial/Tutorial_Shop_New.png" id="14_s5pnb"]
+[ext_resource type="Texture2D" uid="uid://d3kcugyot4sc1" path="res://Assets/tutorial/Tutorial_Launching_New.png" id="15_odjf2"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_a24xr"]
+texture = ExtResource("3_6qqox")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4wlka"]
+texture = ExtResource("4_ef0ii")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6qqox"]
+texture = ExtResource("4_ld1yy")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8l1ml"]
+texture = ExtResource("5_ef0ii")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_5irco"]
+load_path = "res://.godot/imported/Tutorial_Button_Idle.png-794d53340a2c63d6d6e87c935fef2f47.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_s5pnb"]
+texture = SubResource("CompressedTexture2D_5irco")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_odjf2"]
+load_path = "res://.godot/imported/Tutorial_Button_Selected.png-88f772e20501edd8dc9c70bedc4c8f6c.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ot6kx"]
+texture = SubResource("CompressedTexture2D_odjf2")
+
+[sub_resource type="Animation" id="Animation_lf5lq"]
+resource_name = "Credits_out"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Credits:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [Vector2(731, 0), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_2snn4"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Credits:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(731, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("tutorial:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.001),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_uq1xs"]
+resource_name = "credits_away"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Credits:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(731, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2snn4"]
+_data = {
+&"Credits_show": SubResource("Animation_lf5lq"),
+&"RESET": SubResource("Animation_2snn4"),
+&"credits_hide": SubResource("Animation_uq1xs")
+}
+
+[sub_resource type="Animation" id="Animation_ot6kx"]
+resource_name = "2"
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureRect:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("12_uq1xs")]
+}
+
+[sub_resource type="Animation" id="Animation_kdtva"]
+resource_name = "3"
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureRect:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("14_s5pnb")]
+}
+
+[sub_resource type="Animation" id="Animation_okxs1"]
+resource_name = "4"
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureRect:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("12_5irco")]
+}
+
+[sub_resource type="Animation" id="Animation_08s8d"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_vqa26"]
+resource_name = "apear"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("TextureRect:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("15_odjf2")]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_5irco"]
+resource_name = "hide"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_180m6"]
+_data = {
+&"2": SubResource("Animation_ot6kx"),
+&"3": SubResource("Animation_kdtva"),
+&"4": SubResource("Animation_okxs1"),
+&"RESET": SubResource("Animation_08s8d"),
+&"appear": SubResource("Animation_vqa26"),
+&"hide": SubResource("Animation_5irco")
+}
+
+[node name="main_menu" type="Control" unique_id=2104391485]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lf5lq")
+
+[node name="Crowd" parent="." unique_id=166623007 instance=ExtResource("2_2snn4")]
+position = Vector2(9790, 540)
+
+[node name="Background" type="TextureRect" parent="." unique_id=1019248107]
+z_index = 5
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_5swhj")
+
+[node name="Credits" type="TextureRect" parent="." unique_id=2022287365]
+z_index = 11
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 731.0
+offset_right = 731.00195
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_4wlka")
+stretch_mode = 3
+
+[node name="Side_menu" type="TextureRect" parent="." unique_id=1398931043]
+z_index = 11
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_6qqox")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=321793907]
+z_index = 13
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.67
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.599976
+offset_top = 37.0
+offset_right = -20.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_constants/separation = 43
+
+[node name="Start" type="Button" parent="VBoxContainer" unique_id=2028023444]
+custom_minimum_size = Vector2(585, 209)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_a24xr")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_4wlka")
+theme_override_styles/hover = SubResource("StyleBoxTexture_a24xr")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_4wlka")
+icon_alignment = 1
+
+[node name="Credits" type="Button" parent="VBoxContainer" unique_id=197022880]
+custom_minimum_size = Vector2(585, 209)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_6qqox")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_8l1ml")
+theme_override_styles/hover = SubResource("StyleBoxTexture_6qqox")
+icon_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=1396096356]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 100
+
+[node name="Control" type="Control" parent="VBoxContainer/HBoxContainer" unique_id=1596469661]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=1329956067]
+layout_mode = 2
+toggle_mode = true
+icon = ExtResource("8_706j3")
+
+[node name="Button2" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=220393490]
+layout_mode = 2
+toggle_mode = true
+icon = ExtResource("9_706j3")
+
+[node name="tutorial" type="Button" parent="VBoxContainer" unique_id=1972790767]
+custom_minimum_size = Vector2(585, 209)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_s5pnb")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ot6kx")
+theme_override_styles/hover = SubResource("StyleBoxTexture_s5pnb")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ot6kx")
+icon_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1155874972]
+unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_2snn4")
+playback_default_blend_time = 0.3
+
+[node name="tutorial" type="Control" parent="." unique_id=1911713420]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="tutorial" unique_id=2065416914]
+z_index = 15
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -527.0
+offset_top = -359.0
+offset_right = 527.0
+offset_bottom = 359.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("15_odjf2")
+stretch_mode = 3
+
+[node name="tutorial_anim" type="AnimationPlayer" parent="tutorial" unique_id=4542610]
+unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_180m6")
+
+[node name="ColorRect" type="ColorRect" parent="tutorial" unique_id=1348866581]
+z_index = 14
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.73333335)
+
+[connection signal="pressed" from="VBoxContainer/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="VBoxContainer/Credits" to="." method="_on_credits_pressed"]
+[connection signal="pressed" from="VBoxContainer/tutorial" to="." method="_on_tutorial_pressed"]

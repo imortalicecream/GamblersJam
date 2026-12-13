@@ -16,13 +16,13 @@ const MIN_ROTATION := deg_to_rad(-75.0)
 @export var thrust_force := 10000.0
 @export var rotation_speed := 2.0
 @export var rotation_acceleration := 4.0
-@export var jetpack_fuel:int = 1
 
+var out_of_fuel:bool = false
 
 var lift_coefficient_array:Array = [5,5.5,6,6.4,6.8,7.0,7.2,7.4,7.6,7.8,8.0]
 var drag_coefficient_array:Array = [2,1.5,1.3,1.1,0.9,0.8,0.6,0.5,0.4,0.3,0.2]
 var bounce_array:Array = [0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.9,1.1,1.3,1.5]
-var jetpack_level_array:Array = [25000,50000,125000,250000,500000]
+var jetpack_level_array:Array = [5000,10000,20000,50000,100000]
 
 var jetpack_active:bool =false
 
@@ -36,6 +36,8 @@ var extreme_drag:bool
 
 signal death
 signal bounce_cord(bounce_distance)
+signal start_ground_bounce
+
 
 func _ready() -> void:
 	linear_damp = 0.0
@@ -54,10 +56,13 @@ func set_from_global():
 	physics_material_override.bounce = bounce_array[Global.bouncy_level - 1]
 	#jetpack stuff
 	thrust_force = jetpack_level_array[Global.jetpack_level - 1]
-	jetpack_fuel = Global.jetpack_fuel_level
 	
-	
-	
+	if Global.jetpack_level <= 0:
+		thrust_force = 0
+		%Jetpacks.hide()
+		jetpack_active = false
+		out_of_fuel = true
+
 
 func pause():
 	process_mode = Node.PROCESS_MODE_DISABLED
@@ -65,6 +70,7 @@ func pause():
 
 func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 	if lock_movement:
+		apply_central_force(Vector2(-15,15))
 		return
 	var current_rotation := state.transform.get_rotation()
 	var turn:float
@@ -90,7 +96,7 @@ func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 	# Forward thrust
 	var forward := Vector2.RIGHT.rotated(current_rotation)
 	
-	if Input.is_action_pressed("forward") and not lock_movement:
+	if Input.is_action_pressed("forward") and not lock_movement and not out_of_fuel:
 		state.apply_central_force(forward * thrust_force)
 		jetpack_active = true
 	jetpack_animate()
@@ -125,20 +131,25 @@ func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 	state.apply_central_force(lift_force + drag_force)
 	%Guy.speed_scale = clampf(velocity.length()/500,3,48)
 	%Jetpacks.speed_scale = clampf(velocity.length()/500,3,48)
-
+	%wind_sfx.volume_db = clampf(-80 + velocity.length()/200,-80,0)
+ 
 func jetpack_animate():
 	if jetpack_active:
-		%Jetpacks.play("1_Active")
+		%Jetpacks.play(str(Global.jetpack_level) + "_Active")
 		jetpack_active = false
+		if %jetpack_sfx.playing == false:
+			%jetpack_sfx.play()
 	elif not jetpack_active:
-		%Jetpacks.play("1_Idle")
-
+		%Jetpacks.play(str(Global.jetpack_level) + "_Idle")
+		if %jetpack_sfx.playing == true:
+			%jetpack_sfx.stop()
 func _physics_process(delta: float) -> void:
 	if hit_ground and linear_velocity.x <= 100 and not death_emitted:
 		print("MAN you deaddddd") 
 		death_emitted = true
 		drag_coefficient = 10
 		linear_damp = 2
+		physics_material_override.bounce = 0.1
 		death.emit()
 		var bounce_distance:int = (position.x - first_ground_xposition) * aero_scale
 		print("bounce ditance is ", bounce_distance)
@@ -156,8 +167,12 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 
 
 func you_dying():
-	
+	start_ground_bounce.emit()
+	%ground_collide_AUDIO.play()
+	%Hurt_AUDIO.play()
 	%Jetpacks.hide()
+	%wind_sfx.stop()
+	%jetpack_sfx.stop()
 	hit_ground = true
 	lock_movement = true
 	%Guy.animation = "Crash"
@@ -174,3 +189,7 @@ func _on_drag_timer_timeout() -> void:
 	elif extreme_drag:
 		drag_coefficient += 1.5
 	print(drag_coefficient)
+
+
+func _on_distance_indicator_out_of_fuel() -> void:
+	out_of_fuel = true

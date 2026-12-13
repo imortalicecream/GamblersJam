@@ -3,8 +3,8 @@ extends Control
 
 @export var guitar_price:int
 
-var default_prices:Array = [25,50,100,150,200,300,450,750,1250,1750]
-var jetpack_fuel:Array = [150,250,350,500,750,1000,1350,1750,2150,2500]
+var default_prices:Array = [25,50,100,150,200,300,450,550,800,1250]
+var jetpack_fuel:Array = [150,250,350,500,750,1000,1250,1500,1750,2000]
 
 
 
@@ -119,6 +119,7 @@ func _on_cooler_guitar_solo_pressed() -> void:
 			level = Global.guitar_solo_level
 			%Guitar_upgrade.value = level 
 			update_money()
+			%buy_sfx.play()
 		elif Global.Money < default_prices[level -1]:
 			%Cooler_Guitar_Solo.disabled = true
 			%Cost.text = ""
@@ -137,6 +138,7 @@ func _on_aerodynamic_hair_pressed() -> void:
 			level = Global.air_resist_level
 			%Aero_upgrade.value = level 
 			update_money()
+			%buy_sfx.play()
 		elif Global.Money < default_prices[level -1]:
 			%Aerodynamic_hair.disabled = true
 			%Cost.text = ""
@@ -155,6 +157,7 @@ func _on_bouncy_suit_pressed() -> void:
 			level = Global.bouncy_level
 			%Bouncy_upgrade.value = level 
 			update_money()
+			%buy_sfx.play()
 		elif Global.Money < default_prices[level -1]:
 			%Bouncy_Suit.disabled = true
 			%Cost.text = ""
@@ -195,7 +198,7 @@ func _on_control_update_money() -> void:
 	update_money()
 
 func show_cost(cost):
-	%Cost.text = str(cost)
+	%Cost.text = str(-cost)
 
 
 func _on_control_show_cost(cost: int) -> void:
@@ -214,12 +217,15 @@ func _on_jetpack_fuel_button_mouse_entered() -> void:
 func _on_jetpack_fuel_button_pressed() -> void:
 	var level = Global.jetpack_fuel_level
 	if jetpack_fuel.size() >= level:
-		if Global.Money >= jetpack_fuel[level -1]:
+		print("the jetpack fuel button is pressed", str(Global.jetpack_level))
+		if Global.Money >= jetpack_fuel[level -1] and Global.jetpack_level >= 1:
+			print("you should have bought it")
 			Global.Money -= jetpack_fuel[level -1]
 			Global.jetpack_fuel_level += 1
 			level = Global.jetpack_fuel_level
 			%Jetpack_fuel_bar.value = level 
 			update_money()
+			%buy_sfx.play()
 		elif Global.Money < jetpack_fuel[level -1]:
 			%Jetpack_fuel_button.disabled = true
 			%Cost.text = ""

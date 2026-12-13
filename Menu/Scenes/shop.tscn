@@ -34,18 +34,18 @@
 [ext_resource type="Texture2D" uid="uid://2tdskvfpedin" path="res://Assets/Shop UI/Speaker Sales New/SoundMaster_ForSale_Selected_New.png" id="27_2iu73"]
 [ext_resource type="Texture2D" uid="uid://c4fq3tepf26pb" path="res://Assets/Shop UI/Speaker Sales/SoundMaster_Sold_Selected.png" id="27_v156t"]
 [ext_resource type="Texture2D" uid="uid://dd4pfwgw35w7j" path="res://Assets/Shop UI/Flavour Text/Flavour_Text_Bouncy_Suit_New.png" id="28_3xqa6"]
-[ext_resource type="Texture2D" uid="uid://dmqsqcvve4kbi" path="res://Assets/Shop UI/Speaker Sales New/SoundMaster2_ForSale_Idle_New.png" id="29_2iu73"]
 [ext_resource type="Texture2D" uid="uid://cbdt47pyx7su7" path="res://Assets/Shop UI/Speaker Sales/SoundMaster2_Sold_Selected.png" id="29_rhboq"]
-[ext_resource type="Texture2D" uid="uid://dftg4ce7foxn6" path="res://Assets/Shop UI/Speaker Sales New/SoundMaster2_ForSale_Selected_New.png" id="30_sn2je"]
-[ext_resource type="Texture2D" uid="uid://civw0d1qylg7d" path="res://Assets/Shop UI/Speaker Sales New/AudioTron3000_ForSale_Idle_New.png" id="32_2iu73"]
+[ext_resource type="Texture2D" uid="uid://c8dkqpe7jjp42" path="res://Assets/Shop UI/price_changed/SoundMaster2_ForSale_Idle_New_New.png" id="30_7kpbv"]
+[ext_resource type="Texture2D" uid="uid://c1bn5vadulksx" path="res://Assets/Shop UI/price_changed/SoundMaster2_ForSale_Selected_New_New.png" id="31_dtro5"]
 [ext_resource type="Texture2D" uid="uid://guft668dsrem" path="res://Assets/Shop UI/Speaker Sales/AudioTron3000_Sold_Selected.png" id="32_vxhl6"]
-[ext_resource type="Texture2D" uid="uid://fjlnht66aelf" path="res://Assets/Shop UI/Speaker Sales New/AudioTron3000_ForSale_Selected_New.png" id="33_sn2je"]
+[ext_resource type="Texture2D" uid="uid://boxawslcljrvx" path="res://Assets/Shop UI/price_changed/AudioTron3000_ForSale_Idle_New_New.png" id="33_3s5a0"]
+[ext_resource type="Texture2D" uid="uid://m3ivgwv0ym5p" path="res://Assets/Shop UI/price_changed/AudioTron3000_ForSale_Selected_New_New.png" id="34_caw1w"]
 [ext_resource type="Texture2D" uid="uid://csdjh37fb2xy7" path="res://Assets/Shop UI/Speaker Sales/SonicBoom_Sold_Selected.png" id="35_0ftj0"]
-[ext_resource type="Texture2D" uid="uid://dcp2bcdkyjwkn" path="res://Assets/Shop UI/Speaker Sales New/SonicBoom_ForSale_Idle_New.png" id="35_2iu73"]
-[ext_resource type="Texture2D" uid="uid://ca0k5ffsgnmgy" path="res://Assets/Shop UI/Speaker Sales New/SonicBoom_ForSale_Selected_New.png" id="36_sn2je"]
+[ext_resource type="Texture2D" uid="uid://bhsdm2rl3a5oc" path="res://Assets/changes_2nd/Sonic Boom Final _ Idle.png" id="36_7kpbv"]
+[ext_resource type="Texture2D" uid="uid://dcxfde5smrqp4" path="res://Assets/changes_2nd/Sonic Boom Final_Selectedpng.png" id="37_dtro5"]
 [ext_resource type="Texture2D" uid="uid://bs7r24l5lv3ml" path="res://Assets/Shop UI/Speaker Sales/EL_DIABLO_Sold_Selected.png" id="38_0ftj0"]
-[ext_resource type="Texture2D" uid="uid://2vh62bec5ofy" path="res://Assets/Shop UI/Speaker Sales New/ELDIABLO_ForSale_Idle_New.png" id="38_2iu73"]
-[ext_resource type="Texture2D" uid="uid://debcfa2tcvqlt" path="res://Assets/Shop UI/Speaker Sales New/ELDIABLO_ForSale_Selected_New.png" id="39_sn2je"]
+[ext_resource type="Texture2D" uid="uid://vthjs4g8mpud" path="res://Assets/changes_2nd/El_Diablo_Final_Idle.png" id="39_7kpbv"]
+[ext_resource type="Texture2D" uid="uid://cwcqkqfd6suwg" path="res://Assets/changes_2nd/El_Diablo_Final_Selected.png" id="40_dtro5"]
 [ext_resource type="Texture2D" uid="uid://b3qqb24525sux" path="res://Assets/Shop UI/Locked_Shop.png" id="40_m3pqh"]
 [ext_resource type="Texture2D" uid="uid://c2mrgvru8tust" path="res://Assets/Shop UI/Jetpack Sales New/Jetpack_MK1_ForSale_Idle_New.png" id="42_4kbl0"]
 [ext_resource type="Texture2D" uid="uid://h4ivbswgcgov" path="res://Assets/Shop UI/Jetpack Sales New/Jetpack_MK1_ForSale_Selected_New.png" id="43_ib8h4"]
@@ -53,19 +53,19 @@
 [ext_resource type="Texture2D" uid="uid://cildmx3eq85q8" path="res://Assets/Shop UI/Jetpack Sales New/Jetpack_MK1_Sold_Selected.png" id="44_3e77o"]
 [ext_resource type="Texture2D" uid="uid://dg825eruciome" path="res://Assets/Shop UI/Flavour Text/Flavour_Text_Speaker_SoundMaster2.png" id="44_45xrx"]
 [ext_resource type="Texture2D" uid="uid://djemy53nc05nb" path="res://Assets/Shop UI/Flavour Text/Flavour_Text_Speaker_ElDiablo.png" id="45_71b8t"]
+[ext_resource type="Texture2D" uid="uid://0bwmeyqsqkyb" path="res://Assets/Shop UI/price_changed/Jetpack_MK2_ForSale_Idle_New_New.png" id="45_bvsg8"]
 [ext_resource type="Texture2D" uid="uid://cbsd3vq5motq8" path="res://Assets/Shop UI/Flavour Text/Flavour_Text_Speaker_SonicBoom.png" id="45_ldyjh"]
-[ext_resource type="Texture2D" uid="uid://ddlp88flaw36" path="res://Assets/Shop UI/Jetpack Sales New/Jetpack_MK2_ForSale_Idle_New.png" id="45_we63r"]
 [ext_resource type="Texture2D" uid="uid://xqu5bk3vdpo6" path="res://Assets/Shop UI/Flavour Text/Flavour_Text_Speaker_SoundMaster.png" id="46_opjei"]
-[ext_resource type="Texture2D" uid="uid://dbsmafgrc8v4x" path="res://Assets/Shop UI/Jetpack Sales New/Jetpack_MK2_ForSale_Selected_New.png" id="46_sc4c7"]
+[ext_resource type="Texture2D" uid="uid://c87ko4qj16461" path="res://Assets/Shop UI/price_changed/Jetpack_MK2_ForSale_Selected_New_New.png" id="46_xpqqs"]
 [ext_resource type="Texture2D" uid="uid://cd7r6oqn1jb1o" path="res://Assets/Shop UI/Jetpack Sales New/Jetpack_MK2_Sold_Selected.png" id="47_ggwus"]
-[ext_resource type="Texture2D" uid="uid://rrvswb4u3ax1" path="res://Assets/Shop UI/Jetpack Sales New/Jetpack_MK3_ForSale_Idle_New.png" id="48_majof"]
-[ext_resource type="Texture2D" uid="uid://byqcbf2r0aebs" path="res://Assets/Shop UI/Jetpack Sales New/Jetpack_MK3_ForSale_Selected_New.png" id="49_fk18s"]
+[ext_resource type="Texture2D" uid="uid://cevq7e38wsapw" path="res://Assets/Shop UI/price_changed/Jetpack_MK3_ForSale_Idle_New_New.png" id="48_5jrs3"]
+[ext_resource type="Texture2D" uid="uid://bbpenk3rxn0rr" path="res://Assets/Shop UI/price_changed/Jetpack_MK3_ForSale_Selected_New_New.png" id="49_nuoe4"]
 [ext_resource type="Texture2D" uid="uid://uia1bry3taug" path="res://Assets/Shop UI/Jetpack Sales New/Jetpack_MK3_Sold_Selected.png" id="50_r8oq0"]
-[ext_resource type="Texture2D" uid="uid://bav0yt0lufb3l" path="res://Assets/Shop UI/Jetpack Sales New/Jetpack_MK4_ForSale_Idle_New.png" id="51_qydxj"]
-[ext_resource type="Texture2D" uid="uid://co0ajlyiqxm5n" path="res://Assets/Shop UI/Jetpack Sales New/Jetpack_MK4_ForSale_Selected_New.png" id="52_3odyt"]
+[ext_resource type="Texture2D" uid="uid://d2tt438niady1" path="res://Assets/changes_2nd/Jetpack_MK4_Idle_Final.png" id="51_3s5a0"]
+[ext_resource type="Texture2D" uid="uid://dgwx7nr7lsghv" path="res://Assets/changes_2nd/Jetpack_MK4_Selected_Final.png" id="52_caw1w"]
 [ext_resource type="Texture2D" uid="uid://cexljqyiwc2y6" path="res://Assets/Shop UI/Jetpack Sales New/Jetpack_MK4_Sold_Selected.png" id="53_r0sib"]
-[ext_resource type="Texture2D" uid="uid://b7v4w0tkxhynn" path="res://Assets/Shop UI/Jetpack Sales New/Jetpack_MK5_ForSale_Idle_New.png" id="54_qydxj"]
-[ext_resource type="Texture2D" uid="uid://d32k20t2iasvb" path="res://Assets/Shop UI/Jetpack Sales New/Jetpack_MK5_ForSale_Selected_New.png" id="55_3odyt"]
+[ext_resource type="Texture2D" uid="uid://cak0rn42x3gcs" path="res://Assets/changes_2nd/Jetpack_MK5_Idle_Final.png" id="54_18eiu"]
+[ext_resource type="Texture2D" uid="uid://c8bdpwhrb3gft" path="res://Assets/changes_2nd/Jetpack_MK5_Selected_Final.png" id="55_sb550"]
 [ext_resource type="Texture2D" uid="uid://d3xaat5j35gsp" path="res://Assets/Shop UI/Jetpack Sales New/Jetpack_MK5_Sold_Selected.png" id="56_r0sib"]
 [ext_resource type="Texture2D" uid="uid://cxxf2ds5d2qk5" path="res://Assets/Shop UI/Jetpack_Fuel_Idle.png" id="57_gg7oq"]
 [ext_resource type="Texture2D" uid="uid://b38m2d4wbqu44" path="res://Assets/Shop UI/Jetpack_Fuel_Selected.png" id="58_nfhd8"]
@@ -77,6 +77,7 @@
 [ext_resource type="Texture2D" uid="uid://cjd7yc0jibpev" path="res://Assets/Shop UI/Flavour Text/Flavour_Text_Jetpack_MK4.png" id="66_nfhd8"]
 [ext_resource type="Texture2D" uid="uid://p1djpqkmkpwh" path="res://Assets/Shop UI/Flavour Text/Flavour_Text_Jetpack_MK5.png" id="67_cmy7i"]
 [ext_resource type="Texture2D" uid="uid://dwg5yd2gb0xy5" path="res://Assets/Shop UI/Flavour Text/Flavour_Text_Jetpack_Fuel.png" id="75_njrrr"]
+[ext_resource type="AudioStream" uid="uid://7tc6hctk748a" path="res://SFX/ItemBuy.mp3" id="78_7kpbv"]
 
 [sub_resource type="Animation" id="Animation_qydxj"]
 resource_name = "Jetpacks"
@@ -656,37 +657,37 @@ texture = ExtResource("27_2iu73")
 texture = ExtResource("27_v156t")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_v156t"]
-texture = ExtResource("29_2iu73")
+texture = ExtResource("30_7kpbv")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xd88d"]
-texture = ExtResource("30_sn2je")
+texture = ExtResource("31_dtro5")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hae33"]
 texture = ExtResource("29_rhboq")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4hlke"]
-texture = ExtResource("32_2iu73")
+texture = ExtResource("33_3s5a0")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2d4ec"]
-texture = ExtResource("33_sn2je")
+texture = ExtResource("34_caw1w")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vxhl6"]
 texture = ExtResource("32_vxhl6")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_i3e7i"]
-texture = ExtResource("35_2iu73")
+texture = ExtResource("36_7kpbv")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3s478"]
-texture = ExtResource("36_sn2je")
+texture = ExtResource("37_dtro5")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_t3mok"]
 texture = ExtResource("35_0ftj0")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_noouf"]
-texture = ExtResource("38_2iu73")
+texture = ExtResource("39_7kpbv")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0ftj0"]
-texture = ExtResource("39_sn2je")
+texture = ExtResource("40_dtro5")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_45xrx"]
 texture = ExtResource("38_0ftj0")
@@ -2183,37 +2184,37 @@ texture = ExtResource("43_ib8h4")
 texture = ExtResource("44_3e77o")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_we63r"]
-texture = ExtResource("45_we63r")
+texture = ExtResource("45_bvsg8")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_sc4c7"]
-texture = ExtResource("46_sc4c7")
+texture = ExtResource("46_xpqqs")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ggwus"]
 texture = ExtResource("47_ggwus")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gh7hg"]
-texture = ExtResource("48_majof")
+texture = ExtResource("48_5jrs3")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j2pc4"]
-texture = ExtResource("49_fk18s")
+texture = ExtResource("49_nuoe4")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_x4wvn"]
 texture = ExtResource("50_r8oq0")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_majof"]
-texture = ExtResource("51_qydxj")
+texture = ExtResource("51_3s5a0")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fk18s"]
-texture = ExtResource("52_3odyt")
+texture = ExtResource("52_caw1w")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_r8oq0"]
 texture = ExtResource("53_r0sib")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_sn6d0"]
-texture = ExtResource("54_qydxj")
+texture = ExtResource("54_18eiu")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hvcmv"]
-texture = ExtResource("55_3odyt")
+texture = ExtResource("55_sb550")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_d8rgx"]
 texture = ExtResource("56_r0sib")
@@ -2862,6 +2863,18 @@ offset_top = 379.5
 offset_right = 370.0
 offset_bottom = 419.5
 
+[node name="Jetpack_fuel_button" type="Button" parent="Control/Jetpack_fuel" unique_id=1717483543]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = -330.0
+offset_top = -4.0
+offset_right = -54.0
+offset_bottom = 120.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_mo1ca")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_21okf")
+theme_override_styles/hover = SubResource("StyleBoxTexture_21okf")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_21okf")
+
 [node name="Jetpack_fuel_bar" type="TextureProgressBar" parent="Control/Jetpack_fuel" unique_id=1132423624]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(1263, 0)
@@ -2876,19 +2889,6 @@ max_value = 11.0
 value = 1.0
 texture_under = ExtResource("59_cmy7i")
 texture_progress = ExtResource("60_njrrr")
-
-[node name="Jetpack_fuel_button" type="Button" parent="Control/Jetpack_fuel" unique_id=1717483543]
-unique_name_in_owner = true
-custom_minimum_size = Vector2(278, 124)
-layout_mode = 0
-offset_left = -330.0
-offset_top = -4.0
-offset_right = -52.0
-offset_bottom = 120.0
-theme_override_styles/normal = SubResource("StyleBoxTexture_mo1ca")
-theme_override_styles/pressed = SubResource("StyleBoxTexture_21okf")
-theme_override_styles/hover = SubResource("StyleBoxTexture_21okf")
-theme_override_styles/disabled = SubResource("StyleBoxTexture_21okf")
 
 [node name="reference" type="TextureRect" parent="." unique_id=899186595]
 visible = false
@@ -2920,6 +2920,10 @@ texture = ExtResource("12_djkau")
 [node name="Descriptor_anim" type="AnimationPlayer" parent="." unique_id=1706201964]
 unique_name_in_owner = true
 libraries/ = SubResource("AnimationLibrary_8pupv")
+
+[node name="buy_sfx" type="AudioStreamPlayer" parent="." unique_id=771861331]
+unique_name_in_owner = true
+stream = ExtResource("78_7kpbv")
 
 [connection signal="mouse_entered" from="side_tabs/Personal" to="side_tabs" method="_on_personal_mouse_entered"]
 [connection signal="mouse_exited" from="side_tabs/Personal" to="side_tabs" method="_on_personal_mouse_exited"]

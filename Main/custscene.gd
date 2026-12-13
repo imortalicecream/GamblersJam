@@ -17,3 +17,4 @@ func _on_player_guitar_animation_finished() -> void:
 func start():
 		%Explosion.show()
 		%Explosion.play("Explode")
+		%explosion_sfx.play()

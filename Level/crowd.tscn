@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://torfcg3c7iun"]
 
 [ext_resource type="Script" uid="uid://brrxrqkef8c50" path="res://Level/crowd.gd" id="1_2ujgi"]
-[ext_resource type="Texture2D" uid="uid://bk6rw45leikuc" path="res://Assets/Level/final_crowd/Huuuge Crowd_1.png" id="2_fd0v6"]
-[ext_resource type="Texture2D" uid="uid://cebq8pngmspo8" path="res://Assets/Level/final_crowd/Huuuge Crowd_2.png" id="3_nkoin"]
-[ext_resource type="Texture2D" uid="uid://qfhqkthak8vm" path="res://Assets/Level/final_crowd/Huuuge Crowd_3.png" id="4_o27jl"]
-[ext_resource type="Texture2D" uid="uid://4xaalqophvdi" path="res://Assets/Level/final_crowd/Huuuge Crowd_4.png" id="5_aanv3"]
+[ext_resource type="Texture2D" uid="uid://dxfujhjyppfpu" path="res://Assets/Level/crowd_small/Crowd_1.png" id="2_fd0v6"]
+[ext_resource type="Texture2D" uid="uid://4ffjfvc287i4" path="res://Assets/Level/crowd_small/Crowd_2.png" id="3_fd0v6"]
+[ext_resource type="Texture2D" uid="uid://ssbf8tcimak2" path="res://Assets/Level/crowd_small/Crowd_3.png" id="4_fd0v6"]
+[ext_resource type="Texture2D" uid="uid://16swwol8uif0" path="res://Assets/Level/crowd_small/Crowd_4.png" id="5_fd0v6"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_tdpw7"]
 friction = 0.5
@@ -128,6 +128,8 @@ _data = {
 &"RESET": SubResource("Animation_o27jl")
 }
 
+[sub_resource type="TileSet" id="TileSet_31sbn"]
+
 [node name="Crowd" type="Node2D" unique_id=166623007]
 script = ExtResource("1_2ujgi")
 weak_crowd_up = 1500.0
@@ -166,24 +168,35 @@ autoplay = &"Jiggle_Jiggle"
 
 [node name="Layer1" type="Sprite2D" parent="." unique_id=578551590]
 z_index = 10
+texture_repeat = 2
 position = Vector2(-91, 0)
 texture = ExtResource("2_fd0v6")
+region_enabled = true
+region_rect = Rect2(0, 0, 19200, 1080)
 
 [node name="Layer2" type="Sprite2D" parent="." unique_id=1197380514]
 z_index = 9
+texture_repeat = 2
 position = Vector2(-91, 0)
-texture = ExtResource("3_nkoin")
-region_rect = Rect2(0, 0, 3840, 1080)
+texture = ExtResource("3_fd0v6")
+region_enabled = true
+region_rect = Rect2(0, 0, 18900.904, 1080)
 
 [node name="Layer3" type="Sprite2D" parent="." unique_id=986722046]
 z_index = 7
+texture_repeat = 2
 position = Vector2(-153, 0)
-texture = ExtResource("4_o27jl")
+texture = ExtResource("4_fd0v6")
+region_enabled = true
+region_rect = Rect2(0, 0, 18600, 1080)
 
 [node name="Layer4" type="Sprite2D" parent="." unique_id=1488034746]
 z_index = 6
+texture_repeat = 2
 position = Vector2(-91, 0)
-texture = ExtResource("5_aanv3")
+texture = ExtResource("5_fd0v6")
+region_enabled = true
+region_rect = Rect2(0, 0, 18500, 1080)
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1758877621]
 visible = false
@@ -191,6 +204,10 @@ offset_left = -14051.0
 offset_top = -177.0
 offset_right = 40.0
 offset_bottom = 2033.0
+
+[node name="TileMap" type="TileMap" parent="." unique_id=1016915687]
+tile_set = SubResource("TileSet_31sbn")
+format = 2
 
 [connection signal="area_entered" from="Weak_crowd" to="." method="_on_weak_crowd_area_entered"]
 [connection signal="area_exited" from="Weak_crowd" to="." method="_on_weak_crowd_area_exited"]
