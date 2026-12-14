@@ -324,4 +324,6 @@ unique_name_in_owner = true
 stream = ExtResource("49_8pxes")
 volume_db = -10.0
 
+[node name="AudioListener2D" type="AudioListener2D" parent="." unique_id=1811324749]
+
 [connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

@@ -4,11 +4,13 @@ var crowd_surfing:bool = false
 var crowd_strong:bool = false
 var crowd_weak:bool = false
 var player: RigidBody2D = null
+var fadeout:bool = false
 
 @export var weak_crowd_forward:float
 @export var weak_crowd_up:float = 50000.0
 @export var strong_crowd_forward:float
 @export var strong_crowd_up:float = 1000000.0
+
 
 func _ready() -> void:
 	pass
@@ -19,7 +21,9 @@ func _physics_process(delta: float) -> void:
 		return
 	if crowd_weak:
 		player.linear_velocity.y -= weak_crowd_up * delta
-
+	
+	if fadeout:
+		%Crowd_cheering.volume_db -= 30*delta
 
 
 func _on_weak_crowd_area_entered(area: Area2D) -> void:

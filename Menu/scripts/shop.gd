@@ -19,7 +19,7 @@ func _ready() -> void:
 	update_money()
 
 func _on_ready_pressed() -> void: # leave shop and go to main game
-	
+	print(Global.speaker_level)
 	
 	get_tree().change_scene_to_file("uid://bxcl3t6ne54eq") #main scene
 	

@@ -104,6 +104,7 @@
 [ext_resource type="AudioStream" uid="uid://bbh7hm4x40apa" path="res://SFX/Speaker Explosion.mp3" id="102_7oxwe"]
 
 [sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_31sbn"]
+random_volume_offset_db = 4.0
 streams_count = 5
 stream_0/stream = ExtResource("2_6hdvr")
 stream_0/weight = 5.0
@@ -1721,7 +1722,7 @@ Dark_Hex = Color(0.09411765, 0.078431375, 0.14509805, 1)
 [node name="Strum" type="AudioStreamPlayer" parent="." unique_id=175461401]
 unique_name_in_owner = true
 stream = SubResource("AudioStreamRandomizer_31sbn")
-volume_db = -15.0
+volume_db = -8.0
 pitch_scale = 1.5
 max_polyphony = 5
 bus = &"guitar"

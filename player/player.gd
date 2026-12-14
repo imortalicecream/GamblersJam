@@ -22,7 +22,7 @@ var out_of_fuel:bool = false
 var lift_coefficient_array:Array = [5,5.5,6,6.4,6.8,7.0,7.2,7.4,7.6,7.8,8.0]
 var drag_coefficient_array:Array = [2,1.5,1.3,1.1,0.9,0.8,0.6,0.5,0.4,0.3,0.2]
 var bounce_array:Array = [0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.9,1.1,1.3,1.5]
-var jetpack_level_array:Array = [5000,10000,20000,50000,100000]
+var jetpack_level_array:Array = [15000,30000,60000,120000,200000]
 
 var jetpack_active:bool =false
 
@@ -56,6 +56,7 @@ func set_from_global():
 	physics_material_override.bounce = bounce_array[Global.bouncy_level - 1]
 	#jetpack stuff
 	thrust_force = jetpack_level_array[Global.jetpack_level - 1]
+	print(thrust_force)
 	
 	if Global.jetpack_level <= 0:
 		thrust_force = 0

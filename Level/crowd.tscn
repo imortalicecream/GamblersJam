@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://4ffjfvc287i4" path="res://Assets/Level/crowd_small/Crowd_2.png" id="3_fd0v6"]
 [ext_resource type="Texture2D" uid="uid://ssbf8tcimak2" path="res://Assets/Level/crowd_small/Crowd_3.png" id="4_fd0v6"]
 [ext_resource type="Texture2D" uid="uid://16swwol8uif0" path="res://Assets/Level/crowd_small/Crowd_4.png" id="5_fd0v6"]
+[ext_resource type="AudioStream" uid="uid://dl6bm8cqrvrr2" path="res://SFX/crowd.mp3" id="6_nkoin"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_tdpw7"]
 friction = 0.5
@@ -208,6 +209,14 @@ offset_bottom = 2033.0
 [node name="TileMap" type="TileMap" parent="." unique_id=1016915687]
 tile_set = SubResource("TileSet_31sbn")
 format = 2
+
+[node name="Crowd_cheering" type="AudioStreamPlayer2D" parent="." unique_id=1793797398]
+unique_name_in_owner = true
+position = Vector2(-5076, 318)
+stream = ExtResource("6_nkoin")
+volume_db = -5.0
+autoplay = true
+max_distance = 24960.0
 
 [connection signal="area_entered" from="Weak_crowd" to="." method="_on_weak_crowd_area_entered"]
 [connection signal="area_exited" from="Weak_crowd" to="." method="_on_weak_crowd_area_exited"]

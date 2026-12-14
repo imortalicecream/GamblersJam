@@ -69,6 +69,7 @@ autostart = true
 
 [connection signal="bounce_cord" from="Player" to="CanvasLayer/EndDay_overlay" method="_on_player_bounce_cord"]
 [connection signal="death" from="Player" to="." method="_on_player_death"]
+[connection signal="death" from="Player" to="Level" method="_on_player_death"]
 [connection signal="death" from="Player" to="CanvasLayer/distance_indicator" method="_on_player_death"]
 [connection signal="start_ground_bounce" from="Player" to="CanvasLayer/distance_indicator" method="_on_player_start_ground_bounce"]
 [connection signal="Max_values" from="CanvasLayer/distance_indicator" to="CanvasLayer/EndDay_overlay" method="_on_distance_indicator_max_values"]

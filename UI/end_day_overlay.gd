@@ -24,9 +24,9 @@ func Active():
 	%Max_Speed.text = str(Max_speed)
 	
 	#Cash money values
-	total_money = (Distance/2 + Altitude + Max_speed*1.5 + (bounce * bounce_mult[Global.bouncy_level -1]))
+	total_money = (Distance/2 + Altitude*1.5 + Max_speed*1.5 + (bounce * bounce_mult[Global.bouncy_level -1]))
 	%money_Distance.text = str(Distance/2)
-	%money_Altitude.text = str(Altitude)
+	%money_Altitude.text = str(int(Altitude*1.5))
 	%money_bounce_distance.text = str(bounce * bounce_mult[Global.bouncy_level -1])
 	%money_Max_Speed.text = str(int(Max_speed*1.5))
 
